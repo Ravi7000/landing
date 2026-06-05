@@ -1,5 +1,7 @@
 import { useId, useRef } from 'react'
 
+import { stripNonDigits } from '@/utils/stripNonDigits'
+
 import type { DateOfBirthInputProps } from './DateOfBirthInput.types'
 import styles from './StepContact.module.scss'
 
@@ -38,7 +40,7 @@ const CalendarIcon = (): JSX.Element => {
 const MAX_DIGITS = 8
 
 const formatDobInput = (raw: string): string => {
-  const digits = raw.replace(/\D/g, '').slice(0, MAX_DIGITS)
+  const digits = stripNonDigits(raw).slice(0, MAX_DIGITS)
 
   if (digits.length <= 2) {
     return digits

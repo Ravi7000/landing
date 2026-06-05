@@ -2,6 +2,9 @@ import clsx from 'clsx'
 import { useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 
+import { StatusDisplay } from '@/components/shared/StatusDisplay'
+import { useDataStatus } from '@/hooks/useDataStatus'
+
 import { getSubcategoryIconUrl } from '../../../utils/catalogProductMap'
 import { SelectionCard, selectionCardStyles } from '../../shared/SelectionCard'
 import { WizardStepLayout } from '../../shared/WizardStepLayout'
@@ -34,6 +37,12 @@ export const StepCategory = ({
   const products: ProductKey[] = ['individual', 'familyExtended', 'familyBox']
 
   const isFamilyBox = (p: ProductKey) => p === 'familyBox'
+
+  const subcategoriesStatus = useDataStatus({
+    isLoading: isLoadingSubcategories,
+    error: subcategoriesError,
+    data: subcategories,
+  })
 
   const handleContinue = (): void => {
     void onContinue()
@@ -165,12 +174,15 @@ export const StepCategory = ({
       {showSubcategories && (
         <div className={styles.categoriesSection} ref={categoriesSectionRef}>
           <h2 className={styles.categoryTitle}>{t('pricing.wizard.stepCategory.chooseCategory')}</h2>
-          {isLoadingSubcategories && <p className={styles.subcategoryStatus}>{t('pricing.wizard.stepCategory.loadingSubcategories')}</p>}
-          {subcategoriesError !== null && !isLoadingSubcategories && <p className={styles.subcategoryStatusError}>{subcategoriesError}</p>}
-          {!isLoadingSubcategories && subcategoriesError === null && subcategories.length === 0 && (
-            <p className={styles.subcategoryStatus}>{t('pricing.wizard.stepCategory.noSubcategories')}</p>
-          )}
-          {!isLoadingSubcategories && subcategories.length > 0 && (
+
+          <StatusDisplay
+            minimal
+            className={styles.subcategoriesStatus}
+            emptyMessage={t('pricing.wizard.stepCategory.noSubcategories')}
+            errorMessage={subcategoriesError}
+            loadingMessage={t('pricing.wizard.stepCategory.loadingSubcategories')}
+            status={subcategoriesStatus.status}
+          >
             <div className={styles.categoryRow}>
               {subcategories.map((subcategory) => (
                 <button
@@ -194,7 +206,7 @@ export const StepCategory = ({
                 </button>
               ))}
             </div>
-          )}
+          </StatusDisplay>
         </div>
       )}
 

@@ -7,6 +7,8 @@ import { createCheckoutSession, getCheckoutSession, updateCheckoutSession } from
 import type { CheckoutSessionDetails } from '@/api/services/checkout.types'
 import type { Package } from '@/api/services/packages'
 import { Footer } from '@/components/shared'
+import { useAsyncData } from '@/hooks/useAsyncData'
+import { useCheckoutError } from '@/hooks/useCheckoutError'
 
 import { PreLaunchBanner } from './components/PreLaunchBanner/PreLaunchBanner'
 import { PricingHeader } from './components/PricingHeader/PricingHeader'
@@ -26,6 +28,7 @@ import { usePackageAddons } from './hooks/usePackageAddons'
 import styles from './PricingPage.module.scss'
 import type { CheckoutSummaryPricing } from './types/checkoutSummaryPricing'
 import type { PricingContinueExtras } from './types/pricingContinueExtras'
+import type { StepConfig, StepComponentType, PricingPageContext } from './types/stepConfig.types'
 import type { SyncCheckoutOptions } from './types/syncCheckoutOptions'
 import { bootstrapPricingWizardFromStorage } from './utils/bootstrapPricingWizardFromStorage'
 import { buildCheckoutPatchPayload } from './utils/buildCheckoutPatchPayload'
@@ -58,12 +61,99 @@ const TOTAL_STEPS = 5
 
 const wizardBootstrap = bootstrapPricingWizardFromStorage()
 
+// Step configurations - Open/Closed compliant approach
+const STEP_CONFIGS: Record<number, StepConfig> = {
+  0: {
+    component: StepCategory as unknown as StepComponentType,
+    getProps: (context) => ({
+      isLoadingSubcategories: context.isLoadingSubcategories,
+      isSubmittingCheckout: context.isUpdatingCheckout,
+      selectedProduct: context.selectedProduct,
+      selectedSubcategoryId: context.selectedSubcategoryId,
+      subcategories: context.subcategories,
+      subcategoriesError: context.subcategoriesError,
+      onContinue: context.handleContinue,
+      onSelectProduct: context.handleSelectProduct,
+      onSelectSubcategory: context.handleSelectSubcategory,
+    }),
+  },
+  1: {
+    component: StepPackage as unknown as StepComponentType,
+    getProps: (context) => ({
+      billingPeriodSub: context.billingPeriodSub,
+      billingType: context.billingType,
+      catalogDurations: context.catalogDurations,
+      checkoutError: context.checkoutError ?? context.checkoutPatchError,
+      checkoutToken: context.checkoutToken,
+      isCreatingCheckout: context.isCreatingCheckout,
+      isLoadingPackages: context.isLoadingCatalogPackages,
+      isSubmittingCheckout: context.isUpdatingCheckout,
+      packages: context.catalogPackages,
+      packagesError: context.catalogPackagesError,
+      selectedDurationId: context.selectedDurationId,
+      selectedPackage: context.selectedPackage,
+      summaryPricing: context.summaryPricing,
+      onBillingTypeChange: context.handleBillingTypeChange,
+      onContinue: context.handleContinue,
+      onDurationChange: context.handleDurationChange,
+      onSelectPackage: context.handleSelectPackage,
+    }),
+  },
+  2: {
+    component: StepAddons as unknown as StepComponentType,
+    getProps: (context) => ({
+      addonsError: context.addonsError,
+      billingPeriodSub: context.billingPeriodSub,
+      isLoadingAddons: context.isLoadingAddons,
+      isSubmittingCheckout: context.isUpdatingCheckout,
+      packageAddons: context.packageAddons,
+      selectedAddonIds: context.selectedAddonIds,
+      selectedPackage: context.effectiveSelectedPackage,
+      summaryPricing: context.summaryPricing,
+      onContinue: context.handleContinue,
+      onToggleAddon: context.handleToggleAddon,
+    }),
+  },
+  3: {
+    component: StepContact as unknown as StepComponentType,
+    getProps: (context) => ({
+      billingPeriodSub: context.billingPeriodSub,
+      initialContactDetails: context.contactDetails,
+      isSubmittingCheckout: context.isUpdatingCheckout,
+      mainPlanName: context.mainPlanName,
+      selectedPackage: context.effectiveSelectedPackage,
+      summaryAddons: context.orderSummaryAddons,
+      summaryPricing: context.summaryPricing,
+      onContinue: (contact: ContactFormValues) => context.handleContinue({ contact }),
+    }),
+  },
+  4: {
+    component: StepPayment as unknown as StepComponentType,
+    getProps: (context) => ({
+      billingPeriodSub: context.billingPeriodSub,
+      isSubmittingCheckout: context.isUpdatingCheckout,
+      mainPlanName: context.mainPlanName,
+      selectedPackage: context.effectiveSelectedPackage,
+      summaryAddons: context.orderSummaryAddons,
+      summaryPricing: context.summaryPricing,
+      onEditAddons: () => {
+        context.setCurrentStep(2)
+        context.saveWizardDraft(2)
+      },
+      onEditPlan: () => {
+        context.setCurrentStep(1)
+        context.saveWizardDraft(1)
+      },
+      onPay: context.handlePay,
+    }),
+  },
+}
+
 export const PricingPage = (): JSX.Element => {
   const { i18n, t } = useTranslation()
   const [currentStep, setCurrentStep] = useState(0)
   const [selectedProduct, setSelectedProduct] = useState<ProductKey | null>(null)
   const [selectedSubcategoryId, setSelectedSubcategoryId] = useState<string | null>(null)
-  const [isLoadingCatalogPackages, setIsLoadingCatalogPackages] = useState(false)
   const [catalogPackagesError, setCatalogPackagesError] = useState<string | null>(null)
   const [contactDetails, setContactDetails] = useState<ContactFormValues | null>(null)
   const [selectedPackage, setSelectedPackage] = useState<Package | null>(null)
@@ -76,12 +166,28 @@ export const PricingPage = (): JSX.Element => {
   const [checkoutApiTotal, setCheckoutApiTotal] = useState<number | null>(() => wizardBootstrap.checkoutApiTotal)
   const [checkoutApiCurrency, setCheckoutApiCurrency] = useState<string | null>(() => wizardBootstrap.checkoutApiCurrency)
   const [isCreatingCheckout, setIsCreatingCheckout] = useState(false)
-  const [checkoutError, setCheckoutError] = useState<string | null>(null)
   const [isUpdatingCheckout, setIsUpdatingCheckout] = useState(false)
-  const [checkoutPatchError, setCheckoutPatchError] = useState<string | null>(null)
+
+  const { checkoutError, checkoutPatchError, setCheckoutError, setCheckoutPatchError, clearAllErrors: clearAllCheckoutErrors } = useCheckoutError()
   const catalogCategory = useMemo(() => (selectedProduct !== null ? PRODUCT_TO_CATALOG_CATEGORY[selectedProduct] : null), [selectedProduct])
 
   const { error: subcategoriesError, isLoading: isLoadingSubcategories, subcategories } = useCatalogSubcategories(catalogCategory)
+
+  const isCatalogFetchEnabled = catalogCategory !== null && selectedSubcategoryId !== null
+
+  const {
+    data: catalogPackagesResult,
+    isLoading: isLoadingCatalogPackages,
+    error: catalogPackagesFetchError,
+  } = useAsyncData(
+    () =>
+      getCatalogPackages({
+        category: catalogCategory!,
+        subcategory: selectedSubcategoryId!,
+      }),
+    [catalogCategory, selectedSubcategoryId],
+    { enabled: isCatalogFetchEnabled }
+  )
 
   const headerRef = useRef<HTMLDivElement>(null)
   const scrollAnchorRef = useRef<HTMLDivElement>(null)
@@ -264,80 +370,55 @@ export const PricingPage = (): JSX.Element => {
     }
   }, [catalogCategory, isLoadingSubcategories, selectedSubcategoryId, subcategories])
 
+  // Apply fetched catalog packages result to local state (derived side-effects)
   useEffect(() => {
-    if (catalogCategory === null || selectedSubcategoryId === null) {
+    if (catalogPackagesResult === null) {
+      if (catalogPackagesFetchError !== null) {
+        setCatalogDurations([])
+        setCatalogPackages([])
+        setCatalogPackagesError(t('pricing.wizard.stepPackage.error'))
+      }
+
       return
     }
 
-    let cancelled = false
+    const { durations, packages } = catalogPackagesResult
+    const mappedPackages = sortCatalogPackages(packages.map(mapCatalogPackageToPackage))
 
-    const loadCatalogPackages = async (): Promise<void> => {
-      setIsLoadingCatalogPackages(true)
-      setCatalogPackagesError(null)
+    setCatalogDurations(durations)
+    setCatalogPackages(mappedPackages)
+    setCatalogPackagesError(null)
 
-      try {
-        const { durations, packages } = await getCatalogPackages({
-          category: catalogCategory,
-          subcategory: selectedSubcategoryId,
-        })
+    setSelectedDurationId((current) => {
+      if (current !== null && durations.some((item) => item.id === current)) {
+        return current
+      }
 
-        if (cancelled) {
-          return
-        }
+      const defaultDuration = durations.find((item) => item.unit === 'month' && item.value === 12)
 
-        const mappedPackages = sortCatalogPackages(packages.map(mapCatalogPackageToPackage))
+      return defaultDuration?.id ?? durations[0]?.id ?? null
+    })
 
-        setCatalogDurations(durations)
-        setCatalogPackages(mappedPackages)
+    setSelectedPackage((current) => {
+      if (current !== null && mappedPackages.some((pkg) => pkg.id === current.id)) {
+        return current
+      }
 
-        setSelectedDurationId((current) => {
-          if (current !== null && durations.some((item) => item.id === current)) {
-            return current
-          }
+      const pendingPackageId = pendingPackageIdRef.current
 
-          const defaultDuration = durations.find((item) => item.unit === 'month' && item.value === 12)
+      if (pendingPackageId !== null) {
+        const restoredPackage = mappedPackages.find((pkg) => pkg.id === pendingPackageId) ?? null
 
-          return defaultDuration?.id ?? durations[0]?.id ?? null
-        })
+        if (restoredPackage !== null) {
+          pendingPackageIdRef.current = null
 
-        setSelectedPackage((current) => {
-          if (current !== null && mappedPackages.some((pkg) => pkg.id === current.id)) {
-            return current
-          }
-
-          const pendingPackageId = pendingPackageIdRef.current
-
-          if (pendingPackageId !== null) {
-            const restoredPackage = mappedPackages.find((pkg) => pkg.id === pendingPackageId) ?? null
-
-            if (restoredPackage !== null) {
-              pendingPackageIdRef.current = null
-
-              return restoredPackage
-            }
-          }
-
-          return null
-        })
-      } catch {
-        if (!cancelled) {
-          setCatalogDurations([])
-          setCatalogPackages([])
-          setCatalogPackagesError(t('pricing.wizard.stepPackage.error'))
-        }
-      } finally {
-        if (!cancelled) {
-          setIsLoadingCatalogPackages(false)
+          return restoredPackage
         }
       }
-    }
 
-    void loadCatalogPackages()
-
-    return () => {
-      cancelled = true
-    }
-  }, [catalogCategory, selectedSubcategoryId, t])
+      return null
+    })
+  }, [catalogPackagesFetchError, catalogPackagesResult, t])
 
   useEffect(() => {
     if (selectedPackage !== null) {
@@ -377,8 +458,7 @@ export const PricingPage = (): JSX.Element => {
 
     setSelectedPackage(pkg)
     setSelectedAddonIds({})
-    setCheckoutError(null)
-    setCheckoutPatchError(null)
+    clearAllCheckoutErrors()
 
     if (pkg === null) {
       clearStoredCheckoutSession()
@@ -414,8 +494,7 @@ export const PricingPage = (): JSX.Element => {
     const requestId = ++checkoutSyncRequestIdRef.current
 
     setIsCreatingCheckout(true)
-    setCheckoutPatchError(null)
-    setCheckoutError(null)
+    clearAllCheckoutErrors()
 
     try {
       const checkoutSyncOptions: SyncCheckoutOptions = { durationIdOverride: duration.id }
@@ -485,8 +564,7 @@ export const PricingPage = (): JSX.Element => {
     setCheckoutToken(null)
     setCheckoutApiTotal(null)
     setCheckoutApiCurrency(null)
-    setCheckoutError(null)
-    setCheckoutPatchError(null)
+    clearAllCheckoutErrors()
   }
 
   const handleSelectSubcategory = (subcategoryId: string): void => {
@@ -610,8 +688,7 @@ export const PricingPage = (): JSX.Element => {
     const requestId = ++checkoutSyncRequestIdRef.current
 
     setIsUpdatingCheckout(true)
-    setCheckoutPatchError(null)
-    setCheckoutError(null)
+    clearAllCheckoutErrors()
 
     try {
       const { patchPayload } = buildCheckoutSyncPayload(packageForSync, wizardStepIndex, options)
@@ -728,114 +805,63 @@ export const PricingPage = (): JSX.Element => {
   }
 
   const renderStep = (): JSX.Element => {
-    switch (currentStep) {
-      case 0:
-        return (
-          <StepCategory
-            isLoadingSubcategories={isLoadingSubcategories}
-            isSubmittingCheckout={isUpdatingCheckout}
-            selectedProduct={selectedProduct}
-            selectedSubcategoryId={selectedSubcategoryId}
-            subcategories={subcategories}
-            subcategoriesError={subcategoriesError}
-            onContinue={handleContinue}
-            onSelectProduct={handleSelectProduct}
-            onSelectSubcategory={handleSelectSubcategory}
-          />
-        )
-      case 1:
-        return (
-          <StepPackage
-            billingPeriodSub={billingPeriodSub}
-            billingType={billingType}
-            catalogDurations={catalogDurations}
-            checkoutError={checkoutError ?? checkoutPatchError}
-            checkoutToken={checkoutToken}
-            isCreatingCheckout={isCreatingCheckout}
-            isLoadingPackages={isLoadingCatalogPackages}
-            isSubmittingCheckout={isUpdatingCheckout}
-            packages={catalogPackages}
-            packagesError={catalogPackagesError}
-            selectedDurationId={selectedDurationId}
-            selectedPackage={selectedPackage}
-            summaryPricing={summaryPricing}
-            onBillingTypeChange={handleBillingTypeChange}
-            onContinue={handleContinue}
-            onDurationChange={handleDurationChange}
-            onSelectPackage={handleSelectPackage}
-          />
-        )
-      case 2:
-        return (
-          <StepAddons
-            addonsError={addonsError}
-            billingPeriodSub={billingPeriodSub}
-            isLoadingAddons={isLoadingAddons}
-            isSubmittingCheckout={isUpdatingCheckout}
-            packageAddons={packageAddons}
-            selectedAddonIds={selectedAddonIds}
-            selectedPackage={effectiveSelectedPackage}
-            summaryPricing={summaryPricing}
-            onContinue={handleContinue}
-            onToggleAddon={handleToggleAddon}
-          />
-        )
-      case 3:
-        return (
-          <StepContact
-            billingPeriodSub={billingPeriodSub}
-            initialContactDetails={contactDetails}
-            isSubmittingCheckout={isUpdatingCheckout}
-            mainPlanName={mainPlanName}
-            selectedPackage={effectiveSelectedPackage}
-            summaryAddons={orderSummaryAddons}
-            summaryPricing={summaryPricing}
-            onContinue={(contact) => handleContinue({ contact })}
-          />
-        )
-      case 4:
-        return (
-          <StepPayment
-            billingPeriodSub={billingPeriodSub}
-            isSubmittingCheckout={isUpdatingCheckout}
-            mainPlanName={mainPlanName}
-            selectedPackage={effectiveSelectedPackage}
-            summaryAddons={orderSummaryAddons}
-            summaryPricing={summaryPricing}
-            onEditAddons={() => {
-              setCurrentStep(2)
-              saveWizardDraft(2)
-            }}
-            onEditPlan={() => {
-              setCurrentStep(1)
-              saveWizardDraft(1)
-            }}
-            onPay={handlePay}
-          />
-        )
-      default:
-        return (
-          <StepPackage
-            billingPeriodSub={billingPeriodSub}
-            billingType={billingType}
-            catalogDurations={catalogDurations}
-            checkoutError={checkoutError ?? checkoutPatchError}
-            checkoutToken={checkoutToken}
-            isCreatingCheckout={isCreatingCheckout}
-            isLoadingPackages={isLoadingCatalogPackages}
-            isSubmittingCheckout={isUpdatingCheckout}
-            packages={catalogPackages}
-            packagesError={catalogPackagesError}
-            selectedDurationId={selectedDurationId}
-            selectedPackage={selectedPackage}
-            summaryPricing={summaryPricing}
-            onBillingTypeChange={handleBillingTypeChange}
-            onContinue={handleContinue}
-            onDurationChange={handleDurationChange}
-            onSelectPackage={handleSelectPackage}
-          />
-        )
+    // Build context object with all state and handlers needed by steps
+    const context: PricingPageContext = {
+      // State
+      currentStep,
+      selectedProduct,
+      selectedSubcategoryId,
+      selectedPackage,
+      effectiveSelectedPackage,
+      selectedAddonIds,
+      billingType,
+      catalogDurations,
+      catalogPackages,
+      selectedDurationId,
+      checkoutToken,
+      contactDetails,
+      packageAddons,
+      orderSummaryAddons,
+      summaryPricing,
+      billingPeriodSub,
+      mainPlanName,
+
+      // Loading states
+      isLoadingSubcategories,
+      isLoadingCatalogPackages,
+      isCreatingCheckout,
+      isUpdatingCheckout,
+      isLoadingAddons,
+
+      // Errors
+      subcategoriesError,
+      catalogPackagesError,
+      checkoutError,
+      checkoutPatchError,
+      addonsError,
+
+      // Data
+      subcategories,
+
+      // Handlers
+      handleContinue,
+      handleSelectProduct,
+      handleSelectSubcategory,
+      handleSelectPackage,
+      handleBillingTypeChange,
+      handleDurationChange,
+      handleToggleAddon,
+      handlePay,
+      saveWizardDraft,
+      setCurrentStep,
     }
+
+    // Get step configuration or fallback to default (step 1)
+    const stepConfig = STEP_CONFIGS[currentStep] ?? STEP_CONFIGS[1]
+    const StepComponent = stepConfig.component
+    const stepProps = stepConfig.getProps(context)
+
+    return <StepComponent {...stepProps} />
   }
 
   return (

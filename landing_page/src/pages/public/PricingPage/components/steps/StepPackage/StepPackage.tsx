@@ -3,6 +3,8 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import type { Package } from '@/api/services/packages'
+import { StatusDisplay } from '@/components/shared/StatusDisplay'
+import { useDataStatus } from '@/hooks/useDataStatus'
 
 import { OrderSummary } from '../../shared/OrderSummary'
 import { WizardStepLayout } from '../../shared/WizardStepLayout'
@@ -42,6 +44,12 @@ export const StepPackage = ({
   const showSlider = packages.length > visiblePackageCount
   const carousel = usePackageCarousel(showSlider)
   const setSelectedPackage = onSelectPackage ?? setInternalSelectedPackage
+
+  const packagesStatus = useDataStatus({
+    isLoading: isLoadingPackages,
+    error: packagesError,
+    data: packages,
+  })
 
   const formatPrice = (val: number): string => (val === 0 ? t('pricing.wizard.stepPackage.free') : summaryPricing.formatAmount(val))
 
@@ -91,12 +99,14 @@ export const StepPackage = ({
         <div className={styles.packagesLayout}>
           <div className={clsx(styles.contentRow, selectedPackage === null && styles.contentRowNoSummary)}>
             <div className={styles.cardsSection}>
-              {isLoadingPackages && <p className={styles.loadingState}>{t('pricing.wizard.stepPackage.loading')}</p>}
-              {packagesError !== null && !isLoadingPackages && <p className={styles.errorState}>{packagesError}</p>}
-              {!isLoadingPackages && packagesError === null && packages.length === 0 && (
-                <p className={styles.loadingState}>{t('pricing.wizard.stepPackage.summaryPlaceholder')}</p>
-              )}
-              {!isLoadingPackages && packagesError === null && packages.length > 0 && (
+              <StatusDisplay
+                minimal
+                className={styles.packagesStatus}
+                emptyMessage={t('pricing.wizard.stepPackage.summaryPlaceholder')}
+                errorMessage={packagesError}
+                loadingMessage={t('pricing.wizard.stepPackage.loading')}
+                status={packagesStatus.status}
+              >
                 <PackageCarousel
                   controls={
                     showSlider
@@ -116,7 +126,7 @@ export const StepPackage = ({
                   visiblePackageCount={visiblePackageCount}
                   onSelect={setSelectedPackage}
                 />
-              )}
+              </StatusDisplay>
 
               {showSlider && selectedPackage !== null && (
                 <div aria-hidden className={styles.scrollIndicator}>

@@ -1,6 +1,8 @@
+import { stripNonDigits } from '@/utils/stripNonDigits'
+
 /** Builds full phone string for availability API and checkout (e.g. +48121122121). */
 export const formatContactPhoneForAvailability = (phoneCountryCode: string, phone: string): string => {
-  const digits = phone.replace(/\D/g, '')
+  const digits = stripNonDigits(phone)
 
   if (digits === '') {
     return ''
@@ -34,8 +36,8 @@ export const parseContactPhoneFromStorage = (raw: string | null | undefined): { 
   const match = /^(\+\d{1,4})\s*(.*)$/.exec(trimmed)
 
   if (match !== null) {
-    return { phoneCountryCode: match[1], phone: match[2].replace(/\D/g, '') }
+    return { phoneCountryCode: match[1], phone: stripNonDigits(match[2]) }
   }
 
-  return { phoneCountryCode: '+48', phone: trimmed.replace(/\D/g, '') }
+  return { phoneCountryCode: '+48', phone: stripNonDigits(trimmed) }
 }

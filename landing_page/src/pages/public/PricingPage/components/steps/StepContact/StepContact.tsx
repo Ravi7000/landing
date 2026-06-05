@@ -3,6 +3,8 @@ import { AlertCircle } from 'lucide-react'
 import { useEffect, useId, useState } from 'react'
 import { Controller, useForm } from 'react-hook-form'
 
+import { useAddonsSummaryVisibility } from '@/hooks/useAddonsSummaryVisibility'
+
 import { checkContactAvailability, EMAIL_EXISTS_MESSAGE, PHONE_EXISTS_MESSAGE } from '../../../utils/checkContactAvailability'
 import { OrderSummary } from '../../shared/OrderSummary'
 import { WizardStepLayout } from '../../shared/WizardStepLayout'
@@ -55,7 +57,7 @@ export const StepContact = ({
   isSubmittingCheckout = false,
   onContinue,
 }: StepContactProps): JSX.Element => {
-  const [showAllAddonsInSummary, setShowAllAddonsInSummary] = useState(false)
+  const { showAllAddonsInSummary, setShowAllAddonsInSummary, canToggleAddonsSummary } = useAddonsSummaryVisibility(summaryAddons.length)
   const [isCheckingAvailability, setIsCheckingAvailability] = useState(false)
 
   const {
@@ -106,14 +108,6 @@ export const StepContact = ({
   }, [initialContactDetails, reset])
 
   const { formatAmount, isTotalLoading, mainPlanPrice, total } = summaryPricing
-
-  const canToggleAddonsSummary = summaryAddons.length > 1
-
-  useEffect(() => {
-    if (!canToggleAddonsSummary) {
-      setShowAllAddonsInSummary(false)
-    }
-  }, [canToggleAddonsSummary])
 
   const applyAvailabilityResult = (result: { ok: boolean; emailTaken: boolean; phoneTaken: boolean }): boolean => {
     if (result.emailTaken) {
@@ -176,164 +170,10 @@ export const StepContact = ({
   }
 
   return (
-    <WizardStepLayout className={styles.wideLayout} subtitle="Please share your basic contact details." title="Help us Get in Touch with You">
-      <div className={styles.layout}>
-        <form noValidate className={styles.formCard} id="pricing-contact-form" onSubmit={handleSubmit(onSubmit)}>
-          <div className={styles.formGrid}>
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="firstName">First Name</RequiredFieldLabel>
-              <input
-                aria-required
-                aria-invalid={errors.firstName !== undefined}
-                className={`${styles.input} ${errors.firstName !== undefined ? styles.inputError : ''}`}
-                id="firstName"
-                placeholder="Enter your first name"
-                type="text"
-                {...register('firstName')}
-              />
-              {errors.firstName !== undefined && <span className={styles.errorText}>{errors.firstName.message}</span>}
-            </div>
-
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="lastName">Last Name</RequiredFieldLabel>
-              <input
-                aria-required
-                aria-invalid={errors.lastName !== undefined}
-                className={`${styles.input} ${errors.lastName !== undefined ? styles.inputError : ''}`}
-                id="lastName"
-                placeholder="Enter your last name"
-                type="text"
-                {...register('lastName')}
-              />
-              {errors.lastName !== undefined && <span className={styles.errorText}>{errors.lastName.message}</span>}
-            </div>
-
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="email">Email</RequiredFieldLabel>
-              <input
-                aria-required
-                aria-invalid={errors.email !== undefined}
-                autoComplete="email"
-                className={`${styles.input} ${errors.email !== undefined ? styles.inputError : ''}`}
-                id="email"
-                inputMode="email"
-                placeholder="Enter your email"
-                type="text"
-                {...emailField}
-              />
-              {errors.email !== undefined && (
-                <span className={styles.errorText} role="alert">
-                  <AlertCircle aria-hidden size={14} strokeWidth={2} />
-                  {errors.email.message}
-                </span>
-              )}
-            </div>
-
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="dateOfBirth">Date of birth</RequiredFieldLabel>
-              <Controller
-                control={control}
-                name="dateOfBirth"
-                render={({ field }) => (
-                  <DateOfBirthInput
-                    hasError={errors.dateOfBirth !== undefined}
-                    id="dateOfBirth"
-                    value={field.value ?? ''}
-                    onBlur={field.onBlur}
-                    onChange={field.onChange}
-                  />
-                )}
-              />
-              {errors.dateOfBirth !== undefined && <span className={styles.errorText}>{errors.dateOfBirth.message}</span>}
-            </div>
-
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="phone">Phone Number</RequiredFieldLabel>
-              <Controller
-                control={control}
-                name="phone"
-                render={({ field: phoneNumberField }) => (
-                  <Controller
-                    control={control}
-                    name="phoneCountryCode"
-                    render={({ field: countryField }) => (
-                      <PhoneNumberInput
-                        countryCode={countryField.value}
-                        hasError={errors.phone !== undefined}
-                        id="phone"
-                        phone={phoneNumberField.value}
-                        onBlur={() => {
-                          phoneNumberField.onBlur()
-                          void verifyAvailabilityIfReady()
-                        }}
-                        onCountryCodeChange={countryField.onChange}
-                        onPhoneChange={phoneNumberField.onChange}
-                      />
-                    )}
-                  />
-                )}
-              />
-              {errors.phone !== undefined && <span className={styles.errorText}>{errors.phone.message}</span>}
-            </div>
-
-            <div className={styles.field}>
-              <label className={styles.label} htmlFor="preferredLanguage">
-                Preferred Language
-              </label>
-              <select
-                className={`${styles.select} ${errors.preferredLanguage !== undefined ? styles.inputError : ''}`}
-                id="preferredLanguage"
-                {...register('preferredLanguage')}
-              >
-                {PREFERRED_LANGUAGES.map((language) => (
-                  <option key={language.value} value={language.value}>
-                    {language.label}
-                  </option>
-                ))}
-              </select>
-              {errors.preferredLanguage !== undefined && <span className={styles.errorText}>{errors.preferredLanguage.message}</span>}
-            </div>
-
-            <div className={styles.field}>
-              <label className={styles.label} htmlFor="countryToSpecify">
-                Country To Specify
-              </label>
-              <Controller
-                control={control}
-                name="countryToSpecify"
-                render={({ field }) => <CountrySpecifyDropdown id="countryToSpecify" value={field.value} onChange={field.onChange} />}
-              />
-            </div>
-
-            <div className={styles.field}>
-              <RequiredFieldLabel htmlFor="address">Address</RequiredFieldLabel>
-              <input
-                aria-required
-                aria-invalid={errors.address !== undefined}
-                autoComplete="street-address"
-                className={`${styles.input} ${errors.address !== undefined ? styles.inputError : ''}`}
-                id="address"
-                placeholder="Enter your address"
-                type="text"
-                {...register('address')}
-              />
-              {errors.address !== undefined && <span className={styles.errorText}>{errors.address.message}</span>}
-            </div>
-
-            <div className={`${styles.field} ${styles.fieldFull}`}>
-              <label className={styles.label} htmlFor="message">
-                Messages
-              </label>
-              <textarea className={styles.textarea} id="message" placeholder="Write your message" {...register('message')} />
-            </div>
-          </div>
-
-          <div className={styles.formFooter}>
-            <SecureCheckoutIcon />
-            <span>Secure checkout | No spam | 24/7 support</span>
-          </div>
-        </form>
-
+    <WizardStepLayout
+      className={styles.wideLayout}
+      subtitle="Please share your basic contact details."
+      summary={
         <OrderSummary
           showChevrons
           addons={summaryAddons}
@@ -361,7 +201,164 @@ export const StepContact = ({
           selectedPackage={selectedPackage}
           total={total}
         />
-      </div>
+      }
+      title="Help us Get in Touch with You"
+    >
+      <form noValidate className={styles.formCard} id="pricing-contact-form" onSubmit={handleSubmit(onSubmit)}>
+        <div className={styles.formGrid}>
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="firstName">First Name</RequiredFieldLabel>
+            <input
+              aria-required
+              aria-invalid={errors.firstName !== undefined}
+              className={`${styles.input} ${errors.firstName !== undefined ? styles.inputError : ''}`}
+              id="firstName"
+              placeholder="Enter your first name"
+              type="text"
+              {...register('firstName')}
+            />
+            {errors.firstName !== undefined && <span className={styles.errorText}>{errors.firstName.message}</span>}
+          </div>
+
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="lastName">Last Name</RequiredFieldLabel>
+            <input
+              aria-required
+              aria-invalid={errors.lastName !== undefined}
+              className={`${styles.input} ${errors.lastName !== undefined ? styles.inputError : ''}`}
+              id="lastName"
+              placeholder="Enter your last name"
+              type="text"
+              {...register('lastName')}
+            />
+            {errors.lastName !== undefined && <span className={styles.errorText}>{errors.lastName.message}</span>}
+          </div>
+
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="email">Email</RequiredFieldLabel>
+            <input
+              aria-required
+              aria-invalid={errors.email !== undefined}
+              autoComplete="email"
+              className={`${styles.input} ${errors.email !== undefined ? styles.inputError : ''}`}
+              id="email"
+              inputMode="email"
+              placeholder="Enter your email"
+              type="text"
+              {...emailField}
+            />
+            {errors.email !== undefined && (
+              <span className={styles.errorText} role="alert">
+                <AlertCircle aria-hidden size={14} strokeWidth={2} />
+                {errors.email.message}
+              </span>
+            )}
+          </div>
+
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="dateOfBirth">Date of birth</RequiredFieldLabel>
+            <Controller
+              control={control}
+              name="dateOfBirth"
+              render={({ field }) => (
+                <DateOfBirthInput
+                  hasError={errors.dateOfBirth !== undefined}
+                  id="dateOfBirth"
+                  value={field.value ?? ''}
+                  onBlur={field.onBlur}
+                  onChange={field.onChange}
+                />
+              )}
+            />
+            {errors.dateOfBirth !== undefined && <span className={styles.errorText}>{errors.dateOfBirth.message}</span>}
+          </div>
+
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="phone">Phone Number</RequiredFieldLabel>
+            <Controller
+              control={control}
+              name="phone"
+              render={({ field: phoneNumberField }) => (
+                <Controller
+                  control={control}
+                  name="phoneCountryCode"
+                  render={({ field: countryField }) => (
+                    <PhoneNumberInput
+                      countryCode={countryField.value}
+                      hasError={errors.phone !== undefined}
+                      id="phone"
+                      phone={phoneNumberField.value}
+                      onBlur={() => {
+                        phoneNumberField.onBlur()
+                        void verifyAvailabilityIfReady()
+                      }}
+                      onCountryCodeChange={countryField.onChange}
+                      onPhoneChange={phoneNumberField.onChange}
+                    />
+                  )}
+                />
+              )}
+            />
+            {errors.phone !== undefined && <span className={styles.errorText}>{errors.phone.message}</span>}
+          </div>
+
+          <div className={styles.field}>
+            <label className={styles.label} htmlFor="preferredLanguage">
+              Preferred Language
+            </label>
+            <select
+              className={`${styles.select} ${errors.preferredLanguage !== undefined ? styles.inputError : ''}`}
+              id="preferredLanguage"
+              {...register('preferredLanguage')}
+            >
+              {PREFERRED_LANGUAGES.map((language) => (
+                <option key={language.value} value={language.value}>
+                  {language.label}
+                </option>
+              ))}
+            </select>
+            {errors.preferredLanguage !== undefined && <span className={styles.errorText}>{errors.preferredLanguage.message}</span>}
+          </div>
+
+          <div className={styles.field}>
+            <label className={styles.label} htmlFor="countryToSpecify">
+              Country To Specify
+            </label>
+            <Controller
+              control={control}
+              name="countryToSpecify"
+              render={({ field }) => <CountrySpecifyDropdown id="countryToSpecify" value={field.value} onChange={field.onChange} />}
+            />
+          </div>
+
+          <div className={styles.field}>
+            <RequiredFieldLabel htmlFor="address">Address</RequiredFieldLabel>
+            <input
+              aria-required
+              aria-invalid={errors.address !== undefined}
+              autoComplete="street-address"
+              className={`${styles.input} ${errors.address !== undefined ? styles.inputError : ''}`}
+              id="address"
+              placeholder="Enter your address"
+              type="text"
+              {...register('address')}
+            />
+            {errors.address !== undefined && <span className={styles.errorText}>{errors.address.message}</span>}
+          </div>
+
+          <div className={`${styles.field} ${styles.fieldFull}`}>
+            <label className={styles.label} htmlFor="message">
+              Messages
+            </label>
+            <textarea className={styles.textarea} id="message" placeholder="Write your message" {...register('message')} />
+          </div>
+        </div>
+
+        <div className={styles.formFooter}>
+          <SecureCheckoutIcon />
+          <span>Secure checkout | No spam | 24/7 support</span>
+        </div>
+      </form>
     </WizardStepLayout>
   )
 }

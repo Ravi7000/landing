@@ -1,6 +1,8 @@
 import clsx from 'clsx'
 import { ChevronDown } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
+
+import { useClickOutside } from '@/hooks'
 
 import { COUNTRIES_TO_SPECIFY, getCountryToSpecifyLabel } from './constants/countriesToSpecify'
 import type { CountrySpecifyDropdownProps } from './CountrySpecifyDropdown.types'
@@ -11,17 +13,8 @@ export const CountrySpecifyDropdown = ({ hasError = false, id, onChange, value }
   const wrapperRef = useRef<HTMLDivElement>(null)
   const selectedLabel = getCountryToSpecifyLabel(value)
 
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent): void => {
-      if (wrapperRef.current !== null && !wrapperRef.current.contains(event.target as Node)) {
-        setIsOpen(false)
-      }
-    }
-
-    document.addEventListener('mousedown', handleClickOutside)
-
-    return () => document.removeEventListener('mousedown', handleClickOutside)
-  }, [])
+  // Use custom hook instead of manual useEffect
+  useClickOutside(wrapperRef, () => setIsOpen(false))
 
   return (
     <div className={styles.countrySpecifyWrap} ref={wrapperRef}>

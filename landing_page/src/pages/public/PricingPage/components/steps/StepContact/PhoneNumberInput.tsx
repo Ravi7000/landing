@@ -2,6 +2,9 @@ import clsx from 'clsx'
 import { ChevronDown } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 
+import { useClickOutside } from '@/hooks'
+import { stripNonDigits } from '@/utils/stripNonDigits'
+
 import { filterPhoneCountries, getPhoneCountryByDialCode } from './constants/contactPhoneCountries'
 import type { ContactPhoneCountry } from './constants/contactPhoneCountries.types'
 import { CountryFlag } from './CountryFlag'
@@ -9,7 +12,7 @@ import type { PhoneNumberInputProps } from './PhoneNumberInput.types'
 import styles from './StepContact.module.scss'
 
 const formatPhoneDigits = (raw: string): string => {
-  const digits = raw.replace(/\D/g, '').slice(0, 15)
+  const digits = stripNonDigits(raw).slice(0, 15)
 
   if (digits.length <= 2) {
     return digits
@@ -65,18 +68,11 @@ export const PhoneNumberInput = ({
   const selectedCountry = getPhoneCountryByDialCode(countryCode)
   const { preferred, standard } = filterPhoneCountries(searchQuery)
 
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent): void => {
-      if (wrapperRef.current !== null && !wrapperRef.current.contains(event.target as Node)) {
-        setIsOpen(false)
-        setSearchQuery('')
-      }
-    }
-
-    document.addEventListener('mousedown', handleClickOutside)
-
-    return () => document.removeEventListener('mousedown', handleClickOutside)
-  }, [])
+  // Use custom hook for click outside detection
+  useClickOutside(wrapperRef, () => {
+    setIsOpen(false)
+    setSearchQuery('')
+  })
 
   useEffect(() => {
     if (isOpen) {

@@ -1,6 +1,8 @@
 import clsx from 'clsx'
 import { ChevronDown } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
+
+import { useClickOutside } from '@/hooks'
 
 import { COUNTRIES, getCountryFlagUrl } from './constants/countries'
 import type { CountrySelectProps } from './CountrySelect.types'
@@ -12,17 +14,8 @@ export const CountrySelect = ({ id, value, onChange }: CountrySelectProps): JSX.
 
   const selectedCountry = COUNTRIES.find((country) => country.code === value) ?? COUNTRIES.find((c) => c.code === 'us')!
 
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent): void => {
-      if (wrapperRef.current !== null && !wrapperRef.current.contains(event.target as Node)) {
-        setIsOpen(false)
-      }
-    }
-
-    document.addEventListener('mousedown', handleClickOutside)
-
-    return () => document.removeEventListener('mousedown', handleClickOutside)
-  }, [])
+  // Use custom hook instead of manual useEffect
+  useClickOutside(wrapperRef, () => setIsOpen(false))
 
   const handleSelect = (code: string): void => {
     onChange(code)

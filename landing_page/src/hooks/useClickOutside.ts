@@ -1,23 +1,30 @@
 import { useEffect, type RefObject } from 'react'
 
-export const useClickOutside = (ref: RefObject<HTMLElement | null>, onOutside: () => void): void => {
+/**
+ * Custom hook to handle click outside events for dropdowns, modals, etc.
+ * Automatically adds/removes event listeners and calls callback when user clicks outside.
+ *
+ * @param ref - React ref attached to the element to detect clicks outside of
+ * @param callback - Function to call when click outside is detected
+ * @param enabled - Optional flag to enable/disable the hook (default: true)
+ */
+export const useClickOutside = (ref: RefObject<HTMLElement>, callback: () => void, enabled = true): void => {
   useEffect(() => {
-    const handleOutside = (event: MouseEvent | TouchEvent): void => {
-      const target = event.target
+    if (!enabled) {
+      return
+    }
 
-      if (!(target instanceof Node) || ref.current === null || ref.current.contains(target)) {
-        return
+    const handleClickOutside = (event: MouseEvent): void => {
+      // Check if ref exists and clicked target is outside the ref element
+      if (ref.current && !ref.current.contains(event.target as Node)) {
+        callback()
       }
-
-      onOutside()
     }
 
-    document.addEventListener('mousedown', handleOutside)
-    document.addEventListener('touchstart', handleOutside)
+    // Use mousedown for better UX (triggers before click)
+    document.addEventListener('mousedown', handleClickOutside)
 
-    return () => {
-      document.removeEventListener('mousedown', handleOutside)
-      document.removeEventListener('touchstart', handleOutside)
-    }
-  }, [onOutside, ref])
+    // Cleanup listener on unmount or dependency change
+    return () => document.removeEventListener('mousedown', handleClickOutside)
+  }, [ref, callback, enabled])
 }
