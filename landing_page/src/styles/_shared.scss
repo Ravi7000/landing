@@ -1,0 +1,6 @@
+.arrowCircle {
+  @apply inline-flex items-center justify-center rounded-full bg-white text-black;
+  width: 24px;
+  height: 24px;
+  transition: all 0.2s ease;
+}

@@ -1,0 +1,8 @@
+dist
+node_modules
+src/index.js
+_worker.js
+postcss.config.js
+tailwind.config.js
+*.config.js
+.eslintrc.cjs

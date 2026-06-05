@@ -1,0 +1,36 @@
+.page {
+  @apply flex flex-col min-h-screen bg-white overflow-x-hidden;
+}
+
+.progressWrapper {
+  @apply w-full;
+  background: #fff;
+  position: relative;
+  z-index: 20;
+}
+
+.contentWithFooter {
+  @apply flex flex-col flex-grow relative;
+
+  &::before {
+    content: '';
+    @apply absolute inset-0 w-full;
+    background:
+      linear-gradient(180deg, #fff 0%, #fff 45%, rgba(255, 255, 255, 0.2) 65%, rgba(255, 255, 255, 0) 100%),
+      url(/assets/clouds_bottom-2.png) bottom center / 200% auto no-repeat;
+    opacity: 1;
+    pointer-events: none;
+    z-index: 1;
+
+    @media (max-width: 1023px) {
+      display: none;
+    }
+  }
+}
+
+.main {
+  @apply relative w-full flex-grow;
+  background: transparent;
+  z-index: 10;
+  padding-bottom: var(--spacing-4xl);
+}

@@ -1,0 +1,201 @@
+.wrapper {
+  @apply w-full flex flex-col overflow-hidden;
+
+  .headerSection {
+    margin-bottom: var(--spacing-xl);
+
+    &.desktop {
+      margin-bottom: 0;
+    }
+  }
+
+  .title {
+    @apply text-3xl font-semibold font-matter text-black leading-tight;
+    margin-bottom: var(--spacing-sm);
+
+    &.desktop {
+      @apply font-matter;
+      font-weight: 600;
+      font-size: 45px;
+      line-height: 1.2;
+      color: theme('colors.gray.900');
+      margin-bottom: 6px;
+    }
+  }
+
+  .subtitle {
+    @apply text-base font-normal font-funnel text-black leading-snug;
+    margin-bottom: var(--spacing-2xl);
+
+    &.desktop {
+      @apply font-funnel;
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 1.5;
+      color: theme('colors.gray.900');
+      margin-bottom: 30px;
+    }
+  }
+
+  .loginLabel {
+    @apply font-matter !important;
+    font-weight: 500 !important;
+    font-size: 20px !important;
+    color: theme('colors.gray.900') !important;
+  }
+
+  .loginInputWrapper {
+    input {
+      @apply font-funnel;
+      font-size: 15px !important;
+      font-weight: 400 !important;
+      color: theme('colors.gray.900') !important;
+      background-color: theme('colors.surface-field') !important;
+      border: 1px solid #eef2f5 !important;
+
+      &::placeholder {
+        @apply font-funnel;
+        color: #212121 !important;
+        font-size: 15px !important;
+        font-weight: 400 !important;
+        opacity: 1;
+      }
+    }
+  }
+
+  .inputsGroup {
+    @apply space-y-4;
+
+    &.desktop {
+      @apply space-y-6;
+    }
+  }
+
+  .toggleButtonDesktop {
+    @apply font-sans;
+  }
+
+  .passwordIcon {
+    @apply w-5 h-5 opacity-60;
+  }
+
+  .errorMessage {
+    @apply text-status-error text-sm font-matter;
+    margin-top: var(--spacing-lg);
+
+    &.desktop {
+      @apply text-red-500 font-medium;
+    }
+  }
+
+  .rememberRow {
+    @apply flex justify-between items-center;
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+
+    &.desktop {
+      @apply flex-row items-center gap-3;
+      margin-top: var(--spacing-xl);
+      margin-bottom: 38px;
+
+      @screen desktop {
+        margin-top: var(--spacing-xl);
+        margin-bottom: 38px;
+      }
+    }
+  }
+
+  .rememberLabel {
+    @apply text-sm font-normal font-matter text-black;
+
+    &.desktop {
+      @apply font-funnel;
+      font-weight: 400;
+      font-size: 15px;
+      color: #4f4f4f;
+    }
+  }
+
+  .forgotLink {
+    @apply text-abigel-teal text-sm font-normal font-matter;
+
+    &:hover {
+      @apply text-green-600;
+    }
+
+    &.desktop {
+      @apply font-funnel text-black;
+      font-weight: 400;
+      font-size: 18px;
+
+      &:hover {
+        @apply underline text-black;
+      }
+    }
+  }
+
+  .submitButtonDesktop {
+    @apply rounded-md font-matter;
+    width: calc(100% - 16px);
+    font-weight: 500;
+    font-size: 18px;
+    padding: var(--spacing-md) var(--spacing-lg);
+    margin-left: var(--spacing-sm);
+    margin-right: var(--spacing-sm);
+    margin-bottom: 50px;
+    background-color: theme('colors.black');
+    box-shadow: 0px 4px 24px rgba(167, 139, 250, 0.1);
+
+    &:hover,
+    &:focus {
+      background-color: theme('colors.black');
+    }
+  }
+
+  .submitButtonMobile {
+    @apply w-full rounded-md font-matter;
+    font-weight: 500;
+    font-size: 18px;
+    padding: var(--spacing-md) var(--spacing-lg);
+    margin-bottom: var(--spacing-2xl);
+    background-color: theme('colors.black');
+
+    &:hover,
+    &:focus {
+      background-color: theme('colors.black');
+    }
+  }
+
+  .promoBox {
+    @apply text-center border border-brand-green-light border-dashed rounded-base;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: var(--spacing-2xl);
+    padding: var(--spacing-lg) var(--spacing-xl);
+    background: linear-gradient(to bottom right, #ffffff 0%, #ffffff 25%, rgba(46, 204, 113, 0.3) 100%);
+    box-shadow: 0 10px 12px rgba(107, 114, 128, 0.2);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+
+    &.desktop {
+      margin-bottom: var(--spacing-xl);
+    }
+  }
+
+  .promoText {
+    @apply font-matter text-gray-900 leading-relaxed;
+    font-weight: 500;
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .promoLink {
+    @apply text-gray-900 font-matter;
+    font-weight: 500;
+    font-size: 15px;
+
+    &:hover {
+      @apply underline;
+    }
+  }
+}

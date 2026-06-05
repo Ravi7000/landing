@@ -1,0 +1,35 @@
+.wrapper {
+  @apply w-full flex flex-col items-center;
+  padding: 32px 24px 48px;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  @media (max-width: 900px) {
+    padding-bottom: 120px;
+  }
+}
+
+.title {
+  @apply font-matter font-medium text-center;
+  font-size: clamp(32px, 4.5vw, 45px);
+  margin-bottom: 8px;
+  background: linear-gradient(85deg, #000 0%, #525252 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  @media (max-width: 900px) {
+    font-size: 22px;
+  }
+}
+
+.subtitle {
+  @apply font-funnel font-normal text-center;
+  font-size: 16px;
+  color: var(--paragraphy-color);
+  margin-bottom: 36px;
+
+  @media (max-width: 900px) {
+    font-size: 14px;
+  }
+}

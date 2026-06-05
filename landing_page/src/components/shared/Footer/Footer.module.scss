@@ -1,0 +1,158 @@
+.footer {
+  @apply w-full bg-white mt-auto relative;
+  z-index: 2;
+  border-top: 1px solid theme('colors.gray.100');
+
+  @media (max-width: 1023px) {
+    background:
+      linear-gradient(180deg, #fff 0%, #fff 40%, rgba(255, 255, 255, 0.8) 70%, rgba(255, 255, 255, 0) 100%),
+      url('/assets/clouds_bottom.png') bottom center / cover no-repeat;
+  }
+
+  @screen desktop {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .footerInner {
+    @apply max-w-[1200px] mx-auto;
+    padding: var(--spacing-3xl) var(--spacing-xl);
+  }
+
+  .footerTop {
+    @apply flex flex-col gap-8;
+
+    @screen desktop {
+      @apply flex-row items-center justify-between;
+    }
+  }
+
+  .footerBrand {
+    @apply flex flex-col;
+    gap: var(--spacing-lg);
+
+    .footerLogo {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+      align-self: flex-start;
+    }
+
+    .footerSocials {
+      @apply flex items-center;
+      gap: var(--spacing-md);
+
+      .footerSocialLink {
+        @apply inline-flex items-center justify-center transition-opacity;
+        height: 20px;
+        width: auto;
+
+        img {
+          height: 100%;
+          width: auto;
+        }
+
+        &:hover {
+          @apply opacity-70;
+        }
+      }
+    }
+  }
+
+  .footerNav {
+    @apply flex flex-col;
+    gap: var(--spacing-md);
+
+    @screen desktop {
+      @apply flex-row items-center;
+      gap: var(--spacing-2xl);
+    }
+
+    .footerNavLink {
+      @apply font-funnel text-base font-normal no-underline transition-colors;
+      color: var(--paragraphy-color);
+
+      &:hover {
+        @apply opacity-70;
+      }
+    }
+  }
+
+  .footerNewsletter {
+    @apply flex flex-col;
+    gap: var(--spacing-md);
+
+    .newsletterTitle {
+      @apply font-matter font-semibold text-sm text-text-primary;
+    }
+
+    .newsletterForm {
+      @apply flex items-stretch bg-white border border-gray-200 rounded-[13px] overflow-hidden;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+      .newsletterInput {
+        @apply flex-1 text-sm font-funnel bg-transparent border-0;
+        padding: 12px 20px;
+        min-width: 0;
+
+        &::placeholder {
+          color: theme('colors.gray.600');
+          font-weight: 400;
+        }
+
+        &:focus {
+          @apply outline-none;
+        }
+      }
+
+      .newsletterButton {
+        @apply font-matter font-semibold text-sm bg-gray-100/50 text-black border-l border-gray-200 cursor-pointer transition-colors whitespace-nowrap;
+        padding: 12px 24px;
+        min-height: 100%;
+
+        &:hover:not(:disabled) {
+          @apply bg-gray-100;
+        }
+
+        &:disabled {
+          @apply opacity-60 cursor-not-allowed;
+        }
+      }
+    }
+
+    .newsletterError {
+      @apply font-funnel text-xs text-red-600;
+      margin: 0;
+    }
+
+    .newsletterSuccess {
+      @apply flex items-center font-funnel text-xs rounded-full;
+      gap: var(--spacing-sm);
+      color: #008a3c;
+      background-color: #e9fff2;
+      padding: 8px 16px;
+      width: fit-content;
+
+      .successCheck {
+        @apply inline-flex items-center justify-center rounded-full bg-[#008a3c] text-white;
+        width: 16px;
+        height: 16px;
+        font-size: 10px;
+      }
+    }
+  }
+
+  .footerBottom {
+    @apply text-center;
+    margin-top: var(--spacing-3xl);
+    padding-top: var(--spacing-xl);
+    border-top: 1px solid theme('colors.gray.100');
+
+    .copyright {
+      @apply font-funnel font-light;
+      font-size: 12px;
+      color: var(--paragraphy-color);
+    }
+  }
+}

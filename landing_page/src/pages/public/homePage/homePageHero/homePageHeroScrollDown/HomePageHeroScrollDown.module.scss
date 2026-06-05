@@ -1,0 +1,46 @@
+@keyframes scrollBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.wrapper {
+  position: absolute;
+  bottom: 58px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+  z-index: 5;
+
+  .label {
+    font-family: theme('fontFamily.funnel');
+    font-weight: 400;
+    font-size: 16px;
+    color: theme('colors.white');
+  }
+
+  .button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    transition: transform 0.2s ease;
+
+    &:hover {
+      transform: translateY(2px);
+    }
+  }
+
+  .icon {
+    animation: scrollBounce 1.8s ease-in-out infinite;
+  }
+}

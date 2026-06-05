@@ -1,0 +1,38 @@
+.wrapper {
+  &.checkboxWrapper {
+    @apply inline-flex items-center gap-2 cursor-pointer;
+  }
+
+  .input {
+    @apply sr-only;
+  }
+
+  .box {
+    @apply w-5 h-5 rounded-sm border bg-white flex items-center justify-center flex-shrink-0 transition-all cursor-pointer;
+    border-color: theme('colors.gray.500');
+
+    .checkIcon {
+      @apply text-white transition-opacity;
+    }
+
+    .checkIconVisible {
+      @apply opacity-100;
+    }
+
+    .checkIconHidden {
+      @apply opacity-0;
+    }
+  }
+
+  .input:checked ~ .box {
+    @apply bg-brand-green border-brand-green;
+  }
+
+  .input:disabled ~ .box {
+    @apply opacity-50 cursor-not-allowed;
+  }
+
+  .labelText {
+    @apply text-sm font-funnel text-text-primary;
+  }
+}

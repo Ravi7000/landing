@@ -1,0 +1,116 @@
+.packageCard {
+  @apply flex flex-col h-full;
+  border-radius: 16px;
+  padding: 20px 22px 18px;
+}
+
+.cardBody {
+  @apply flex flex-col flex-1 w-full;
+  min-height: 400px;
+}
+
+.cardTop {
+  @apply flex flex-col items-start flex-1 w-full;
+  min-height: 0;
+}
+
+.packageTag {
+  @apply inline-block font-matter font-medium uppercase self-start text-xs text-text-label;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  background: #f0fdf2;
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin-bottom: 14px;
+}
+
+.priceRow {
+  @apply flex items-baseline gap-2;
+  margin-bottom: 10px;
+}
+
+.price {
+  @apply font-funnel font-semibold text-black text-price-display;
+  font-size: 28px;
+  line-height: theme('fontSize.price-display[1].lineHeight');
+}
+
+.originalPrice {
+  @apply font-funnel font-normal line-through text-sm;
+  color: #9ca3af;
+}
+
+.discountBadge {
+  @apply inline-flex items-center justify-center font-matter font-semibold text-white self-start text-3xs;
+  line-height: theme('fontSize.3xs[1].lineHeight');
+  text-align: center;
+  background: #2ecc71;
+  border-radius: 2px;
+  padding: 4px 16px;
+  min-width: 190px;
+  margin-bottom: 14px;
+}
+
+.offerDescription {
+  @apply font-funnel font-normal w-full text-sm;
+  color: var(--paragraphy-color);
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+
+.featureTitle {
+  @apply font-matter font-medium text-black w-full text-feature;
+  line-height: theme('fontSize.feature[1].lineHeight');
+  margin-bottom: 12px;
+}
+
+.featureList {
+  @apply flex flex-col list-none p-0 m-0 w-full;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.featureItem {
+  @apply flex items-center gap-3 font-matter font-normal text-sm;
+  line-height: 1.55;
+  color: var(--paragraphy-color);
+}
+
+.featureIconIncluded {
+  @apply flex-shrink-0;
+  display: block;
+  width: 13px;
+  height: 13px;
+  margin-top: 2px;
+}
+
+.featureIconExcluded {
+  @apply flex-shrink-0;
+  color: #d1d5db;
+  margin-top: 2px;
+}
+
+.getStartedBtn {
+  @apply inline-flex items-center justify-center font-matter font-medium w-full cursor-pointer transition-all text-base;
+  border-radius: 13px;
+  padding: 10px 24px;
+  background: transparent;
+  color: #111;
+  border: 1px solid #111;
+  margin-top: auto;
+
+  &:hover {
+    opacity: 0.7;
+  }
+}
+
+.getStartedBtnSelected {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+
+  &:hover {
+    opacity: 0.85;
+  }
+}

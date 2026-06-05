@@ -1,0 +1,138 @@
+.wrapper {
+  @apply bg-abigel-bg min-h-screen overflow-x-hidden;
+  position: relative;
+
+  .desktopMain {
+    @apply hidden desktop:flex w-full h-screen items-stretch overflow-hidden;
+
+    .desktopImageSection {
+      @apply flex-1 basis-1/2 overflow-hidden items-stretch;
+    }
+
+    .desktopFormSection {
+      @apply flex-1 basis-1/2 flex items-center justify-center overflow-hidden;
+      padding: 0;
+
+      .desktopFormOuter {
+        @apply w-full h-full flex justify-center items-center;
+
+        .desktopFormCard {
+          @apply bg-white w-full h-full flex flex-col overflow-hidden;
+          padding: var(--spacing-2xl);
+
+          @screen desktop-large {
+            padding: var(--spacing-3xl);
+          }
+          position: relative;
+
+          .desktopBackLink {
+            @apply absolute left-0 top-0 z-10;
+            margin-left: var(--spacing-2xl);
+            margin-top: 60px;
+
+            .desktopBackIcon {
+              @apply w-10 h-10;
+            }
+          }
+
+          .desktopFormContent {
+            @apply flex-1 flex flex-col justify-center items-center w-full max-w-[500px] mx-auto;
+
+            > form {
+              transform: translateY(-80px);
+            }
+          }
+
+          .desktopFooter {
+            @apply mt-auto text-center flex items-center justify-center relative;
+            height: 60px;
+            padding-top: 0;
+            margin-left: calc(-1 * var(--spacing-2xl));
+            margin-right: calc(-1 * var(--spacing-2xl));
+            margin-bottom: calc(-1 * var(--spacing-2xl));
+            width: calc(100% + 2 * var(--spacing-2xl));
+
+            &::before {
+              content: '';
+              @apply absolute top-0 border-t border-slate-200;
+              left: 40px;
+              right: 40px;
+            }
+
+            @screen desktop-large {
+              margin-left: calc(-1 * var(--spacing-3xl));
+              margin-right: calc(-1 * var(--spacing-3xl));
+              margin-bottom: calc(-1 * var(--spacing-3xl));
+              width: calc(100% + 2 * var(--spacing-3xl));
+            }
+
+            .desktopFooterText {
+              @apply text-base font-normal font-matter;
+              color: rgba(0, 0, 0, 0.6);
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .mobileMain {
+    @apply desktop:hidden flex flex-col min-h-screen bg-abigel-bg overflow-hidden;
+    position: relative;
+
+    .mobileImageContainer {
+      @apply w-full min-h-[320px] max-h-[420px] flex-shrink-0 overflow-hidden;
+      position: relative;
+      height: 40vh;
+
+      &::after {
+        content: '';
+        @apply absolute bottom-0 left-0 right-0 h-full pointer-events-none z-10;
+        background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.2), white);
+        animation: gradient-slide-up;
+      }
+    }
+
+    .mobileBackSection {
+      @apply z-20;
+      margin-top: -120px;
+      margin-bottom: var(--spacing-4xl);
+      padding: var(--spacing-md) 15px;
+      position: relative;
+
+      .mobileBackLink {
+        @apply inline-flex items-center gap-[5px] p-[7px_10px] backdrop-blur-sm rounded-[25px] shadow-sm transition-all;
+        background: rgba(255, 255, 255, 0.3);
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.95);
+        }
+
+        .mobileBackIcon {
+          @apply w-5 h-5 grayscale brightness-0;
+        }
+
+        .mobileBackText {
+          @apply text-base font-medium font-matter text-black;
+        }
+      }
+    }
+
+    .mobileFormContainer {
+      @apply flex-1 bg-white z-10 rounded-t-[32px];
+      padding: 0 15px 15px 15px;
+      box-shadow: 0 -10px 20px rgba(0, 0, 0, 0.02);
+
+      .mobileFooter {
+        @apply border-t border-slate-100 text-center;
+        padding-top: var(--spacing-2xl);
+        padding-bottom: var(--spacing-2xl);
+
+        .mobileFooterText {
+          @apply text-sm font-normal font-matter;
+          color: rgba(0, 0, 0, 0.6);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+.sectionBg {
+  background-image: url('/assets/homePage/clouds_bg.png');
+  background-size: 100% auto;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
+
+.content {
+  margin-top: 140px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.leftBox {
+  position: relative;
+  width: 100%;
+  max-width: 891px;
+  height: 506px;
+  min-width: 0;
+  flex-shrink: 1;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 95%;
+    height: 100%;
+    background: radial-gradient(ellipse, #d0e5d9 0%, #d0e5d9 40%, transparent 80%);
+    filter: drop-shadow(180px -170px 25px #d0e5d9);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .imageFrame {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 30px 30px #dfe1df);
+  }
+
+  .weddingImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  .playButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 120px;
+    height: 120px;
+    box-sizing: content-box;
+    border-radius: 50%;
+    background-color: theme('colors.white');
+    background-clip: padding-box;
+    border: 15px solid rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: theme('colors.brand-green');
+
+    .playIcon {
+      width: auto;
+      height: 45px;
+      flex-shrink: 0;
+      transform: translateX(4px);
+    }
+  }
+}
+
+.rightBox {
+  padding-left: 115px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+.rightItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 33px;
+  width: 218px;
+
+  &:first-child {
+    -webkit-mask-image: radial-gradient(ellipse 180% 75% at calc(50% - 13px) 0%, transparent 0%, transparent 30%, black 70%, black 100%);
+    mask-image: radial-gradient(ellipse 180% 75% at calc(50% - 13px) 0%, transparent 0%, transparent 30%, black 70%, black 100%);
+  }
+
+  &:last-child {
+    -webkit-mask-image: linear-gradient(to bottom, black 0%, black 80%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 0%, black 80%, transparent 100%);
+  }
+
+  .rightImageWrapper {
+    width: 218px;
+    height: 147px;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .rightImage {
+    display: block;
+  }
+
+  .rightLabel {
+    width: 100%;
+    font-family: theme('fontFamily.matter');
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 24px;
+    color: theme('colors.text-primary');
+    text-align: center;
+    margin: 0;
+  }
+}

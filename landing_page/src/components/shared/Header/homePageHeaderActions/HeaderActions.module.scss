@@ -1,0 +1,108 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+
+  .activeCodePill {
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    padding: 10px;
+    border-radius: 13px;
+    background-color: theme('colors.white');
+    border: 1px dashed rgba(0, 0, 0, 0.42);
+    font-family: theme('fontFamily.matter');
+    font-weight: 500;
+    font-size: 16px;
+    color: theme('colors.text-primary');
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease,
+      border-color 0.2s ease;
+
+    &:hover {
+      background-color: theme('colors.text-primary');
+      border-color: rgba(255, 255, 255, 0.42);
+      color: theme('colors.white');
+    }
+  }
+
+  .cartButton {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+
+    .cartIconWrapper {
+      position: relative;
+      width: 24px;
+      height: 24px;
+      display: flex;
+
+      .cartIcon {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      .cartBadge {
+        position: absolute;
+        top: -4px;
+        right: -4px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: theme('colors.brand-green-light');
+        color: theme('colors.black');
+        font-family: theme('fontFamily.matter');
+        font-weight: 600;
+        font-size: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    .cartLabel {
+      font-family: theme('fontFamily.matter');
+      font-weight: 500;
+      font-size: 16px;
+      color: theme('colors.white');
+    }
+  }
+
+  .loginButton {
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    padding: 10px 20px;
+    border-radius: 13px;
+    background-color: theme('colors.black');
+    color: theme('colors.white');
+    border: none;
+    font-family: theme('fontFamily.matter');
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+
+    .loginArrow {
+      transition: filter 0.2s ease;
+    }
+
+    &:hover {
+      background-color: theme('colors.white');
+      color: theme('colors.black');
+
+      .loginArrow {
+        filter: invert(1);
+      }
+    }
+  }
+}

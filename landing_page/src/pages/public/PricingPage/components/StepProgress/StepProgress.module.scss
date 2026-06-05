@@ -1,0 +1,176 @@
+.wrapper {
+  @apply w-full;
+  position: relative;
+  padding: 20px 24px 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 1023px) {
+    padding: 16px 16px 12px;
+  }
+}
+
+.backArrow {
+  display: inline-flex;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-width: 1px;
+  border-style: solid;
+  border-color: transparent;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+  position: absolute;
+  left: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  background-color: rgb(217 217 217 / 20%);
+  border-radius: 5px;
+  flex-shrink: 0;
+  z-index: 30;
+
+  &.hidden {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  @media (max-width: 1023px) {
+    display: none;
+  }
+}
+
+.backArrowIcon {
+  display: block;
+  width: 16px;
+  height: 8px;
+}
+
+.stepsRow {
+  @apply flex items-end justify-center w-full;
+  gap: 0;
+
+  @media (max-width: 1023px) {
+    @apply justify-between overflow-visible;
+    padding-bottom: 0;
+  }
+}
+
+.stepItem {
+  @apply flex items-end;
+
+  @media (max-width: 1023px) {
+    // flex: 1;
+    min-width: 0;
+  }
+
+  &:not(.stepItemFirst) {
+    flex: 1;
+    max-width: 200px;
+  }
+
+  @media (max-width: 1023px) {
+    &:not(.stepItemFirst) {
+      max-width: none;
+    }
+  }
+}
+
+.connector {
+  @apply flex-1;
+  height: 2px;
+  background: #e5e7eb;
+  margin: 0 12px 14px;
+  transition: background 0.3s;
+  min-width: 40px;
+
+  @media (max-width: 1023px) {
+    min-width: 8px;
+    margin: 0 0px 8px;
+  }
+
+  &.connectorDone {
+    background: #22c55e;
+  }
+
+  &.connectorNext {
+    background: #dcfce7;
+  }
+}
+
+.stepColumn {
+  @apply flex flex-col items-start;
+  width: 28px;
+  position: relative;
+  gap: 2px;
+
+  @media (max-width: 1023px) {
+    width: auto;
+    min-width: 0;
+    align-items: center;
+  }
+}
+
+.stepLabel {
+  @apply font-funnel font-semibold;
+  font-size: 13px;
+  color: #44506a;
+  white-space: nowrap;
+
+  @media (max-width: 767px) {
+    font-size: 10px;
+  }
+}
+
+.stepName {
+  @apply font-matter font-normal;
+  font-size: 17px;
+  color: #000;
+  white-space: nowrap;
+
+  @media (max-width: 767px) {
+    font-size: 12px;
+    max-width: 62px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+.stepCircle {
+  @apply inline-flex items-center justify-center transition-all border-0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-top: 4px;
+  cursor: default;
+
+  &.stepCircleDone {
+    background: #22c55e;
+    color: #111;
+  }
+
+  &.stepCircleFuture {
+    background: white;
+    border: 2px solid #d1d5db;
+    color: transparent;
+  }
+
+  &.stepCircleClickable {
+    cursor: pointer;
+
+    &:hover {
+      background: #16a34a;
+    }
+  }
+
+  &:disabled {
+    cursor: default;
+  }
+
+  @media (max-width: 1023px) {
+    width: 18px;
+    height: 18px;
+  }
+}

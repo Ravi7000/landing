@@ -1,0 +1,63 @@
+.header {
+  @apply w-full bg-white border-b border-gray-100;
+  z-index: 50;
+
+  .inner {
+    @apply flex items-center justify-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 24px;
+  }
+
+  .logoLink {
+    @apply inline-flex items-center;
+    height: 47px;
+    text-decoration: none;
+
+    @media (max-width: 1023px) {
+      height: 32px;
+    }
+
+    .logo {
+      display: block;
+      height: 100%;
+      width: auto;
+      object-fit: contain;
+    }
+  }
+
+  .actions {
+    @apply flex items-center;
+    gap: 16px;
+  }
+
+  .viewOrderBtn {
+    @apply inline-flex items-center gap-2 font-funnel font-medium text-sm text-black bg-transparent border-0 cursor-pointer transition-opacity;
+    position: relative;
+    padding: 0;
+
+    &:hover {
+      @apply opacity-70;
+    }
+  }
+
+  .cartBadge {
+    @apply inline-flex items-center justify-center rounded-full bg-green-500 text-white font-matter font-bold;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    top: -6px;
+    right: -10px;
+  }
+
+  .contactBtn {
+    @apply inline-flex items-center justify-center font-matter font-semibold text-sm text-white bg-black transition-opacity no-underline;
+    padding: 10px 22px;
+    border-radius: 13px;
+
+    &:hover {
+      @apply opacity-80;
+    }
+  }
+}

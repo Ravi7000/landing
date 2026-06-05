@@ -1,0 +1,616 @@
+.layout {
+  @apply w-full;
+  display: grid;
+  grid-template-columns: 1fr 376px;
+  gap: 36px;
+  align-items: start;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.layoutSingle {
+  @apply w-full gap-6;
+  display: grid;
+  grid-template-columns: 1fr 376px;
+  align-items: stretch;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.summaryColumn {
+  @apply flex min-h-0;
+  align-items: flex-start;
+
+  @media (max-width: 900px) {
+    display: none;
+  }
+}
+
+.paymentCard {
+  @apply w-full;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 38px -2px #0000000d;
+  padding: 28px 28px 24px;
+}
+
+.section {
+  margin-bottom: 20px;
+
+  &:last-of-type {
+    margin-bottom: 0;
+  }
+}
+
+.sectionTitle {
+  @apply font-matter font-semibold;
+  font-size: 20px;
+  color: #212121;
+  margin-bottom: 20px;
+
+  @media (max-width: 900px) {
+    font-size: 18px;
+  }
+}
+
+.cardInfoTitle {
+  margin-bottom: 14px;
+}
+
+.billingAddressTitle {
+  @apply font-matter;
+  font-size: 18px;
+  font-weight: 500;
+  color: #212121;
+  margin-bottom: 8px;
+}
+
+.field {
+  @apply flex flex-col;
+  gap: 8px;
+}
+
+.label {
+  @apply font-matter font-medium;
+  font-size: 18px;
+  color: #111;
+}
+
+.input,
+.select {
+  @apply font-funnel w-full border outline-none;
+  font-size: 14px;
+  color: #111;
+  background: #f6f9fc;
+  border: 1px solid #eef2f5;
+  border-radius: 8px;
+  padding: 12px 14px;
+
+  &::placeholder {
+    color: #9ca3af;
+  }
+
+  &:focus {
+    border-color: #cbd5e1;
+  }
+}
+
+.methodGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 23px 12px;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (max-width: 420px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.methodOption {
+  @apply border cursor-pointer text-left;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  transition: border-color 0.15s ease;
+
+  &:hover {
+    border-color: #cbd5e1;
+  }
+}
+
+.methodOptionSelected {
+  border: 1px solid #2ecc71;
+  background: #f9fffb;
+  box-shadow: 0px 4px 38px -2px #0000000d;
+}
+
+.methodLeft {
+  @apply flex items-center gap-4 min-w-0;
+}
+
+.methodIcon {
+  @apply flex items-center justify-center flex-shrink-0;
+}
+
+.methodIconCard {
+  width: 27px;
+  height: 17px;
+
+  svg {
+    display: block;
+    width: 27px;
+    height: 17px;
+  }
+}
+
+.methodIconImage {
+  width: auto;
+  max-width: 35px;
+  height: 28px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.methodLabel {
+  @apply font-matter font-medium;
+  font-size: 12px;
+  color: #212121;
+  line-height: 1.2;
+}
+
+.methodSub {
+  @apply font-funnel;
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.radio {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  border: 2px solid #cbd5e1;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radioSelected {
+  border-color: #2ecc71;
+
+  &::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    border-radius: 9999px;
+    background: #2ecc71;
+    display: block;
+  }
+}
+
+.cardNumberWrap {
+  position: relative;
+
+  .input {
+    padding-right: 120px;
+  }
+}
+
+.cardBrands {
+  @apply absolute pointer-events-none;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 112px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.rowTwo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+
+  @media (max-width: 640px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.countrySelectWrap {
+  position: relative;
+  width: 100%;
+}
+
+.countrySelectTrigger {
+  @apply flex items-center w-full border cursor-pointer text-left font-funnel;
+  gap: 10px;
+  padding: 12px 14px;
+  background: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #111;
+}
+
+.countryFlag {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.countryName {
+  @apply font-funnel;
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+  color: #111;
+}
+
+.countryChevron {
+  color: #9ca3af;
+  flex-shrink: 0;
+  transition: transform 0.15s ease;
+}
+
+.countryChevronOpen {
+  transform: rotate(180deg);
+}
+
+.countryDropdown {
+  @apply absolute z-20 w-full;
+  top: calc(100% + 4px);
+  left: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 4px;
+  margin: 0;
+  list-style: none;
+}
+
+.countryOption {
+  @apply flex items-center w-full border-0 bg-transparent cursor-pointer text-left font-funnel;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #111;
+
+  &:hover {
+    background: #f8f9fa;
+  }
+}
+
+.countryOptionSelected {
+  background: #f0fdf4;
+}
+
+.manualTransferSection {
+  margin-top: 50px;
+}
+
+.manualTransferTitle {
+  @apply font-matter font-semibold;
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 20px;
+
+  @media (max-width: 900px) {
+    font-size: 18px;
+  }
+}
+
+.manualTransferCard {
+  border-radius: 10px;
+  border: 1px solid #9de5b6;
+  background: #effff4;
+  padding: 24px 26px;
+
+  @media (max-width: 900px) {
+    padding: 14px 16px;
+  }
+}
+
+.manualTransferCardTitle {
+  @apply font-matter font-semibold;
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 6px;
+
+  @media (max-width: 900px) {
+    font-size: 16px;
+  }
+}
+
+.manualTransferBody {
+  @apply font-funnel font-normal;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #23344a;
+  margin-bottom: 14px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 900px) {
+    font-size: 10px;
+  }
+}
+
+.blikInfoCard {
+  border-radius: 10px;
+  border: 1px solid #d9e2ea;
+  background: #f3f7fb;
+  padding: 24px 26px;
+}
+
+.blikInfoTitle {
+  @apply font-matter font-semibold;
+  font-size: 18px;
+  color: #2f4f6f;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.blikInfoBody {
+  @apply font-funnel font-normal;
+  font-size: 14px;
+  line-height: 1.35;
+  color: #2f4f6f;
+  text-align: center;
+}
+
+.blikInputSection {
+  margin-top: 20px;
+}
+
+.blikInputTitle {
+  @apply font-matter font-semibold;
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 10px;
+}
+
+.blikInput {
+  @apply font-matter w-full border outline-none text-center;
+  font-size: 20px;
+  letter-spacing: 5px;
+  color: #212121;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+
+  &::placeholder {
+    color: #94a3b8;
+  }
+}
+
+.blikTestCard {
+  margin-top: 18px;
+  border-radius: 10px;
+  border: 1px solid #d9e2ea;
+  border-left: 4px solid #22c55e;
+  background: #f8fafc;
+  padding: 16px 20px 18px;
+}
+
+.blikTestTitle {
+  @apply font-matter font-semibold;
+  font-size: 15px;
+  color: #2f4f6f;
+  margin-bottom: 12px;
+}
+
+.blikCodeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 10px 12px;
+}
+
+.blikCodeBtn {
+  @apply border cursor-pointer text-left bg-white;
+  border: 1px solid #dbe4ee;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.blikCodeValue {
+  @apply font-matter font-semibold block;
+  font-size: 18px;
+  color: #22c55e;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.blikCodeLabel {
+  @apply font-funnel font-medium block;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.1;
+}
+
+.blikHint {
+  @apply font-funnel italic;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 12px;
+}
+
+.paymentFooter {
+  @apply flex flex-col items-center;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #f1f5f9;
+  gap: 8px;
+}
+
+.poweredBy {
+  @apply font-funnel;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.footerLinks {
+  @apply flex items-center gap-6;
+}
+
+.footerLink {
+  @apply font-funnel border-0 bg-transparent cursor-pointer p-0;
+  font-size: 12px;
+  color: #64748b;
+
+  &:hover {
+    color: #111;
+  }
+}
+
+.terms {
+  @apply flex gap-2 items-center;
+  margin-top: 16px;
+  margin-bottom: 16px;
+
+  @media (max-width: 900px) {
+    margin-bottom: 82px;
+  }
+}
+
+.termsCheckbox {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: #22c55e;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.termsText {
+  @apply font-funnel font-normal;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #212121;
+}
+
+.payBtn {
+  @apply inline-flex items-center justify-center gap-2 font-matter font-medium text-white border-0 cursor-pointer transition-opacity;
+  font-size: 16px;
+  border-radius: 10px;
+  padding: 13px 0;
+  background: #111;
+  width: 100%;
+
+  @media (max-width: 900px) {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+
+  &:hover:not(:disabled) {
+    opacity: 0.85;
+  }
+}
+
+.payBtnDisabled {
+  background: #a1a1aa;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.mobilePayBar {
+  display: none;
+  margin-top: 20px;
+}
+
+.mobilePayChecks {
+  @apply flex flex-col;
+  gap: 10px;
+}
+
+.checkRow {
+  @apply flex items-start;
+  gap: 10px;
+}
+
+.checkInput {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: #22c55e;
+}
+
+.checkText {
+  @apply font-funnel font-normal;
+  color: #475569;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.mobilePayBottomRow {
+  @apply flex items-center justify-between;
+  margin-top: 12px;
+}
+
+.payAmountInline {
+  display: inline-flex;
+  margin-left: 6px;
+}
+
+@media (max-width: 900px) {
+  .mobilePayBar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    transform: none;
+    bottom: calc(0px + env(safe-area-inset-bottom));
+    width: 100%;
+    z-index: 90;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -10px 26px rgba(15, 23, 42, 0.12);
+    padding: 16px 16px 12px;
+  }
+}
+
+.wideLayout {
+  max-width: 1360px;
+}
+
+@media (max-width: 1100px) {
+  .blikCodeGrid {
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .blikInput {
+    font-size: 24px;
+    letter-spacing: 3px;
+  }
+
+  .blikCodeGrid {
+    grid-template-columns: 1fr;
+  }
+}

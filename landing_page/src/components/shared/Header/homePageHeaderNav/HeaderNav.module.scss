@@ -1,0 +1,46 @@
+.wrapper {
+  width: 401px;
+  height: 45px;
+  border-radius: 13px;
+  background: theme('colors.glass-light');
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 13px;
+    padding: 1px;
+    background: linear-gradient(
+      45deg,
+      rgba(116, 211, 247, 0.1) 0%,
+      theme('colors.brand-blue-light') 15%,
+      theme('colors.brand-blue-light') 85%,
+      rgba(116, 211, 247, 0.1) 100%
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .navLink {
+    font-family: theme('fontFamily.funnel');
+    font-weight: 500;
+    font-size: 16px;
+    color: theme('colors.white');
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+    margin: 0 10px;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}

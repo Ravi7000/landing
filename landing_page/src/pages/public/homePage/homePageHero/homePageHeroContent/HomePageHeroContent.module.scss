@@ -1,0 +1,95 @@
+.wrapper {
+  position: absolute;
+  z-index: 5;
+  top: 148px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 736px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .headline {
+    font-family: theme('fontFamily.matter');
+    font-weight: 500;
+    font-size: 73px;
+    line-height: 80px;
+    letter-spacing: -0.01em;
+    text-align: center;
+    margin: 0;
+    white-space: pre-line;
+    background: linear-gradient(180deg, #ffffff 0%, #ddedf1 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subhead {
+    font-family: theme('fontFamily.funnel');
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #ffffff;
+    text-align: center;
+    max-width: 614px;
+    margin: 10px 0 0 0;
+  }
+
+  .buttons {
+    display: flex;
+    gap: var(--spacing-lg);
+    margin-top: 22px;
+
+    .primaryCta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--spacing-sm);
+      height: 49px;
+      padding: 0 26px;
+      border-radius: 13px;
+      background-color: theme('colors.black');
+      color: theme('colors.white');
+      font-family: theme('fontFamily.matter');
+      font-weight: 500;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+      transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+      white-space: nowrap;
+
+      &:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 28px rgba(0, 0, 0, 0.18);
+      }
+    }
+
+    .secondaryCta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--spacing-sm);
+      height: 49px;
+      padding: 0 26px;
+      border-radius: 13px;
+      background-color: theme('colors.white');
+      color: theme('colors.text-primary');
+      font-family: theme('fontFamily.matter');
+      font-weight: 500;
+      font-size: 16px;
+      cursor: pointer;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+      transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+      white-space: nowrap;
+
+      &:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 28px rgba(0, 0, 0, 0.18);
+      }
+    }
+  }
+}

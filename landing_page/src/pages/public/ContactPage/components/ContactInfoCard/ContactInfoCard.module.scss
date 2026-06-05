@@ -1,0 +1,111 @@
+.card {
+  @apply relative overflow-hidden rounded-lg;
+  background: #000;
+  padding: var(--spacing-2xl);
+  color: white;
+  height: 100%;
+
+  @screen desktop {
+    padding: var(--spacing-3xl);
+    border-radius: 12px;
+  }
+
+  .content {
+    @apply relative z-10 flex flex-col h-full;
+    gap: var(--spacing-3xl);
+  }
+
+  .header {
+    @apply flex flex-col;
+    gap: var(--spacing-sm);
+
+    .title {
+      @apply font-matter font-bold text-white;
+      font-size: 22px;
+
+      @screen desktop {
+        font-size: 26px;
+      }
+    }
+
+    .subtitle {
+      @apply font-funnel font-normal;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+  }
+
+  .details {
+    @apply flex flex-col list-none;
+    gap: var(--spacing-xl);
+
+    .detailItem {
+      @apply flex items-center font-funnel text-sm;
+      gap: var(--spacing-md);
+      color: rgba(255, 255, 255, 0.9);
+      line-height: 1.5;
+
+      .icon {
+        @apply flex-shrink-0 flex items-center justify-center rounded-full bg-white text-black;
+        width: 32px;
+        height: 32px;
+      }
+    }
+  }
+
+  .socials {
+    @apply flex items-center mt-auto;
+    gap: var(--spacing-md);
+  }
+
+  .socialLink {
+    @apply inline-flex items-center justify-center rounded-full transition-colors bg-white text-black;
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    &:hover {
+      @apply bg-gray-200;
+    }
+  }
+
+  .decorativeCircleBottom,
+  .decorativeCircleTop {
+    @apply absolute rounded-full pointer-events-none;
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .decorativeCircleBottom {
+    width: 200px;
+    height: 200px;
+    bottom: -60px;
+    right: -30px;
+
+    @screen desktop {
+      width: 260px;
+      height: 260px;
+      bottom: -80px;
+      right: -40px;
+    }
+  }
+
+  .decorativeCircleTop {
+    width: 140px;
+    height: 140px;
+    bottom: 60px;
+    right: 60px;
+
+    @screen desktop {
+      width: 140px;
+      height: 140px;
+      bottom: 80px;
+      right: 100px;
+    }
+  }
+}

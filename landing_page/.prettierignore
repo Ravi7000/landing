@@ -1,0 +1,6 @@
+dist
+node_modules
+/public
+*.lock
+package-lock.json
+wrangler.jsonc

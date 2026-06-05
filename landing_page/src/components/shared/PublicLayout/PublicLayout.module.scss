@@ -1,0 +1,73 @@
+.wrapper {
+  @apply flex flex-col min-h-screen bg-white overflow-x-hidden;
+
+  .contentWithFooter {
+    @apply flex flex-col flex-grow relative;
+
+    &::before {
+      content: '';
+      @apply absolute inset-0 w-full;
+      background:
+        linear-gradient(180deg, #fff 0%, #fff 45%, rgba(255, 255, 255, 0.6) 65%, rgba(255, 255, 255, 0) 100%),
+        url('/assets/clouds_bottom.png') bottom center / 120% auto no-repeat;
+      opacity: 1;
+      pointer-events: none;
+      z-index: 1;
+
+      @media (max-width: 1023px) {
+        display: none;
+      }
+    }
+  }
+
+  .separator {
+    @apply w-full bg-black;
+    height: 8px;
+    position: relative;
+    z-index: 20;
+  }
+
+  .mainContent {
+    @apply relative w-full flex-grow;
+    background: transparent;
+    z-index: 10;
+    padding-bottom: var(--spacing-4xl);
+  }
+
+  .introSection {
+    @apply flex flex-col items-center text-center relative z-10;
+    padding: var(--spacing-4xl) 20px 0;
+    max-width: 900px;
+    margin: 0 auto;
+
+    @screen desktop {
+      padding: var(--spacing-3xl) 0 0;
+    }
+
+    .introTitle {
+      @apply font-matter font-medium text-center;
+      font-size: 28px;
+      margin-bottom: var(--spacing-md);
+      letter-spacing: -0.01em;
+      background: linear-gradient(85deg, #000 0%, #525252 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      @screen desktop {
+        font-size: 45px;
+      }
+    }
+
+    .introDescription {
+      @apply font-matter font-normal text-black;
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 580px;
+
+      @screen desktop {
+        font-size: 16px;
+      }
+    }
+  }
+}

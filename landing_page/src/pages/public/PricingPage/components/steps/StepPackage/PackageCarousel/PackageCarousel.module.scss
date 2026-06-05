@@ -1,0 +1,145 @@
+.carouselSection {
+  @apply w-full flex flex-col;
+  overflow: visible;
+}
+
+.carouselWrapper {
+  @apply relative w-full;
+  overflow: visible;
+}
+
+.cardsGrid {
+  @apply w-full grid gap-6 flex-1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+
+  @media (max-width: 1100px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+.cardsGridHiddenOnDesktop {
+  display: none;
+}
+
+.cardsScroller {
+  @apply flex gap-6;
+  align-items: stretch;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.cardSlide {
+  display: flex;
+  flex: 0 0 calc((100% - 48px) / 3);
+  align-self: stretch;
+  scroll-snap-align: start;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 8px 0;
+
+  > * {
+    @apply flex-1 w-full min-w-0 min-h-0;
+  }
+
+  @media (max-width: 1100px) {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  @media (max-width: 700px) {
+    flex: 0 0 min(88%, 360px);
+  }
+}
+
+.cardSlideFour {
+  flex: 0 0 calc((100% - 72px) / 4);
+
+  @media (max-width: 1100px) {
+    flex: 0 0 calc((100% - 24px) / 2);
+  }
+
+  @media (max-width: 700px) {
+    flex: 0 0 min(88%, 360px);
+  }
+}
+
+.cardsGridFour {
+  @media (min-width: 1101px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.navButton {
+  @apply absolute z-10 flex items-center justify-center cursor-pointer border-0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease,
+    width 0.2s ease,
+    height 0.2s ease;
+
+  &:hover:not(:disabled) {
+    width: 44px;
+    height: 44px;
+    background: #111;
+    color: #fff;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+    transform: translateY(-50%);
+
+    .navIcon {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  &:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  @media (max-width: 1100px) {
+    display: none;
+  }
+}
+
+.navButtonPrev {
+  left: -20px;
+}
+
+.navButtonNext {
+  right: -20px;
+}
+
+.navIcon {
+  display: block;
+  flex-shrink: 0;
+  width: 16px;
+  height: 8px;
+  transition: filter 0.2s ease;
+}
+
+.navIconNext {
+  transform: rotate(180deg);
+}

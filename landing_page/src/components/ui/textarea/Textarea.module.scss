@@ -1,0 +1,35 @@
+.wrapper {
+  @apply w-full;
+
+  .textarea {
+    @apply w-full rounded-sm text-sm font-funnel text-text-primary bg-surface-light border border-transparent transition-colors resize-none;
+    padding: var(--spacing-sm) var(--spacing-md);
+
+    &::placeholder {
+      color: theme('colors.gray.700');
+    }
+
+    &:focus {
+      @apply outline-none border-gray-500 ring-0;
+    }
+
+    &.hasError {
+      border-color: #ef4444 !important;
+      background-color: #fef2f2 !important;
+
+      &:focus {
+        border-color: #ef4444 !important;
+        --tw-ring-color: #ef4444 !important;
+      }
+    }
+  }
+
+  .errorText {
+    @apply text-xs text-red-600 font-funnel;
+    margin-top: var(--spacing-xs);
+
+    @screen mobile {
+      @apply text-sm;
+    }
+  }
+}

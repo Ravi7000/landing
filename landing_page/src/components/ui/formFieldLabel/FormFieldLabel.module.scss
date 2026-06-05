@@ -1,0 +1,14 @@
+.wrapper {
+  &.label {
+    @apply block text-sm font-medium text-text-primary font-matter;
+    margin-bottom: var(--spacing-sm);
+
+    @screen mobile {
+      @apply text-base;
+    }
+
+    @screen tablet {
+      @apply text-lg;
+    }
+  }
+}

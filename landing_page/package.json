@@ -1,0 +1,69 @@
+{
+  "name": "abigelai-frontend-landing",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css,scss}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css,scss}\"",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "prepare": "husky"
+  },
+  "lint-staged": {
+    "src/**/*.{ts,tsx,css,scss}": [
+      "prettier --write"
+    ]
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.2.2",
+    "@reduxjs/toolkit": "2.11.2",
+    "@types/aos": "3.0.7",
+    "aos": "2.3.4",
+    "axios": "1.13.2",
+    "clsx": "2.1.1",
+    "dayjs": "1.11.20",
+    "i18next": "25.8.10",
+    "i18next-http-backend": "3.0.2",
+    "lucide-react": "0.562.0",
+    "react": "18.3.1",
+    "react-day-picker": "9.14.0",
+    "react-dom": "18.3.1",
+    "react-hook-form": "7.75.0",
+    "react-i18next": "16.5.4",
+    "react-modal": "3.16.3",
+    "react-redux": "9.2.0",
+    "react-router-dom": "7.12.0",
+    "react-select": "5.10.2",
+    "react-toastify": "11.0.5",
+    "sass": "1.97.2",
+    "swiper": "11.2.10",
+    "wavesurfer.js": "7.9.1",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "25.5.0",
+    "@types/react": "18.3.27",
+    "@types/react-dom": "18.3.7",
+    "@typescript-eslint/eslint-plugin": "8.57.1",
+    "@typescript-eslint/parser": "8.57.1",
+    "@vitejs/plugin-react": "4.7.0",
+    "autoprefixer": "10.4.23",
+    "eslint": "8.57.1",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-import": "2.32.0",
+    "eslint-plugin-react": "7.37.5",
+    "eslint-plugin-react-hooks": "4.6.2",
+    "eslint-plugin-react-refresh": "0.4.26",
+    "husky": "9.1.7",
+    "lint-staged": "16.4.0",
+    "postcss": "8.5.6",
+    "prettier": "3.8.1",
+    "tailwindcss": "3.4.1",
+    "typescript": "5.9.3",
+    "vite": "4.5.14"
+  }
+}

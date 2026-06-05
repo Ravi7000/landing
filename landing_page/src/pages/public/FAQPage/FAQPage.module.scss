@@ -1,0 +1,44 @@
+@use '@/styles/shared' as *;
+
+.faqContainer {
+  @apply w-full;
+  padding-bottom: 200px;
+  min-height: 700px;
+
+  @media (max-width: 1023px) {
+    padding-bottom: var(--spacing-3xl);
+    min-height: auto;
+  }
+}
+
+.accordionSection {
+  @apply container mx-auto px-5;
+  margin-top: var(--spacing-3xl);
+}
+
+.contactSection {
+  @apply flex flex-col items-center text-center mt-20;
+  margin-top: var(--spacing-4xl);
+
+  @media (max-width: 1023px) {
+    margin-top: var(--spacing-3xl);
+  }
+}
+
+.contactTitle {
+  @apply font-matter font-medium text-black mb-6;
+  font-size: 30px;
+
+  @media (max-width: 767px) {
+    font-size: 24px;
+  }
+}
+
+.contactButton {
+  @apply inline-flex items-center justify-center bg-black text-white hover:opacity-90 transition-all font-matter font-medium;
+  border-radius: 13px;
+  padding: 14px 28px;
+  min-width: 180px;
+  gap: var(--spacing-sm);
+  text-decoration: none;
+}

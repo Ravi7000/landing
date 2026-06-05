@@ -1,0 +1,51 @@
+<svg width="1449" height="448" viewBox="0 0 1449 448" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="0" y="-18.2244" width="1449" height="465.99"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(9.11px);clip-path:url(#bgblur_0_1_614_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_din_1_614)" data-figma-bg-blur-radius="18.2201">
+<mask id="path-1-inside-1_1_614" fill="white">
+<path d="M27.3366 18.2244C27.3366 8.15935 35.496 0 45.561 0H1403.44C1413.5 0 1421.66 8.15935 1421.66 18.2244V374.868C1421.66 384.933 1413.5 393.092 1403.44 393.092H45.561C35.4959 393.092 27.3366 384.933 27.3366 374.868V18.2244Z"/>
+</mask>
+<path d="M27.3366 18.2244C27.3366 8.15935 35.496 0 45.561 0H1403.44C1413.5 0 1421.66 8.15935 1421.66 18.2244V374.868C1421.66 384.933 1413.5 393.092 1403.44 393.092H45.561C35.4959 393.092 27.3366 384.933 27.3366 374.868V18.2244Z" fill="url(#paint0_linear_1_614)" shape-rendering="crispEdges"/>
+<path d="M27.3366 18.2244C27.3366 7.05452 36.3916 -2.00047 47.5615 -2.00047H1401.44C1412.61 -2.00047 1421.66 7.05452 1421.66 18.2244C1421.66 9.26418 1413.5 2.00047 1403.44 2.00047H45.561C35.496 2.00047 27.3366 9.26418 27.3366 18.2244ZM27.3366 18.2244M1421.66 393.092H27.3366H1421.66M1421.66 393.092M27.3366 393.092V0V393.092M27.3366 393.092M1421.66 0V393.092V0" fill="url(#paint1_linear_1_614)" mask="url(#path-1-inside-1_1_614)"/>
+</g>
+<defs>
+<filter id="filter0_din_1_614" x="0" y="-18.2244" width="1449" height="465.99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="27.3302"/>
+<feGaussianBlur stdDeviation="13.6651"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.00392157 0 0 0 0 0.0392157 0 0 0 0 0.0392157 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_614"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.911007" operator="erode" in="SourceAlpha" result="effect2_innerShadow_1_614"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="0.227752"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_1_614"/>
+<feTurbulence type="fractalNoise" baseFrequency="inf inf" stitchTiles="stitch" numOctaves="3" result="noise" seed="6634" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="effect2_innerShadow_1_614" in="coloredNoise1" result="noise1Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.05)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feMerge result="effect3_noise_1_614">
+<feMergeNode in="effect2_innerShadow_1_614" />
+<feMergeNode in="color1" />
+</feMerge>
+<feBlend mode="normal" in="effect3_noise_1_614" in2="effect1_dropShadow_1_614" result="effect3_noise_1_614"/>
+</filter>
+<clipPath id="bgblur_0_1_614_clip_path" transform="translate(0 18.2244)"><path d="M27.3366 18.2244C27.3366 8.15935 35.496 0 45.561 0H1403.44C1413.5 0 1421.66 8.15935 1421.66 18.2244V374.868C1421.66 384.933 1413.5 393.092 1403.44 393.092H45.561C35.4959 393.092 27.3366 384.933 27.3366 374.868V18.2244Z"/>
+</clipPath><linearGradient id="paint0_linear_1_614" x1="724.5" y1="-154.536" x2="724.5" y2="120.528" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1_614" x1="336.409" y1="17.5041" x2="1108.09" y2="3.81069e-07" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="0.502936" stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

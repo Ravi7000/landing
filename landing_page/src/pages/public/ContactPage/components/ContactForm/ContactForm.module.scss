@@ -1,0 +1,28 @@
+@use '@/styles/shared' as *;
+
+.form {
+  @apply flex flex-col w-full;
+  gap: var(--spacing-xl);
+
+  .fields {
+    @apply flex flex-col;
+    gap: var(--spacing-lg);
+  }
+
+  .rateLimitMessage {
+    @apply text-sm font-funnel text-red-600;
+    margin: 0;
+  }
+
+  .submitButton {
+    @apply w-full justify-center font-matter font-medium bg-black text-white border-0;
+    border-radius: 13px;
+    padding: var(--spacing-md) var(--spacing-2xl);
+    font-size: 15px;
+    transition: all 0.2s ease;
+
+    &:hover {
+      @apply opacity-90;
+    }
+  }
+}

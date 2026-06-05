@@ -1,0 +1,154 @@
+import { useId, useRef } from 'react'
+
+import type { DateOfBirthInputProps } from './DateOfBirthInput.types'
+import styles from './StepContact.module.scss'
+
+const CalendarIcon = (): JSX.Element => {
+  const clipId = useId()
+
+  return (
+    <svg aria-hidden fill="none" height="20" viewBox="0 0 20 20" width="20" xmlns="http://www.w3.org/2000/svg">
+      <g clipPath={`url(#${clipId})`} opacity="0.5">
+        <path
+          d="M15.8333 1.66667H15V0.833333C15 0.61232 14.9122 0.400358 14.7559 0.244078C14.5996 0.0877974 14.3877 0 14.1667 0C13.9457 0 13.7337 0.0877974 13.5774 0.244078C13.4211 0.400358 13.3333 0.61232 13.3333 0.833333V1.66667H6.66667V0.833333C6.66667 0.61232 6.57887 0.400358 6.42259 0.244078C6.26631 0.0877974 6.05435 0 5.83333 0C5.61232 0 5.40036 0.0877974 5.24408 0.244078C5.0878 0.400358 5 0.61232 5 0.833333V1.66667H4.16667C3.062 1.66799 2.00296 2.1074 1.22185 2.88852C0.440735 3.66963 0.00132321 4.72867 0 5.83333L0 15.8333C0.00132321 16.938 0.440735 17.997 1.22185 18.7782C2.00296 19.5593 3.062 19.9987 4.16667 20H15.8333C16.938 19.9987 17.997 19.5593 18.7782 18.7782C19.5593 17.997 19.9987 16.938 20 15.8333V5.83333C19.9987 4.72867 19.5593 3.66963 18.7782 2.88852C17.997 2.1074 16.938 1.66799 15.8333 1.66667ZM1.66667 5.83333C1.66667 5.17029 1.93006 4.53441 2.3989 4.06557C2.86774 3.59673 3.50363 3.33333 4.16667 3.33333H15.8333C16.4964 3.33333 17.1323 3.59673 17.6011 4.06557C18.0699 4.53441 18.3333 5.17029 18.3333 5.83333V6.66667H1.66667V5.83333ZM15.8333 18.3333H4.16667C3.50363 18.3333 2.86774 18.0699 2.3989 17.6011C1.93006 17.1323 1.66667 16.4964 1.66667 15.8333V8.33333H18.3333V15.8333C18.3333 16.4964 18.0699 17.1323 17.6011 17.6011C17.1323 18.0699 16.4964 18.3333 15.8333 18.3333Z"
+          fill="#212121"
+        />
+        <path
+          d="M10 13.75C10.6904 13.75 11.25 13.1904 11.25 12.5C11.25 11.8096 10.6904 11.25 10 11.25C9.30964 11.25 8.75 11.8096 8.75 12.5C8.75 13.1904 9.30964 13.75 10 13.75Z"
+          fill="#212121"
+        />
+        <path
+          d="M5.83398 13.75C6.52434 13.75 7.08398 13.1904 7.08398 12.5C7.08398 11.8096 6.52434 11.25 5.83398 11.25C5.14363 11.25 4.58398 11.8096 4.58398 12.5C4.58398 13.1904 5.14363 13.75 5.83398 13.75Z"
+          fill="#212121"
+        />
+        <path
+          d="M14.166 13.75C14.8564 13.75 15.416 13.1904 15.416 12.5C15.416 11.8096 14.8564 11.25 14.166 11.25C13.4757 11.25 12.916 11.8096 12.916 12.5C12.916 13.1904 13.4757 13.75 14.166 13.75Z"
+          fill="#212121"
+        />
+      </g>
+      <defs>
+        <clipPath id={clipId}>
+          <rect fill="white" height="20" width="20" />
+        </clipPath>
+      </defs>
+    </svg>
+  )
+}
+
+const MAX_DIGITS = 8
+
+const formatDobInput = (raw: string): string => {
+  const digits = raw.replace(/\D/g, '').slice(0, MAX_DIGITS)
+
+  if (digits.length <= 2) {
+    return digits
+  }
+
+  if (digits.length <= 4) {
+    return `${digits.slice(0, 2)}/${digits.slice(2)}`
+  }
+
+  return `${digits.slice(0, 2)}/${digits.slice(2, 4)}/${digits.slice(4)}`
+}
+
+const dobToIso = (dob: string): string | null => {
+  const match = /^(\d{2})\/(\d{2})\/(\d{2})$/.exec(dob)
+
+  if (match === null) {
+    return null
+  }
+
+  const day = Number(match[1])
+  const month = Number(match[2])
+  const yearSuffix = Number(match[3])
+  const year = yearSuffix >= 50 ? 1900 + yearSuffix : 2000 + yearSuffix
+  const date = new Date(year, month - 1, day)
+
+  if (date.getFullYear() !== year || date.getMonth() !== month - 1 || date.getDate() !== day) {
+    return null
+  }
+
+  return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
+}
+
+const isoToDob = (iso: string): string => {
+  const [year, month, day] = iso.split('-')
+
+  return `${day}/${month}/${year.slice(-2)}`
+}
+
+const todayIso = (): string => {
+  const now = new Date()
+
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`
+}
+
+export const DateOfBirthInput = ({ id, value, hasError = false, onChange, onBlur }: DateOfBirthInputProps): JSX.Element => {
+  const hiddenDateRef = useRef<HTMLInputElement>(null)
+
+  const handleTextChange = (next: string): void => {
+    onChange(formatDobInput(next))
+  }
+
+  const handleCalendarChange = (iso: string): void => {
+    if (iso !== '') {
+      onChange(isoToDob(iso))
+    }
+  }
+
+  const openCalendar = (): void => {
+    const input = hiddenDateRef.current
+
+    if (input === null) {
+      return
+    }
+
+    const iso = dobToIso(value)
+
+    if (iso !== null) {
+      input.value = iso
+    }
+
+    if (typeof input.showPicker === 'function') {
+      input.showPicker()
+    } else {
+      input.focus()
+      input.click()
+    }
+  }
+
+  return (
+    <div className={styles.inputWithIcon}>
+      <input
+        aria-required
+        aria-invalid={hasError}
+        className={`${styles.input} ${hasError ? styles.inputError : ''}`}
+        id={id}
+        inputMode="numeric"
+        maxLength={10}
+        placeholder="DD/MM/YY"
+        type="text"
+        value={value}
+        onBlur={onBlur}
+        onChange={(e) => handleTextChange(e.target.value)}
+        onPaste={(e) => {
+          e.preventDefault()
+          const pasted = e.clipboardData.getData('text')
+          handleTextChange(pasted)
+        }}
+      />
+      <input
+        aria-hidden
+        className={styles.hiddenDateInput}
+        max={todayIso()}
+        ref={hiddenDateRef}
+        tabIndex={-1}
+        type="date"
+        onChange={(e) => handleCalendarChange(e.target.value)}
+      />
+      <button aria-label="Open calendar" className={styles.calendarBtn} type="button" onClick={openCalendar}>
+        <CalendarIcon />
+      </button>
+    </div>
+  )
+}

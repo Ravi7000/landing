@@ -1,0 +1,131 @@
+.wrapper {
+  @apply relative flex-1 flex flex-col items-center justify-center h-full w-full overflow-hidden bg-white;
+
+  .logoContainer {
+    @apply absolute z-10 block;
+    top: 30px;
+    left: 30px;
+
+    @screen desktop {
+      @apply top-9 left-9;
+    }
+
+    @screen desktop-large {
+      @apply top-10 left-10;
+    }
+  }
+
+  .logoLink {
+    @apply flex items-center no-underline gap-2.5;
+  }
+
+  .logoImage {
+    width: 188px;
+    height: auto;
+  }
+
+  .content {
+    @apply relative z-[2] w-full h-full flex flex-col items-center justify-center;
+    padding: var(--spacing-4xl) var(--spacing-2xl);
+  }
+
+  .memoryBox {
+    @apply relative z-[2] flex flex-col items-center;
+    width: 573px;
+    max-width: 100%;
+  }
+
+  .memoriesImage {
+    @apply relative z-[2] block w-full h-auto object-contain;
+  }
+
+  .titleBlock {
+    @apply relative z-[2] flex flex-col items-center text-center;
+    gap: var(--spacing-sm);
+    max-width: 560px;
+    margin-top: -60px;
+  }
+
+  .gradientTitle {
+    @apply font-matter;
+    font-weight: 600;
+    font-size: 45px;
+    line-height: 1.2;
+    margin: 0;
+    background: linear-gradient(180deg, theme('colors.black') 0%, #525252 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .subtitle {
+    @apply font-funnel;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #212121;
+    margin: 0;
+    width: 87%;
+  }
+
+  .featureList {
+    @apply relative z-[2] flex flex-row flex-wrap items-center justify-center list-none m-0;
+    padding: 0;
+    margin-top: var(--spacing-xl);
+    gap: var(--spacing-md);
+  }
+
+  .featureItem {
+    @apply flex items-center;
+    gap: 7px;
+  }
+
+  .checkCircle {
+    @apply inline-flex items-center justify-center rounded-full bg-brand-green-light text-white shrink-0;
+    width: 15px;
+    height: 15px;
+  }
+
+  .checkIcon {
+    width: 9px;
+    height: 9px;
+  }
+
+  .featureText {
+    @apply font-funnel;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #212121;
+
+    &::after {
+      content: '.';
+    }
+  }
+
+  .cloudsBottom {
+    @apply absolute bottom-0 left-0 right-0 z-[1] pointer-events-none overflow-hidden;
+    height: 45%;
+    background-image: url('/assets/clouds_bottom.png');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 215% auto;
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+
+    &::before {
+      content: '';
+      @apply absolute inset-0 pointer-events-none;
+      background: linear-gradient(to bottom, #ffffff 0%, transparent 70%);
+    }
+  }
+
+  .imageContainer {
+    @apply relative z-[2] w-full h-full flex items-center justify-center overflow-hidden;
+  }
+
+  .coverImage {
+    @apply w-full h-full object-cover transition-transform duration-500 origin-center hover:scale-110 block rounded-none;
+  }
+}

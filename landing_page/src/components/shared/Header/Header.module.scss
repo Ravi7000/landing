@@ -1,0 +1,75 @@
+.wrapper {
+  position: absolute;
+  z-index: 100;
+  top: 32px;
+  left: 62px;
+  right: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 1023px) {
+    top: 20px;
+    left: 20px;
+    right: 20px;
+  }
+
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    height: 47px;
+
+    @media (max-width: 1023px) {
+      height: 32px;
+    }
+
+    .logoImage {
+      height: 100%;
+      width: auto;
+      display: block;
+    }
+  }
+
+  .desktopNav {
+    @media (max-width: 1023px) {
+      display: none;
+    }
+  }
+}
+
+.desktopActions {
+  @media (max-width: 1023px) {
+    display: none;
+  }
+}
+
+.mobileMenuBtn {
+  display: none;
+  background: theme('colors.white');
+  border: none;
+  border-radius: 13px;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+
+  @media (max-width: 1023px) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &:hover {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+
+  .menuIcon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+}

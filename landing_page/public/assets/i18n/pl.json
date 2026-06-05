@@ -1,0 +1,3093 @@
+{
+  "validation": {
+    "required": "To pole jest wymagane",
+    "email": "Podaj prawidłowy adres e-mail",
+    "minLength": "Musi mieć co najmniej {{min}} znaków",
+    "maxLength": "Może mieć maksymalnie {{max}} znaków",
+    "positiveNumber": "Musi być liczbą dodatnią",
+    "invalidFormat": "Nieprawidłowy format",
+    "invalidEmail": "Podaj prawidłowy adres e-mail",
+    "passwordsDoNotMatch": "Hasła nie są zgodne"
+  },
+  "common": {
+    "LOGO_TEXT": "Universe Dynamics",
+    "HOME": "Strona główna",
+    "HOW_IT_WORKS": "Jak to działa",
+    "PRICING": "Cennik",
+    "CONTACT": "Kontakt",
+    "CONTACT_US": "Skontaktuj się",
+    "ABOUT_US": "O nas",
+    "LOGIN": "Zaloguj się",
+    "LANGUAGE_SELECTOR": "Język",
+    "ACTIVATE_CODE": "Aktywuj kod",
+    "CART": "Koszyk",
+    "PANEL": "Panel",
+    "back": "Wstecz",
+    "next": "Dalej",
+    "cancel": "Anuluj",
+    "yes": "Tak",
+    "continue": "Kontynuuj",
+    "save": "Zapisz",
+    "close": "Zamknij",
+    "delete": "Usuń",
+    "remove": "Usuń",
+    "edit": "Edytuj",
+    "add": "Dodaj",
+    "update": "Zaktualizuj",
+    "preview": "Podgląd",
+    "loading": "Ładowanie...",
+    "saving": "Zapisywanie...",
+    "yesDelete": "Tak, usuń",
+    "confirm": "Potwierdź",
+    "toggle": "Przełącz",
+    "user": "Użytkownik",
+    "dashboard": "Panel główny",
+    "activity": "Aktywność",
+    "avatar": "Awatar",
+    "logo": "Logo",
+    "camera": "Kamera",
+    "upload": "Prześlij",
+    "import": "Importuj",
+    "local": "Lokalny",
+    "voice": "Głos",
+    "generate": "Generuj",
+    "view": "Zobacz",
+    "reset": "Resetuj",
+    "dismiss": "Odrzuć",
+    "expand": "Rozwiń",
+    "collapse": "Zwiń",
+    "pdf": "PDF",
+    "background": "Tło",
+    "videoIcon": "Wideo",
+    "audioIcon": "Audio",
+    "leafLogo": "Logo liścia",
+    "hero": "Baner",
+    "viewImage": "Zobacz zdjęcie",
+    "selected": "zaznaczono",
+    "loginIllustration": "Ilustracja logowania",
+    "enterpriseSecurity": "Bezpieczeństwo korporacyjne",
+    "premiumSupport": "Wsparcie premium",
+    "instantActivation": "Natychmiastowa aktywacja",
+    "messageFromHeaven": "Wiadomość z NIEBA",
+    "logoIcon": "Ikona logo",
+    "all": "Wszystko",
+    "verified": "Zweryfikowany",
+    "dangerIcon": "Ostrzeżenie",
+    "noTitle": "Bez tytułu",
+    "allPeople": "Wszyscy",
+    "moreOptions": "Więcej opcji",
+    "message": "Wiadomość",
+    "noDescription": "—",
+    "document": "Dokument",
+    "landingPage": "Strona główna",
+    "secureAccountSystem": "Bezpieczny system kont",
+    "accountsCreatedDescription": "Konta są tworzone automatycznie przy zakupie dowolnego produktu Universe Dynamics. Zapewnia to dostęp premium i zwiększone bezpieczeństwo.",
+    "errorBoundaryTitle": "Coś poszło nie tak",
+    "errorBoundaryDescription": "Wystąpił nieoczekiwany błąd. Spróbuj ponownie, odśwież stronę lub wróć na stronę główną.",
+    "errorBoundaryTryAgain": "Spróbuj ponownie",
+    "errorBoundaryReload": "Odśwież stronę",
+    "errorBoundaryGoHome": "Strona główna",
+    "errorBoundaryDetails": "Szczegóły techniczne",
+    "linkReferenceSettingUpdateFailed": "Nie udało się zapisać ustawienia. Spróbuj ponownie.",
+    "sort": {
+      "button": "Sortuj",
+      "newest": "Od najnowszych",
+      "oldest": "Od najstarszych"
+    },
+    "notFoundTitle": "Nie znaleziono strony",
+    "notFoundDescription": "Strona, której szukasz, nie istnieje lub została przeniesiona.",
+    "notFoundGoBack": "Wróć",
+    "pagination": {
+      "first": "Pierwsza",
+      "previous": "Poprzednia",
+      "next": "Następna",
+      "last": "Ostatnia"
+    },
+    "recipientSearch": {
+      "loading": "Ładowanie użytkowników...",
+      "noName": "Brak imienia"
+    },
+    "countries": {
+      "af": "Afganistan",
+      "ax": "Wyspy Alandzkie",
+      "al": "Albania",
+      "dz": "Algieria",
+      "as": "Samoa Amerykańskie",
+      "ad": "Andora",
+      "ao": "Angola",
+      "ai": "Anguilla",
+      "aq": "Antarktyda",
+      "ag": "Antigua i Barbuda",
+      "ar": "Argentyna",
+      "am": "Armenia",
+      "aw": "Aruba",
+      "au": "Australia",
+      "at": "Austria",
+      "az": "Azerbejdżan",
+      "bs": "Bahamy",
+      "bh": "Bahrajn",
+      "bd": "Bangladesz",
+      "bb": "Barbados",
+      "by": "Białoruś",
+      "be": "Belgia",
+      "bz": "Belize",
+      "bj": "Benin",
+      "bm": "Bermudy",
+      "bt": "Bhutan",
+      "bo": "Boliwia",
+      "ba": "Bośnia i Hercegowina",
+      "bw": "Botswana",
+      "bv": "Wyspa Bouveta",
+      "br": "Brazylia",
+      "io": "Brytyjskie Terytorium Oceanu Indyjskiego",
+      "bn": "Brunei",
+      "bg": "Bułgaria",
+      "bf": "Burkina Faso",
+      "bi": "Burundi",
+      "kh": "Kambodża",
+      "cm": "Kamerun",
+      "ca": "Kanada",
+      "cv": "Republika Zielonego Przylądka",
+      "ky": "Kajmany",
+      "cf": "Republika Środkowoafrykańska",
+      "td": "Czad",
+      "cl": "Chile",
+      "cn": "Chiny",
+      "cx": "Wyspa Bożego Narodzenia",
+      "cc": "Wyspy Kokosowe",
+      "co": "Kolumbia",
+      "km": "Komory",
+      "cg": "Kongo",
+      "cd": "Demokratyczna Republika Konga",
+      "ck": "Wyspy Cooka",
+      "cr": "Kostaryka",
+      "ci": "Wybrzeże Kości Słoniowej",
+      "hr": "Chorwacja",
+      "cu": "Kuba",
+      "cw": "Curaçao",
+      "cy": "Cypr",
+      "cz": "Czechy",
+      "dk": "Dania",
+      "dj": "Dżibuti",
+      "dm": "Dominika",
+      "do": "Republika Dominikańska",
+      "tl": "Timor Wschodni",
+      "ec": "Ekwador",
+      "eg": "Egipt",
+      "sv": "Salwador",
+      "gq": "Gwinea Równikowa",
+      "er": "Erytrea",
+      "ee": "Estonia",
+      "sz": "Eswatini",
+      "et": "Etiopia",
+      "fk": "Falklandy",
+      "fo": "Wyspy Owcze",
+      "fj": "Fidżi",
+      "fi": "Finlandia",
+      "fr": "Francja",
+      "gf": "Gujana Francuska",
+      "pf": "Polinezja Francuska",
+      "tf": "Francuskie Terytoria Południowe",
+      "ga": "Gabon",
+      "gm": "Gambia",
+      "ge": "Gruzja",
+      "de": "Niemcy",
+      "gh": "Ghana",
+      "gi": "Gibraltar",
+      "gr": "Grecja",
+      "gl": "Grenlandia",
+      "gd": "Grenada",
+      "gp": "Gwadelupa",
+      "gu": "Guam",
+      "gt": "Gwatemala",
+      "gg": "Guernsey",
+      "gn": "Gwinea",
+      "gw": "Gwinea Bissau",
+      "gy": "Gujana",
+      "ht": "Haiti",
+      "hm": "Wyspy Heard i McDonalda",
+      "hn": "Honduras",
+      "hk": "Hongkong",
+      "hu": "Węgry",
+      "is": "Islandia",
+      "in": "Indie",
+      "id": "Indonezja",
+      "ir": "Iran",
+      "iq": "Irak",
+      "ie": "Irlandia",
+      "im": "Wyspa Man",
+      "il": "Izrael",
+      "it": "Włochy",
+      "jm": "Jamajka",
+      "jp": "Japonia",
+      "je": "Jersey",
+      "jo": "Jordania",
+      "kz": "Kazachstan",
+      "ke": "Kenia",
+      "ki": "Kiribati",
+      "kp": "Korea Północna",
+      "kr": "Korea Południowa",
+      "xk": "Kosowo",
+      "kw": "Kuwejt",
+      "kg": "Kirgistan",
+      "la": "Laos",
+      "lv": "Łotwa",
+      "lb": "Liban",
+      "ls": "Lesotho",
+      "lr": "Liberia",
+      "ly": "Libia",
+      "li": "Liechtenstein",
+      "lt": "Litwa",
+      "lu": "Luksemburg",
+      "mo": "Makau",
+      "mg": "Madagaskar",
+      "mw": "Malawi",
+      "my": "Malezja",
+      "mv": "Malediwy",
+      "ml": "Mali",
+      "mt": "Malta",
+      "mh": "Wyspy Marshalla",
+      "mq": "Martynika",
+      "mr": "Mauretania",
+      "mu": "Mauritius",
+      "yt": "Majotta",
+      "mx": "Meksyk",
+      "fm": "Mikronezja",
+      "md": "Mołdawia",
+      "mc": "Monako",
+      "mn": "Mongolia",
+      "me": "Czarnogóra",
+      "ms": "Montserrat",
+      "ma": "Maroko",
+      "mz": "Mozambik",
+      "mm": "Mjanma",
+      "na": "Namibia",
+      "nr": "Nauru",
+      "np": "Nepal",
+      "nl": "Holandia",
+      "nc": "Nowa Kaledonia",
+      "nz": "Nowa Zelandia",
+      "ni": "Nikaragua",
+      "ne": "Niger",
+      "ng": "Nigeria",
+      "nu": "Niue",
+      "nf": "Wyspa Norfolk",
+      "mp": "Mariany Północne",
+      "no": "Norwegia",
+      "om": "Oman",
+      "pk": "Pakistan",
+      "pw": "Palau",
+      "ps": "Palestyna",
+      "pa": "Panama",
+      "pg": "Papua-Nowa Gwinea",
+      "py": "Paragwaj",
+      "pe": "Peru",
+      "ph": "Filipiny",
+      "pn": "Pitcairn",
+      "pl": "Polska",
+      "pt": "Portugalia",
+      "pr": "Portoryko",
+      "qa": "Katar",
+      "re": "Reunion",
+      "ro": "Rumunia",
+      "ru": "Rosja",
+      "rw": "Rwanda",
+      "bl": "Saint-Barthélemy",
+      "sh": "Wyspa Świętej Heleny",
+      "kn": "Saint Kitts i Nevis",
+      "lc": "Saint Lucia",
+      "mf": "Saint-Martin",
+      "pm": "Saint-Pierre i Miquelon",
+      "vc": "Saint Vincent i Grenadyny",
+      "ws": "Samoa",
+      "sm": "San Marino",
+      "st": "Wyspy Świętego Tomasza i Książęca",
+      "sa": "Arabia Saudyjska",
+      "sn": "Senegal",
+      "rs": "Serbia",
+      "sc": "Seszele",
+      "sl": "Sierra Leone",
+      "sg": "Singapur",
+      "sx": "Sint Maarten",
+      "sk": "Słowacja",
+      "si": "Słowenia",
+      "sb": "Wyspy Salomona",
+      "so": "Somalia",
+      "za": "Republika Południowej Afryki",
+      "gs": "Georgia Południowa",
+      "ss": "Sudan Południowy",
+      "es": "Hiszpania",
+      "lk": "Sri Lanka",
+      "sd": "Sudan",
+      "sr": "Surinam",
+      "sj": "Svalbard i Jan Mayen",
+      "se": "Szwecja",
+      "ch": "Szwajcaria",
+      "sy": "Syria",
+      "tw": "Tajwan",
+      "tj": "Tadżykistan",
+      "tz": "Tanzania",
+      "th": "Tajlandia",
+      "tg": "Togo",
+      "tk": "Tokelau",
+      "to": "Tonga",
+      "tt": "Trynidad i Tobago",
+      "tn": "Tunezja",
+      "tr": "Turcja",
+      "tm": "Turkmenistan",
+      "tc": "Turks i Caicos",
+      "tv": "Tuvalu",
+      "ug": "Uganda",
+      "ua": "Ukraina",
+      "ae": "Zjednoczone Emiraty Arabskie",
+      "gb": "Wielka Brytania",
+      "us": "Stany Zjednoczone",
+      "um": "Dalekie Wyspy Mniejsze Stanów Zjednoczonych",
+      "uy": "Urugwaj",
+      "uz": "Uzbekistan",
+      "vu": "Vanuatu",
+      "va": "Watykan",
+      "ve": "Wenezuela",
+      "vn": "Wietnam",
+      "vg": "Brytyjskie Wyspy Dziewicze",
+      "vi": "Amerykańskie Wyspy Dziewicze",
+      "wf": "Wallis i Futuna",
+      "eh": "Sahara Zachodnia",
+      "ye": "Jemen",
+      "zm": "Zambia",
+      "zw": "Zimbabwe"
+    },
+    "header": {
+      "nav": {
+        "howItWorks": "Jak to działa",
+        "aboutUs": "O nas",
+        "pricing": "Cennik",
+        "contactUs": "Kontakt"
+      },
+      "activeCode": "Aktywuj kod",
+      "login": "Zaloguj się",
+      "cart": "Koszyk"
+    }
+  },
+  "routes": {
+    "documents": "Dokumenty",
+    "addOns": "Dodatki",
+    "additionalConfiguration": "Dodatkowa konfiguracja",
+    "qrManagement": "Zarządzanie QR",
+    "sales": "Sprzedaż",
+    "invoices": "Faktury",
+    "operationalUsers": "Użytkownicy operacyjni",
+    "systemUsers": "Użytkownicy systemu",
+    "productConfig": "Konfiguracja produktu",
+    "employees": "Pracownicy",
+    "agents": "Agenci",
+    "manualPayment": "Płatność ręczna",
+    "batches": "Partie",
+    "assignments": "Przypisania",
+    "businessPartners": "Partnerzy biznesowi",
+    "saleProduct": "Sprzedaż produktu",
+    "presaleMode": "Tryb przedsprzedaży",
+    "underConstruction": "Ta strona jest w budowie."
+  },
+  "oldDiary": {
+    "writeMessage": "Napisz wiadomość",
+    "back": "wstecz",
+    "close": "Zamknij",
+    "published": "Opublikowane",
+    "draft": "Szkic",
+    "writeAnswer": "Napisz odpowiedź",
+    "failedUploadAudio": "Nie udało się przesłać audio. Spróbuj ponownie.",
+    "failedSaveAnswer": "Nie udało się zapisać odpowiedzi. Spróbuj ponownie.",
+    "failedStartRecording": "Nie udało się rozpocząć nagrywania. Sprawdź uprawnienia mikrofonu.",
+    "record": "Nagrywaj",
+    "stop": "Zatrzymaj",
+    "answerPublishedSuccess": "Odpowiedź opublikowana pomyślnie!",
+    "answerSavedDraft": "Odpowiedź zapisana jako szkic!",
+    "fallbackQuestionText": "Czy możesz opisać dom, w którym dorastałeś?",
+    "saveToDraft": "Zapisz jako szkic",
+    "publishing": "Publikowanie...",
+    "audioLabel": "Audio"
+  },
+  "oldDiaryPreview": {
+    "failedPlayAudio": "Nie udało się odtworzyć audio"
+  },
+  "home": {
+    "heroSection": {
+      "mainHeading": {
+        "part1": "Twoje ",
+        "part2": "Dziedzictwo",
+        "part3": " żyje wiecznie."
+      },
+      "subHeading": "Stwórz AI, które uchwycą Twoje serce, głos i mądrość. Bądź przy każdym kamieniu milowym, każdej chwili, każdym wspomnieniu bliskich — rodziny, przyjaciół i wszystkich, którzy są dla Ciebie ważni.",
+      "ctaButton1": "Zobacz jak to działa",
+      "ctaButton2": "Rozpocznij moje dziedzictwo",
+      "ctaButton2Discount": "-50%"
+    },
+    "revolutionarySection": {
+      "memorialBadge": "Pamięć",
+      "messageText": "Ta wiadomość pochodzi od kogoś, kto kochał Cię głęboko. Ich głos może milczeć, ale ich słowa zostaną na zawsze.",
+      "firstInWorldBadge": "Pierwsze na świecie",
+      "title": "Rewolucja w ludzkich relacjach",
+      "description": "Universe Dynamics to przełomowa technologia, która po raz pierwszy w historii umożliwia tworzenie autentycznych cyfrowych awatarów zachowujących Twoją unikalną osobowość. Połącz się ponad czasem ze wszystkimi, którzy są ważni — przyjaciółmi, rodziną, współpracownikami i bliskimi.",
+      "stats": {
+        "yearsOfConnection": "Lata połączenia",
+        "familiesJoined": "Rodziny już dołączyły",
+        "productUniqueness": "Unikalność produktu"
+      }
+    },
+    "loveSection": {
+      "badge": "Pierwsze na świecie",
+      "title": "Miłość, która nigdy nie kończy się",
+      "description": "Technologia sprawia, że niemożliwe staje się możliwe — Twoja obecność, wskazówki i mądrość mogą żyć dalej dzięki zaawansowanemu systemowi AI. Stwórz swoje przyszłe dziedzictwo lub uczcij czyjąś cenną pamięć.",
+      "features": {
+        "neverMissMoment": {
+          "title": "Nie przegap żadnej chwili",
+          "description": "Bądź przy każdym pierwszym dniu szkoły, urodzinach, triumfie i wyzwaniu. Twoje AI pamięta ważne daty i świętuje spersonalizowanymi wiadomościami wsparcia."
+        },
+        "voicePresence": {
+          "title": "Twój głos i obecność",
+          "description": "Ludzie mogą usłyszeć Twój głos i poczuć Twoją obecność, kiedy tylko tego potrzebują. Prowadź prawdziwe rozmowy, dziel się historiami i dawaj pocieszenie w ważnych chwilach."
+        },
+        "messagesAcrossTime": {
+          "title": "Wiadomości ponad czasem",
+          "description": "Wysyłaj życzenia urodzinowe, gratulacje z okazji ukończenia szkoły, błogosławieństwa ślubne i wskazówki na dziesięciolecia. Twoje słowa dotrą do nich dokładnie wtedy, gdy będą ich najbardziej potrzebować."
+        }
+      }
+    },
+    "connectionActionSection": {
+      "badge": "Innowacja",
+      "title": "Zobacz połączenie w akcji",
+      "freePlanButton": "Darmowy plan",
+      "features": {
+        "authenticVoice": "Posłuchaj autentycznego zachowania głosu.",
+        "conversationFlow": "Zobacz naturalny przebieg rozmowy.",
+        "emotionalConnections": "Doświadcz emocjonalnych połączeń."
+      }
+    },
+    "howItWorksSection": {
+      "badge": "Prosty proces",
+      "title": "Jak to działa",
+      "subtitle": "Tworzenie Twojej cyfrowej obecności w zaledwie 4 znaczących krokach.",
+      "steps": {
+        "step1": {
+          "number": "01",
+          "title": "Podziel się historiami",
+          "description": "Nagraj swój głos, doświadczenia i osobowość"
+        },
+        "step2": {
+          "number": "02",
+          "title": "AI uczy się Ciebie",
+          "description": "Technologia uchwytuje Twoją unikalną istotę."
+        },
+        "step3": {
+          "number": "03",
+          "title": "Połącz ludzi",
+          "description": "Zaproś innych do swojej cyfrowej obecności."
+        },
+        "step4": {
+          "number": "04",
+          "title": "Zawsze dostępny",
+          "description": "Bądź przy każdej ważnej chwili."
+        },
+        "step5": {
+          "number": "05",
+          "title": "Poznaj Abigelai",
+          "description": "Strażnik Twojej ostatniej wiadomości."
+        }
+      },
+      "ctaButton": "Zobacz jak to działa"
+    },
+    "presaleSection": {
+      "title": "Ogłoszenie przedsprzedaży:",
+      "description": "Pomóż nam dotrzeć do pierwszych 1000 umówionych spotkań do lutego i skorzystaj ze 100% gwarancji zwrotu, jeśli nam się nie uda. Zarezerwuj swoje miejsce i bądź częścią tej ważnej podróży.",
+      "ctaButton": "Uzyskaj wczesny dostęp"
+    },
+    "legacyCardSection": {
+      "badge": "Cyfrowe dziedzictwo",
+      "title": "Twoje dziedzictwo, cyfrowo zachowane",
+      "description": "Twórz wiadomości, filmy i wspomnienia, które odblokują się automatycznie w przyszłości. Ustaw je tak, aby otwierały się w określone daty, urodziny, ukończenie szkoły lub kamienie milowe życia.",
+      "ctaButton": "Obejrzyj prawdziwe historie"
+    },
+    "timeCapsulesSection": {
+      "title": "Cyfrowe kapsuły czasu",
+      "description": "Twórz wiadomości, filmy i wspomnienia, które odblokują się automatycznie w przyszłości. Ustaw je tak, aby otwierały się w określone daty, urodziny, ukończenie szkoły lub kamienie milowe życia.",
+      "scheduleMessages": "Zaplanuj wiadomości na lata do przodu",
+      "birthdaySurprise": "Niespodzianki urodzinowe, które docierają na czas",
+      "graduationWisdom": "Mądrość na ukończenie szkoły, gdy najbardziej potrzebna",
+      "weddingBlessings": "Błogosławieństwa ślubne z przeszłości",
+      "encryptedMoment": "Zaszyfrowane do idealnego momentu",
+      "learnMore": "Dowiedz się o kapsułach czasu",
+      "today": "Dzisiaj",
+      "createMessages": "Twórz wiadomości",
+      "eighteenthBirthday": "18. urodziny",
+      "comingOfAge": "Dorastanie",
+      "weddingDay": "Dzień ślubu",
+      "loveAndMarriage": "Miłość i małżeństwo",
+      "grandchildren": "Wnuki",
+      "familyLegacy": "Dziedzictwo rodzinne"
+    },
+    "showcaseSection": {
+      "title": "Twoje dziedzictwo, cyfrowo zachowane",
+      "description": "Wyobraź sobie, że Twój najlepszy przyjaciel za lata usłyszy Twój głos mówiący \"Dasz radę!\" w trudnej chwili. Albo Twoja rodzina otrzyma Twoją mądrość dokładnie wtedy, gdy potrzebuje wskazówek. To nie jest tylko technologia — to most między duszami, który przekracza czas i odległość.",
+      "watchStories": "Obejrzyj prawdziwe historie",
+      "interactiveDemo": "Interaktywne demo",
+      "voiceVideoCalls": "Rozmowy głosowe i wideo"
+    },
+    "videoSection": {
+      "badge": "Innowacja",
+      "title": "Zobacz połączenie w akcji",
+      "description": "Zobacz, jak nasza technologia AI tworzy autentyczne połączenia. Ten 3-minutowy film pokazuje siłę cyfrowej obecności i jak przynosi pocieszenie ponad czasem.",
+      "hearVoice": "Posłuchaj autentycznego zachowania głosu",
+      "seeConversation": "Zobacz naturalny przebieg rozmowy",
+      "experienceConnections": "Doświadcz emocjonalnych połączeń",
+      "understandImpact": "Zrozum wpływ technologii",
+      "watchDemo": "Obejrzyj demo"
+    },
+    "processSection": {
+      "title": "Chcesz zobaczyć cały proces?",
+      "description": "Dowiedz się dokładnie, jak nasza technologia zachowuje Twoją obecność dzięki szczegółowemu przewodnikowi krok po kroku",
+      "viewGuide": "Zobacz pełny przewodnik i poradnik"
+    },
+    "stats": {
+      "peopleConnected": "Połączonych ludzi",
+      "memoriesProtected": "Chronionych wspomnień",
+      "smilesShared": "Uśmiechów dziennie"
+    }
+  },
+  "pricing": {
+    "CHOOSE_YOUR_LEGACY_PLAN": "Wybierz swój plan dziedzictwa",
+    "SIMPLE_TRANSPARENT_PRICING": "Prosty, przejrzysty cennik",
+    "PRICING_DESCRIPTION": "Stwórz własne cyfrowe dziedzictwo na przyszłość lub uczcij czyjąś pamięć za pomocą awatara AI. Elastyczne plany zaprojektowane dla każdej relacji i każdego budżetu",
+    "FUTURE_LEGACY_PLANS": "Plany przyszłego dziedzictwa (Stwórz swój awatar)",
+    "MEMORIAL_PLANS": "Plany pamięci (Uczcij czyjąś pamięć)",
+    "STARTER": "Starter",
+    "CIRCLE": "Circle",
+    "PREMIUM": "Premium",
+    "ENTERPRISE": "Enterprise",
+    "START_YOUR_LEGACY": "Rozpocznij swoje dziedzictwo",
+    "GET_CIRCLE_PLAN": "Wybierz plan Circle",
+    "CHOOSE_PREMIUM": "Wybierz Premium",
+    "CONTACT_SALES": "Skontaktuj się ze sprzedażą",
+    "YOUR_LEGACY_LIVES_ON_FOREVER": "Twoje dziedzictwo żyje wiecznie",
+    "pricing": {
+      "CHOOSE_YOUR_LEGACY_PLAN": "Wybierz swój plan dziedzictwa",
+      "SIMPLE_TRANSPARENT_PRICING": "Prosty, przejrzysty cennik",
+      "PRICING_DESCRIPTION": "Stwórz własne cyfrowe dziedzictwo na przyszłość lub uczcij czyjąś pamięć za pomocą awatara AI. Elastyczne plany zaprojektowane dla każdej relacji i każdego budżetu",
+      "FUTURE_LEGACY_PLANS": "Plany przyszłego dziedzictwa (Stwórz swój awatar)",
+      "MEMORIAL_PLANS": "Plany pamięci (Uczcij czyjąś pamięć)",
+      "STARTER": "Starter",
+      "CIRCLE": "Circle",
+      "PREMIUM": "Premium",
+      "ENTERPRISE": "Enterprise",
+      "START_YOUR_LEGACY": "Rozpocznij swoje dziedzictwo",
+      "GET_CIRCLE_PLAN": "Wybierz plan Circle",
+      "CHOOSE_PREMIUM": "Wybierz Premium",
+      "CONTACT_SALES": "Skontaktuj się ze sprzedażą",
+      "YOUR_LEGACY_LIVES_ON_FOREVER": "Twoje dziedzictwo żyje wiecznie"
+    },
+    "wizard": {
+      "stepPackage": {
+        "btnSelected": "Wybrano"
+      }
+    }
+  },
+  "dashboard": {
+    "home": {
+      "pageTitle": "Panel główny",
+      "welcomeSection": {
+        "title": "Witaj",
+        "description": "To Twój osobisty panel. Tutaj możesz zarządzać wszystkimi swoimi aktywnościami, przeglądać wpisy z dziennika, kapsuły czasu i więcej."
+      },
+      "stats": {
+        "legacyOverview": "Przegląd Twojego dziedzictwa",
+        "diaryEntries": "Wpisy dziennika",
+        "timeCapsules": "Kapsuły czasu",
+        "messages": "Wiadomości",
+        "mediaFiles": "Pliki multimedialne",
+        "comingSoon": "Wkrótce"
+      },
+      "labels": {
+        "loadingDashboard": "Ładowanie panelu...",
+        "recentActivity": "Ostatnia aktywność",
+        "totalMemories": "Łączna liczba wspomnień",
+        "scheduledCapsules": "Zaplanowane kapsuły",
+        "peopleSharedWith": "Udostępniono osobom",
+        "upcomingCapsules": "Nadchodzące kapsuły czasu",
+        "noUpcomingCapsules": "Brak nadchodzących kapsuł",
+        "noUpcomingCapsulesSubtitle": "Utwórz kapsułę czasu, aby ją tu zobaczyć.",
+        "view": "Zobacz",
+        "file_one": "plik",
+        "file_other": "pliki",
+        "daysLeft": "dni pozostało",
+        "aiAvatarSetup": "Konfiguracja AI Awatara",
+        "photos": "zdjęcia",
+        "completed": "Ukończono",
+        "voiceSamples": "próbki głosu",
+        "viewAvatar": "Zobacz awatara",
+        "user": "Użytkownik",
+        "moreOptions": "Więcej opcji",
+        "playVideo": "Odtwórz wideo",
+        "playAudio": "Odtwórz audio"
+      }
+    }
+  },
+  "footer": {
+    "about": {
+      "description": "Jesteśmy pionierami w dziedzinie technologii zachowania ludzkiej osobowości. Nasz zaawansowany system AI pozwala tworzyć cyfrowe awatary, które zachowują Twoją unikalną osobowość, głos i mądrość na zawsze. To nie science fiction — to przyszłość dostępna dla Twojej rodziny już dziś."
+    },
+    "quickLinks": {
+      "title": "Szybkie linki",
+      "home": "Strona główna",
+      "howItWorks": "Jak to działa",
+      "aboutUs": "O nas",
+      "pricing": "Cennik"
+    },
+    "support": {
+      "title": "Wsparcie",
+      "faq": "FAQ",
+      "contact": "Kontakt",
+      "privacy": "Prywatność",
+      "terms": "Regulamin",
+      "security": "Bezpieczeństwo"
+    },
+    "features": {
+      "title": "Unikalne funkcje",
+      "avatar": "Awatar z Twoim głosem",
+      "messages": "Wiadomości do przyszłości",
+      "video": "Rozmowy wideo AI",
+      "personality": "Nauka osobowości",
+      "emotional": "Inteligencja emocjonalna",
+      "secure": "Bezpieczne przechowywanie"
+    },
+    "copyright": "© 2026 Universe Dynamics. Wszelkie prawa zastrzeżone. Pierwsza na świecie technologia cyfrowego zachowania.",
+    "promo": {
+      "limitedTime": "⚡ Oferta limitowana: -50%",
+      "remaining": "pozostało",
+      "buyNow": "🛒 KUP TERAZ"
+    }
+  },
+  "modal": {
+    "confirmApproveModal": {
+      "title": "Potwierdź zatwierdzenie",
+      "description": "Czy na pewno chcesz zatwierdzić tę płatność? Konto użytkownika zostanie aktywowane.",
+      "cancel": "Anuluj",
+      "confirm": "Potwierdź zatwierdzenie",
+      "processing": "Przetwarzanie..."
+    },
+    "rejectPaymentModal": {
+      "title": "Odrzuć płatność",
+      "reasonLabel": "Powód odrzucenia *",
+      "reasonPlaceholder": "Wybierz powód",
+      "reasons": {
+        "insufficientFunds": "Niewystarczające środki",
+        "invalidPayment": "Nieprawidłowa płatność",
+        "wrongAmount": "Błędna kwota",
+        "duplicatePayment": "Zduplikowana płatność",
+        "fraudSuspected": "Podejrzenie oszustwa",
+        "other": "Inny"
+      },
+      "additionalDetailsLabel": "Dodatkowe szczegóły (opcjonalnie)",
+      "additionalDetailsPlaceholder": "Podaj dodatkowe szczegóły w razie potrzeby...",
+      "cancel": "Anuluj",
+      "confirmRejection": "Potwierdź odrzucenie"
+    },
+    "paymentDetailsModal": {
+      "title": "Szczegóły transakcji",
+      "transactionId": "ID transakcji",
+      "status": "Status",
+      "amount": "Kwota",
+      "date": "Data",
+      "userInfo": "Informacje o użytkowniku",
+      "name": "Imię i nazwisko",
+      "email": "Email",
+      "phone": "Telefon",
+      "planInfo": "Informacje o planie",
+      "planName": "Nazwa planu",
+      "planType": "Typ planu",
+      "viewReceipt": "Zobacz paragon",
+      "statusApproved": "Zatwierdzony",
+      "statusRejected": "Odrzucony",
+      "statusPending": "Oczekujący",
+      "cancel": "Anuluj",
+      "reject": "Odrzuć",
+      "approvePayment": "Zatwierdź płatność"
+    },
+    "newSubcategoryModal": {
+      "titleEdit": "Edytuj podkategorię",
+      "titleAdd": "Dodaj podkategorie",
+      "close": "Zamknij",
+      "name": "Nazwa",
+      "namePlaceholder": "Wpisz nazwę",
+      "description": "Opis",
+      "descriptionPlaceholder": "Wpisz opis",
+      "nameRequired": "Nazwa jest wymagana.",
+      "cancel": "Anuluj",
+      "update": "Zaktualizuj",
+      "save": "Zapisz",
+      "updatedSuccess": "Podkategoria zaktualizowana pomyślnie",
+      "createdSuccess": "Podkategoria utworzona pomyślnie",
+      "updateFailed": "Nie udało się zaktualizować podkategorii.",
+      "createFailed": "Nie udało się utworzyć podkategorii."
+    },
+    "newDurationModal": {
+      "titleEdit": "Edytuj okres",
+      "titleAdd": "Dodaj okresy",
+      "close": "Zamknij",
+      "durationValue": "Wartość okresu",
+      "durationValuePlaceholder": "Wpisz wartość okresu",
+      "unit": "Jednostka",
+      "day": "Dzień",
+      "week": "Tydzień",
+      "month": "Miesiąc",
+      "year": "Rok",
+      "description": "Opis",
+      "descriptionPlaceholder": "Opis dodatku",
+      "status": "Status",
+      "active": "Aktywny",
+      "inactive": "Nieaktywny",
+      "cancel": "Anuluj",
+      "update": "Zaktualizuj",
+      "save": "Zapisz",
+      "validDurationError": "Wpisz prawidłową wartość okresu (minimum 1).",
+      "invalidUnit": "Nieprawidłowa jednostka.",
+      "updatedSuccess": "Okres zaktualizowany pomyślnie",
+      "createdSuccess": "Okres utworzony pomyślnie",
+      "updateFailed": "Nie udało się zaktualizować okresu.",
+      "createFailed": "Nie udało się utworzyć okresu."
+    },
+    "newAddonModal": {
+      "titleEdit": "Edytuj dodatek",
+      "titleNew": "Nowy dodatek",
+      "close": "Zamknij",
+      "name": "Nazwa",
+      "namePlaceholder": "Wpisz nazwę",
+      "code": "Kod",
+      "codePlaceholder": "xxxx xxxx",
+      "type": "Typ",
+      "basePrice": "Cena bazowa",
+      "basePricePlaceholder": "00.00",
+      "description": "Opis",
+      "descriptionPlaceholder": "Opis dodatku",
+      "status": "Status",
+      "active": "Aktywny",
+      "inactive": "Nieaktywny",
+      "draft": "Szkic",
+      "cancel": "Anuluj",
+      "update": "Zaktualizuj",
+      "save": "Zapisz",
+      "nameRequired": "Nazwa jest wymagana.",
+      "descriptionRequired": "Opis jest wymagany.",
+      "validBasePrice": "Wpisz prawidłową cenę bazową.",
+      "updatedSuccess": "Dodatek zaktualizowany pomyślnie",
+      "createdSuccess": "Dodatek utworzony pomyślnie",
+      "createFailed": "Nie udało się utworzyć dodatku",
+      "types": {
+        "aiMl": "AI i uczenie maszynowe",
+        "dataProcessing": "Przetwarzanie danych",
+        "communication": "Komunikacja",
+        "storage": "Przechowywanie",
+        "analytics": "Analityka",
+        "security": "Bezpieczeństwo"
+      }
+    },
+    "contentCreation": {
+      "microphoneError": "Nie udało się uzyskać dostępu do mikrofonu. Sprawdź uprawnienia.",
+      "cameraError": "Nie udało się uzyskać dostępu do kamery. Sprawdź uprawnienia.",
+      "monthlyAudioLimitDiary": "Przekroczono miesięczny limit audio w dzienniku",
+      "monthlyAudioLimitMessage": "Przekroczono miesięczny limit audio w wiadomościach",
+      "monthlyVideoLimitDiary": "Przekroczono miesięczny limit wideo w dzienniku",
+      "monthlyVideoLimitMessage": "Przekroczono miesięczny limit wideo w wiadomościach",
+      "audioUploadFailed": "Nie udało się przesłać nagrania audio. Spróbuj ponownie.",
+      "videoUploadFailed": "Nie udało się przesłać nagrania wideo. Spróbuj ponownie.",
+      "fileUploadFailed": "Nie udało się przesłać pliku. Spróbuj ponownie.",
+      "cloud": "Chmura",
+      "upload": "Prześlij",
+      "videoThumb": "Miniatura wideo",
+      "pdf": "PDF",
+      "deleteAudioTitle": "Usunąć nagranie audio?",
+      "deleteAudioDescription": "Czy na pewno chcesz usunąć to nagranie audio? Tej akcji nie można cofnąć.",
+      "deleteVideoTitle": "Usunąć nagranie wideo?",
+      "deleteVideoDescription": "Czy na pewno chcesz usunąć to nagranie wideo? Tej akcji nie można cofnąć.",
+      "deleteTextTitle": "Usunąć tekst?",
+      "deleteTextDescription": "Czy na pewno chcesz usunąć wprowadzony tekst? Tej akcji nie można cofnąć."
+    },
+    "dangerModal": {
+      "defaults": {
+        "title": "Usunąć na stałe?",
+        "description": "Tej akcji nie można cofnąć.",
+        "confirmText": "Tak, usuń na stałe",
+        "cancelText": "Anuluj",
+        "processing": "Przetwarzanie..."
+      },
+      "buttons": {
+        "close": "Zamknij"
+      },
+      "images": {
+        "closeAlt": "Zamknij",
+        "dangerIconAlt": "Ikona ostrzeżenia"
+      }
+    },
+    "logoutModal": {
+      "title": "Wylogowanie",
+      "description": "Czy na pewno chcesz się wylogować?",
+      "confirmText": "Wyloguj",
+      "cancelText": "Anuluj"
+    },
+    "newUserModal": {
+      "title": {
+        "personalData": "Dane osobowe",
+        "accessTiming": "Czas dostępu",
+        "accessPermissions": "Uprawnienia dostępu"
+      },
+      "tabs": {
+        "personalData": "Dane osobowe",
+        "accessTiming": "Czas dostępu",
+        "accessPermissions": "Uprawnienia dostępu"
+      },
+      "errors": {
+        "fieldErrors": "Popraw poniższe błędy walidacji."
+      },
+      "fields": {
+        "firstName": {
+          "label": "Imię",
+          "placeholder": "Wpisz imię"
+        },
+        "lastName": {
+          "label": "Nazwisko",
+          "placeholder": "Wpisz nazwisko"
+        },
+        "email": {
+          "label": "Adres email",
+          "placeholder": "Wpisz swój email"
+        },
+        "birthDate": {
+          "label": "Data urodzenia",
+          "placeholder": "dd-mm-rrrr",
+          "future": "Data urodzenia nie może być w przyszłości"
+        },
+        "username": {
+          "label": "Nazwa użytkownika",
+          "placeholder": "Jan.Kowalski"
+        },
+        "password": {
+          "label": "Hasło",
+          "placeholder": "Wpisz hasło",
+          "placeholderEdit": "Pozostaw puste, aby zachować obecne hasło",
+          "minLength": "Hasło musi mieć co najmniej 8 znaków",
+          "maxLength": "Hasło musi mieć mniej niż 100 znaków",
+          "uppercase": "Hasło musi zawierać co najmniej jedną wielką literę",
+          "digits": "Hasło musi zawierać co najmniej 2 cyfry",
+          "special": "Hasło musi zawierać co najmniej jeden znak specjalny",
+          "requirements": "Hasło musi zawierać: co najmniej 8 znaków, 1 wielką literę, 2 cyfry i 1 znak specjalny",
+          "optional": "(Opcjonalnie)"
+        },
+        "relationship": {
+          "label": "Relacja (opcjonalnie)",
+          "placeholder": "np. członek rodziny, znajomy itp."
+        },
+        "country": {
+          "label": "Kraj (opcjonalnie)",
+          "placeholder": "Wybierz kraj"
+        },
+        "language": {
+          "label": "Język (opcjonalnie)",
+          "placeholder": "Wybierz język",
+          "options": {
+            "en": "Angielski",
+            "pl": "Polski",
+            "de": "Niemiecki",
+            "es": "Hiszpański"
+          }
+        },
+        "accessDate": {
+          "label": "Data dostępu",
+          "placeholder": "dd-mm-rrrr",
+          "future": "Data dostępu musi być w przyszłości",
+          "description": "Użytkownik automatycznie uzyska dostęp w tym dniu"
+        }
+      },
+      "accessTiming": {
+        "immediate": {
+          "title": "Natychmiastowy dostęp",
+          "description": "Użytkownik uzyska dostęp do przyznanych treści natychmiast po utworzeniu konta"
+        },
+        "future": {
+          "title": "Przyszły dostęp",
+          "description": "Użytkownik uzyska dostęp w określonym przyszłym dniu"
+        }
+      },
+      "permissions": {
+        "title": "Przyznaj dostęp do:",
+        "loading": "Ładowanie...",
+        "noFeatures": "Brak dostępnych funkcji dla tego głównego użytkownika.",
+        "selectAll": "Zaznacz wszystko",
+        "clearAll": "Odznacz wszystko",
+        "items": {
+          "avatar": "AI Awatar",
+          "media": "Media",
+          "documents": "Osobiste dokumenty",
+          "chat": "Czat",
+          "messages": "Wiadomości osobiste",
+          "diary": "Dziennik osobisty",
+          "timeCapsule": "Kapsuły czasu"
+        }
+      },
+      "notes": {
+        "label": "Dodatkowe uwagi (opcjonalnie)",
+        "placeholder": "Specjalne instrukcje lub uwagi dotyczące tego użytkownika..."
+      },
+      "buttons": {
+        "cancel": "Anuluj",
+        "next": "Dalej",
+        "creating": "Tworzenie...",
+        "updating": "Aktualizowanie...",
+        "create": "Utwórz użytkownika",
+        "update": "Zaktualizuj"
+      },
+      "toast": {
+        "validationError": "Popraw błędy walidacji przed wysłaniem.",
+        "validationErrorTab": "Popraw błędy walidacji przed kontynuowaniem.",
+        "created": "Użytkownik utworzony pomyślnie!",
+        "updated": "Użytkownik zaktualizowany pomyślnie!",
+        "createFailed": "Nie udało się utworzyć użytkownika. Spróbuj ponownie.",
+        "updateFailed": "Nie udało się zaktualizować użytkownika. Spróbuj ponownie."
+      }
+    },
+    "mediaModal": {
+      "mediaPreview": "Podgląd mediów",
+      "mediaDetail": "Szczegóły mediów",
+      "date": "8 gru 2025",
+      "time": "Pon, 9:20 GMT+05:30",
+      "uploadSource": "Przesłano z urządzenia Android",
+      "backupInfo": "Kopia zapasowa (92.9kB)",
+      "originalQuality": "Oryginalna jakość",
+      "defaultVideoName": "ChatGPT Video PM.mp4",
+      "defaultImageName": "ChatGPT Image PM.png",
+      "defaultVideoFilename": "MOV_20251208.mp4",
+      "defaultImageFilename": "IMG_20251208.jpg",
+      "videoPreviewAlt": "Podgląd wideo",
+      "imagePreviewAlt": "Podgląd mediów",
+      "close": "Zamknij",
+      "mediaIconAlt": "ikona mediów",
+      "calendarAlt": "kalendarz",
+      "fileIconAlt": "plik",
+      "uploadIconAlt": "prześlij",
+      "backupIconAlt": "kopia zapasowa"
+    },
+    "fileUploadModal": {
+      "title": "Prześlij i dołącz pliki",
+      "subtitle": "Przeciągnij i upuść pliki, aby przesłać",
+      "dragDrop": "Przeciągnij i upuść, aby przesłać plik",
+      "uploadButton": "Prześlij pliki",
+      "cancelButton": "ANULUJ",
+      "cancel": "Anuluj",
+      "continue": "Kontynuuj",
+      "uploading": "Przesyłanie...",
+      "uploadProgress": "{{progress}} % PRZESYŁANIE",
+      "closeAlt": "zamknij",
+      "uploadIconAlt": "prześlij",
+      "added": "Dodano",
+      "errors": {
+        "invalidType": "Nieprawidłowy typ pliku: {{name}}",
+        "tooLarge": "Plik za duży: {{name}} (maks. 200MB)",
+        "photoLimitReached": "Osiągnięto limit przesyłania zdjęć",
+        "videoLimitReached": "Osiągnięto limit przesyłania wideo",
+        "audioLimitReached": "Osiągnięto limit przesyłania audio",
+        "uploadFailed": "Nie udało się przesłać plików",
+        "uploadAborted": "Przesyłanie anulowane"
+      }
+    },
+    "createOptionsModal": {
+      "title": "Co chcesz utworzyć?",
+      "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,",
+      "options": {
+        "diary": {
+          "title": "Dziennik osobisty"
+        },
+        "timeCapsule": {
+          "title": "Kapsuły czasu"
+        },
+        "messages": {
+          "title": "Wiadomości"
+        }
+      },
+      "timeFrames": {
+        "old": "Przeszłość",
+        "current": "Obecne",
+        "future": "Przyszłość"
+      },
+      "timeCapsuleTypes": {
+        "birthday": "Urodziny",
+        "futureSelf": "Przyszłe ja",
+        "milestone": "Kamień milowy",
+        "custom": "Niestandardowe"
+      },
+      "continue": "Kontynuuj",
+      "cancel": "Anuluj",
+      "createMessage": "Utwórz wiadomość",
+      "createDiary": "Utwórz dziennik",
+      "closeAlt": "zamknij",
+      "selectedAlt": "zaznaczono"
+    },
+    "messageCreationModal": {
+      "step1": {
+        "title": "Jak chcesz zacząć?",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,"
+      },
+      "step2": {
+        "title": "Kto może zobaczyć tę wiadomość?",
+        "description": "Wybierz osoby, które mogą zobaczyć tę wiadomość",
+        "titleLabel": "Tytuł",
+        "titlePlaceholder": "Wpisz tytuł wiadomości...",
+        "recipientQuestion": "Kto może zobaczyć tę wiadomość?",
+        "allPeople": "Wszyscy",
+        "choosePeople": "Wybierz osoby",
+        "selectedPeople": "Wybrane osoby:",
+        "searchUsers": "Szukaj istniejących użytkowników",
+        "searchPlaceholder": "Szukaj po imieniu lub emailu...",
+        "addNewPerson": "Dodaj nową osobę",
+        "addNewPersonTitle": "➕ Dodaj nową osobę",
+        "nameLabel": "Imię",
+        "namePlaceholder": "np. Anna Kowalska",
+        "emailLabel": "Email",
+        "emailPlaceholder": "np. anna@example.com",
+        "dobLabel": "Data urodzenia",
+        "passwordLabel": "Hasło",
+        "passwordPlaceholder": "Wpisz hasło",
+        "createAndAdd": "Utwórz i dodaj",
+        "creating": "Tworzenie...",
+        "noName": "Brak imienia",
+        "noEmail": "Brak emaila",
+        "noResults": "Nie znaleziono użytkowników pasujących do \"{query}\"",
+        "noUsers": "Brak istniejących użytkowników. Dodaj nowe osoby poniżej.",
+        "loadingUsers": "Ładowanie użytkowników..."
+      },
+      "tabs": {
+        "audio": "Audio",
+        "text": "Tekst",
+        "video": "Wideo"
+      },
+      "buttons": {
+        "cancel": "Anuluj",
+        "back": "Wstecz",
+        "start": "START",
+        "resume": "WZNÓW",
+        "pause": "PAUZA",
+        "stop": "STOP",
+        "done": "GOTOWE",
+        "next": "Dalej",
+        "continue": "Kontynuuj",
+        "saveTimeCapsule": "Zapisz kapsułę czasu",
+        "creating": "Tworzenie wiadomości...",
+        "speechToText": "Zamiana mowy na tekst"
+      },
+      "upload": {
+        "dragDrop": "Przeciągnij i upuść, aby przesłać plik",
+        "uploadFiles": "Prześlij pliki",
+        "uploading": "Przesyłanie...",
+        "cloudAlt": "Chmura",
+        "uploadAlt": "Prześlij"
+      },
+      "attached": {
+        "video": "Załączone wideo",
+        "videoThumb": "Miniatura wideo",
+        "text": "Załączony tekst",
+        "textPlaceholder": "Wpisz swoją wiadomość tutaj..."
+      },
+      "timeFormat": {
+        "default": "0:00"
+      },
+      "audioAlt": "Audio",
+      "micAlt": "Mikrofon",
+      "closeAlt": "Zamknij",
+      "success": {
+        "messageCreated": "Wiadomość utworzona pomyślnie!",
+        "messageUpdated": "Wiadomość zaktualizowana pomyślnie!"
+      },
+      "errors": {
+        "microphoneAccess": "Nie udało się uzyskać dostępu do mikrofonu. Sprawdź uprawnienia.",
+        "cameraAccess": "Nie udało się uzyskać dostępu do kamery/mikrofonu. Sprawdź uprawnienia.",
+        "audioLimitExceeded": "Przekroczono miesięczny limit wiadomości audio",
+        "videoLimitExceeded": "Przekroczono miesięczny limit wiadomości wideo",
+        "audioUploadFailed": "Nie udało się przesłać nagrania audio. Spróbuj ponownie.",
+        "videoUploadFailed": "Nie udało się przesłać nagrania wideo. Spróbuj ponownie.",
+        "fileUploadFailed": "Nie udało się przesłać pliku. Spróbuj ponownie.",
+        "fillAllFields": "Wypełnij wszystkie pola",
+        "userCreationFailed": "Nie udało się utworzyć użytkownika. Spróbuj ponownie.",
+        "limitExceeded": "Przekroczono miesięczny limit wiadomości {type}",
+        "messageCreationFailed": "Nie udało się utworzyć wiadomości. Spróbuj ponownie."
+      }
+    },
+    "timeCapsuleOptionsModal": {
+      "title": "Co chcesz utworzyć?",
+      "subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,",
+      "subHeaderTitle": "Kapsuły czasu",
+      "options": {
+        "birthday": "Urodziny",
+        "futureSelf": "Przyszłe ja",
+        "milestone": "Kamień milowy",
+        "custom": "Niestandardowe"
+      },
+      "back": "Wstecz",
+      "continue": "Kontynuuj",
+      "closeAlt": "zamknij"
+    },
+    "timeCapsuleCreationModal": {
+      "back": "Wstecz",
+      "backAlt": "wstecz",
+      "closeAlt": "zamknij",
+      "continue": "Kontynuuj",
+      "userIconAlt": "użytkownik",
+      "titles": {
+        "new": {
+          "birthday": "Nowa kapsuła urodzinowa",
+          "futureSelf": "Nowa kapsuła przyszłego ja",
+          "milestone": "Nowa kapsuła kamienia milowego",
+          "custom": "Nowa kapsuła niestandardowa",
+          "default": "Nowa kapsuła czasu"
+        },
+        "edit": {
+          "birthday": "Edytuj kapsułę urodzinową",
+          "futureSelf": "Edytuj kapsułę przyszłego ja",
+          "milestone": "Edytuj kapsułę kamienia milowego",
+          "custom": "Edytuj kapsułę niestandardową",
+          "default": "Edytuj kapsułę czasu"
+        }
+      },
+      "fields": {
+        "entryTitle": {
+          "label": "Tytuł wpisu",
+          "placeholder": "Wpisz tytuł"
+        },
+        "description": {
+          "label": "Opis",
+          "placeholder": "Wpisz opis"
+        },
+        "deliverySchedule": {
+          "label": "Harmonogram dostawy",
+          "options": {
+            "futureDate": "Data przyszła",
+            "openNow": "Otwórz od teraz"
+          }
+        },
+        "selectDate": {
+          "label": "Wybierz datę",
+          "placeholder": "Wybierz datę"
+        },
+        "deliveryTime": {
+          "label": "Godzina dostawy (opcjonalnie)",
+          "placeholder": "Wybierz godzinę"
+        },
+        "visibility": {
+          "label": "Kto może zobaczyć ten wpis?",
+          "options": {
+            "allPeople": "Wszyscy",
+            "choosePeople": "Wybierz osoby"
+          }
+        },
+        "selectedPeople": {
+          "label": "Wybrane osoby:",
+          "noName": "Brak nazwy"
+        },
+        "searchUser": {
+          "label": "Szukaj istniejącego użytkownika",
+          "placeholder": "Szukaj po nazwie/emailu",
+          "loading": "Ładowanie użytkowników...",
+          "noResults": "Nie znaleziono użytkowników",
+          "noEmail": "Brak emaila"
+        }
+      }
+    },
+    "timeCapsuleContentModal": {
+      "title": {
+        "create": "Dodaj audio, wideo, tekst",
+        "edit": "Edytuj audio, wideo, tekst"
+      },
+      "back": "Wstecz",
+      "backAlt": "wstecz",
+      "closeAlt": "zamknij",
+      "button": {
+        "save": "Zapisz kapsułę czasu",
+        "update": "Zaktualizuj kapsułę czasu"
+      },
+      "success": {
+        "created": "Kapsuła czasu utworzona pomyślnie!",
+        "updated": "Kapsuła czasu zaktualizowana pomyślnie!"
+      },
+      "errors": {
+        "missingData": "Brakuje danych kapsuły czasu. Spróbuj ponownie.",
+        "limitExceeded": "Przekroczono limit kapsuł czasu. Ulepsz plan, aby tworzyć więcej kapsuł czasu.",
+        "createFailed": "Nie udało się utworzyć kapsuły czasu",
+        "updateFailed": "Nie udało się zaktualizować kapsuły czasu"
+      }
+    },
+    "diaryModal": {
+      "title": "Nowy wpis w dzienniku",
+      "closeAlt": "Zamknij",
+      "feelingLabel": "Jak się czujesz? (opcjonalnie)",
+      "entryTitleLabel": "Tytuł wpisu",
+      "entryTitlePlaceholder": "Wpisz tytuł",
+      "visibilityLabel": "Kto może zobaczyć ten wpis?",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby",
+      "selectedPeople": "Wybrane osoby:",
+      "searchUserLabel": "Szukaj istniejącego użytkownika",
+      "searchUserPlaceholder": "Szukaj po imieniu lub emailu...",
+      "nameLabel": "Wpisz imię",
+      "namePlaceholder": "Wpisz swoje imię",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Wpisz swój email",
+      "dobLabel": "Data urodzenia",
+      "passwordLabel": "Hasło",
+      "passwordPlaceholder": "Wpisz hasło",
+      "cancel": "Anuluj",
+      "save": "Zapisz wpis",
+      "noName": "Brak imienia",
+      "loadingUsers": "Ładowanie użytkowników...",
+      "noResults": "Nie znaleziono użytkowników pasujących do \"{query}\"",
+      "emotions": {
+        "happy": "Szczęśliwy",
+        "thoughtful": "Zamyślony",
+        "excited": "Podekscytowany",
+        "peaceful": "Spokojny",
+        "grateful": "Wdzięczny",
+        "nostalgic": "Nostalgiczny"
+      },
+      "alerts": {
+        "userAlreadySelected": "Ten użytkownik jest już wybrany",
+        "enterTitle": "Wpisz tytuł wpisu",
+        "addPerson": "Dodaj co najmniej jedną osobę do udostępnienia",
+        "createSuccess": "Wpis w dzienniku utworzony pomyślnie!"
+      },
+      "errors": {
+        "createUserFailed": "Nie udało się utworzyć użytkownika",
+        "createFailed": "Nie udało się utworzyć wpisu w dzienniku"
+      }
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Witaj ponownie!",
+      "subtitle": "Zaloguj się na swoje konto Abigelai.",
+      "emailOrUsername": "Email lub nazwa użytkownika",
+      "email": "Email",
+      "emailPlaceholder": "Wpisz swój email lub nazwę użytkownika",
+      "emailPlaceholderMobile": "Wpisz swój email",
+      "password": "Hasło",
+      "passwordPlaceholder": "••••••••",
+      "passwordPlaceholderMobile": "Wpisz hasło",
+      "rememberMe": "Zapamiętaj na 30 dni",
+      "forgotPassword": "Zapomniałeś hasła?",
+      "continue": "Kontynuuj",
+      "continueLoading": "Kontynuowanie...",
+      "or": "LUB",
+      "loginWithApple": "Zaloguj przez Apple",
+      "loginWithGoogle": "Zaloguj przez Google",
+      "noAccount": "Nie masz jeszcze konta?",
+      "buyProduct": "Kup produkt, aby je utworzyć!",
+      "backToHome": "Powrót do strony głównej",
+      "authServiceLogic": "Logika usługi autoryzacji",
+      "footer": "Prywatność i regulamin /© 2026 Abigelai,Inc.",
+      "errors": {
+        "invalidCredentials": "Nieprawidłowy adres e-mail lub hasło.",
+        "accountLocked": "Twoje konto zostało zablokowane.",
+        "emailRequired": "Proszę podać e-mail/nazwę użytkownika i hasło.",
+        "passwordRequired": "Hasło jest wymagane.",
+        "loginFailed": "Logowanie nie powiodło się. Spróbuj ponownie.",
+        "validationError": "Coś poszło nie tak. Sprawdź podane dane.",
+        "forbidden": "Nie masz dostępu do tej strony. Jeśli uważasz, że to błąd, skontaktuj się z administratorem.",
+        "conflict": "Coś poszło nie tak. Odśwież stronę i spróbuj ponownie.",
+        "rateLimited": "Zbyt wiele prób. Spróbuj ponownie później.",
+        "serverError": "Coś poszło nie tak. Spróbuj ponownie później.",
+        "unknown": "Wystąpił nieoczekiwany błąd. Skontaktuj się z administratorem."
+      }
+    },
+    "forgotPassword": {
+      "title": "Zapomniałeś hasła",
+      "subtitleShort": "Wpisz swój email, aby otrzymać link do zresetowania hasła.",
+      "emailAddress": "Adres email",
+      "emailPlaceholderExample": "example@email.com",
+      "sendResetLink": "Wyślij link do resetu",
+      "subtitleEmail": "Wpisz swój adres email. Otrzymasz link do utworzenia nowego hasła.",
+      "subtitlePhone": "Wpisz swój numer telefonu. Otrzymasz link do utworzenia nowego hasła.",
+      "email": "Email",
+      "phone": "Telefon",
+      "emailPlaceholder": "Wpisz swój adres email",
+      "emailInfo": "Wpisz swój adres email.",
+      "emailInfoHighlight": "Otrzymasz link do zresetowania hasła.",
+      "phoneInfo": "Wpisz swój numer telefonu.",
+      "phoneInfoHighlight": "Otrzymasz link do utworzenia nowego hasła.",
+      "sendCode": "Wyślij kod",
+      "resetViaEmail": "Resetuj przez email",
+      "sending": "Wysyłanie...",
+      "resetLinkSent": "Jeśli istnieje konto dla tego adresu e-mail, wkrótce otrzymasz instrukcję resetu hasła.",
+      "checkEmail": "Sprawdź swoją skrzynkę",
+      "checkMessages": "Sprawdź wiadomości",
+      "sentLinkTo": "Wysłaliśmy link do resetu hasła na adres",
+      "sentCodeTo": "Wysłaliśmy kod do resetu hasła na",
+      "checkInbox": "Sprawdź swoją skrzynkę i kliknij link w emailu, aby zresetować hasło.",
+      "linkExpires": "Link wygaśnie za 1 godzinę ze względów bezpieczeństwa.",
+      "checkPhone": "Sprawdź telefon, aby znaleźć kod OTP do kontynuacji resetu hasła.",
+      "backToLogin": "Powrót do logowania",
+      "resendEmail": "Wyślij ponownie",
+      "resending": "Ponowne wysyłanie...",
+      "resendSuccess": "✅ Nowy kod OTP został wysłany pomyślnie.",
+      "didntReceiveEmail": "Nie otrzymałeś emaila? Sprawdź folder spam lub spróbuj wysłać ponownie.",
+      "didntReceiveCode": "Nie otrzymałeś kodu? Sprawdź wiadomości i w razie potrzeby wyślij ponownie.",
+      "backToHome": "Powrót do strony głównej",
+      "footer": "Prywatność i regulamin /© 2026 Abigelai,Inc.",
+      "errors": {
+        "emailNotFound": "Nie znaleziono adresu email",
+        "emailRequired": "Wpisz prawidłowy adres email.",
+        "invalidEmail": "Wpisz prawidłowy adres email (np. example@domain.com).",
+        "phoneRequired": "Wpisz numer telefonu.",
+        "invalidPhone": "Wpisz prawidłowy numer telefonu.",
+        "failed": "Nie udało się wysłać żądania resetowania. Spróbuj ponownie."
+      }
+    },
+    "otpVerification": {
+      "title": "Weryfikacja OTP",
+      "subtitle": "Wprowadź kod OTP (jednorazowe hasło) wysłany na Twój zarejestrowany adres e-mail/numer telefonu, aby zakończyć weryfikację.",
+      "remainingTime": "Pozostały czas:",
+      "didntGetCode": "Nie otrzymałeś kodu?",
+      "resend": "Wyślij ponownie",
+      "verify": "Zweryfikuj",
+      "verifying": "Weryfikacja...",
+      "cancel": "Anuluj",
+      "backToHome": "Powrót do strony głównej",
+      "footer": "Prywatność i regulamin /© 2026 Abigelai,Inc.",
+      "errors": {
+        "incompleteOtp": "Proszę wprowadzić pełny kod OTP.",
+        "invalidOtp": "OTP może zawierać tylko cyfry.",
+        "emailOrPhoneRequired": "Wymagany jest adres e-mail lub numer telefonu.",
+        "invalidOrExpired": "Nieprawidłowy lub wygasły kod OTP"
+      }
+    },
+    "register": {
+      "title": "Utwórz konto",
+      "firstName": "Imię",
+      "lastName": "Nazwisko",
+      "email": "Email",
+      "password": "Hasło",
+      "confirmPassword": "Potwierdź hasło",
+      "agreeTerms": "Zgadzam się z Regulaminem",
+      "signUpButton": "Zarejestruj się",
+      "alreadyHaveAccount": "Masz już konto?",
+      "login": "Zaloguj się",
+      "errors": {
+        "emailExists": "Ten email jest już zarejestrowany",
+        "weakPassword": "Hasło musi mieć co najmniej 8 znaków",
+        "passwordMismatch": "Hasła nie są zgodne",
+        "termsRequired": "Musisz zaakceptować regulamin"
+      }
+    },
+    "resetPassword": {
+      "title": "Resetuj hasło",
+      "subtitle": "Wpisz kod OTP wysłany na Twój email i ustaw nowe hasło.",
+      "otp": "OTP",
+      "otpPlaceholder": "OTP",
+      "newPassword": "Nowe hasło",
+      "confirmPassword": "Potwierdź hasło",
+      "resetButton": "Resetuj hasło",
+      "resetting": "Resetowanie...",
+      "success": "Hasło zresetowane pomyślnie",
+      "toggle": "Przełącz",
+      "toggleAria": "Pokaż/ukryj hasło",
+      "errors": {
+        "invalidToken": "Nieprawidłowy lub wygasły token resetu",
+        "passwordMismatch": "Hasła nie są zgodne",
+        "passwordsDoNotMatch": "Hasła nie są zgodne",
+        "weakPassword": "Hasło musi mieć co najmniej 8 znaków",
+        "passwordRequirements": "Hasło musi mieć co najmniej 6 znaków i zawierać litery, cyfry oraz znak specjalny."
+      }
+    }
+  },
+  "account": {
+    "pageTitle": "Zarządzanie kontem",
+    "pageSubtitle": "Twórz i zarządzaj kontami użytkowników dla rodziny, przyjaciół i powierników, którzy będą mieć dostęp do Twojego cyfrowego dziedzictwa.",
+    "search": {
+      "placeholder": "Szukaj użytkowników...",
+      "filter": "Filtruj"
+    },
+    "sort": {
+      "button": "Sortuj",
+      "newest": "Od najnowszych",
+      "oldest": "Od najstarszych"
+    },
+    "buttons": {
+      "newUser": "Nowy użytkownik"
+    },
+    "userCard": {
+      "status": {
+        "active": "Aktywny",
+        "inactive": "Nieaktywny"
+      },
+      "access": "Dostęp: {{count}}",
+      "noAccess": "Brak dostępu",
+      "email": "Email",
+      "birthDate": "Data urodzenia",
+      "na": "Brak"
+    },
+    "permissions": {
+      "title": "Uprawnienia dostępu",
+      "items": {
+        "messages": "Wiadomości osobiste",
+        "diary": "Dziennik osobisty",
+        "avatar": "AI Awatar",
+        "timeCapsule": "Kapsuły czasu",
+        "media": "Media",
+        "chat": "Czat",
+        "documents": "Osobiste dokumenty"
+      }
+    },
+    "dropdown": {
+      "edit": "Edytuj użytkownika",
+      "delete": "Usuń użytkownika",
+      "moreOptions": "Więcej opcji"
+    },
+    "empty": {
+      "title": "Nie znaleziono użytkowników",
+      "description": "Nie znaleziono użytkowników. Utwórz nowego użytkownika, aby rozpocząć."
+    },
+    "loading": "Ładowanie użytkowników...",
+    "timeAgo": {
+      "justNow": "przed chwilą",
+      "minute": "minuta",
+      "minutes": "minut",
+      "hour": "godzina",
+      "hours": "godzin",
+      "day": "dzień",
+      "days": "dni",
+      "week": "tydzień",
+      "weeks": "tygodni",
+      "month": "miesiąc",
+      "months": "miesięcy",
+      "year": "rok",
+      "years": "lat",
+      "ago": "temu"
+    },
+    "deleteModal": {
+      "title": "Usunąć użytkownika?",
+      "description": "\"{{name}}\" zostanie trwale usunięty. Tej akcji nie można cofnąć.",
+      "descriptionGeneric": "Ten użytkownik zostanie trwale usunięty. Tej akcji nie można cofnąć.",
+      "confirm": "Usuń użytkownika",
+      "cancel": "Anuluj"
+    },
+    "toast": {
+      "deleteSuccess": "Użytkownik usunięty pomyślnie",
+      "deleteError": "Nie udało się usunąć użytkownika",
+      "deleteErrorRetry": "Nie udało się usunąć użytkownika. Spróbuj ponownie."
+    }
+  },
+  "sidebar": {
+    "sections": {
+      "main": "GŁÓWNE",
+      "media": "MEDIA",
+      "settings": "USTAWIENIA"
+    },
+    "items": {
+      "dashboard": "Panel główny",
+      "messages": "Wiadomości i życzenia",
+      "diary": "Dziennik osobisty",
+      "timeCapsules": "Kapsuły czasu",
+      "mediaLibrary": "Biblioteka mediów",
+      "documents": "Dokumenty",
+      "setupAvatar": "Konfiguracja awatara",
+      "accountManagement": "Zarządzanie kontem",
+      "generalSettings": "Ustawienia ogólne",
+      "helpSupport": "Pomoc i wsparcie",
+      "lifeStory": "Historia życia"
+    },
+    "admin": {
+      "sectionProduct": "PRODUKT",
+      "sectionQr": "QR",
+      "sectionFinance": "FINANSE",
+      "sectionUsers": "UŻYTKOWNICY",
+      "sectionSettings": "USTAWIENIA",
+      "sectionLinkReference": "LINK REFERENCE",
+      "packages": "Pakiety",
+      "productSettings": "Ustawienia produktu",
+      "addOns": "Dodatki",
+      "additionalConfiguration": "Dodatkowa konfiguracja",
+      "qrManagement": "Zarządzanie QR",
+      "manualPayments": "Płatności ręczne",
+      "sales": "Sprzedaż",
+      "invoices": "Faktury",
+      "operationalUsers": "Użytkownicy operacyjni",
+      "systemUsers": "Użytkownicy systemu",
+      "general": "Ogólne",
+      "presaleMode": "Tryb przedsprzedaży",
+      "partners": "Partnerzy",
+      "invoicesWithdrawals": "Faktury i wypłaty",
+      "configuration": "Konfiguracja"
+    },
+    "employee": {
+      "sectionProducts": "PRODUKTY",
+      "manualPayments": "Płatności ręczne",
+      "businessPartners": "Partnerzy biznesowi"
+    },
+    "errors": {
+      "loadNavFailed": "Nie udało się wczytać menu nawigacji. Odśwież stronę lub spróbuj ponownie później."
+    }
+  },
+  "header": {
+    "dashboard": {
+      "header": {
+        "logoutConfirm": "Czy na pewno chcesz się wylogować?",
+        "sidebar": {
+          "expand": "Rozwiń pasek boczny",
+          "collapse": "Zwiń pasek boczny"
+        },
+        "breadcrumb": {
+          "dashboard": "PANEL GŁÓWNY",
+          "separator": "|",
+          "timeCapsule": "KAPSUŁY CZASU",
+          "diary": "DZIENNIK OSOBISTY",
+          "messages": "WIADOMOŚCI",
+          "mediaLibrary": "BIBLIOTEKA MEDIÓW",
+          "documents": "DOKUMENTY",
+          "settings": "USTAWIENIA",
+          "accountManagement": "ZARZĄDZANIE KONTEM",
+          "profileSettings": "USTAWIENIA OGÓLNE",
+          "help": "USTAWIENIA",
+          "home": "STRONA GŁÓWNA",
+          "lifeStory": "HISTORIA ŻYCIA"
+        },
+        "addNew": "Dodaj nowe wspomnienie",
+        "mobile": {
+          "home": "Główna",
+          "message": "Wiadomość",
+          "setting": "Ustawienia",
+          "menu": "Menu"
+        }
+      },
+      "modals": {
+        "message": {
+          "step1Title": "Jak chcesz zacząć?",
+          "step1Description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,",
+          "step2Title": "Kto może zobaczyć tę wiadomość?",
+          "step2Description": "Wybierz osoby, które mogą zobaczyć tę wiadomość"
+        }
+      }
+    }
+  },
+  "diary": {
+    "pageTitle": "Co masz dzisiaj na myśli?",
+    "pageSubtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "current": "Obecny dziennik",
+    "old": "Stary dziennik",
+    "sortByPeople": "Sortuj wg osób",
+    "filters": {
+      "old": "Przeszłość",
+      "current": "Obecne",
+      "future": "Przyszłość",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby"
+    },
+    "search": {
+      "placeholder": "Szukaj wpisów w dzienniku...",
+      "clear": "Wyczyść wyszukiwanie"
+    },
+    "sort": {
+      "date": "Sortuj wg daty",
+      "newest": "Od najnowszych",
+      "oldest": "Od najstarszych"
+    },
+    "diary": {
+      "current": "Obecny dziennik",
+      "old": "Stary dziennik",
+      "sortByPeople": "Sortuj wg osób"
+    },
+    "entry": {
+      "files": "Pliki",
+      "allPeople": "Wszyscy",
+      "selectedPeople": "Wybrane osoby",
+      "preview": "Podgląd",
+      "edit": "Edytuj",
+      "delete": "Usuń",
+      "noAnswer": "Brak odpowiedzi",
+      "published": "Opublikowane",
+      "draft": "Szkic",
+      "moreOptions": "Więcej opcji"
+    },
+    "empty": {
+      "noEntries": "Nie znaleziono wpisów w dzienniku",
+      "adjustSearch": "Spróbuj zmienić wyszukiwanie lub filtry",
+      "startCapturing": "Zacznij utrwalać swoje wspomnienia już dziś",
+      "noQuestions": "Brak odpowiedzianych pytań w tej kategorii",
+      "noQuestionsSearch": "Nie znaleziono pytań pasujących do wyszukiwania",
+      "startAnswering": "Zacznij odpowiadać na pytania, aby je tu zobaczyć"
+    },
+    "modal": {
+      "delete": {
+        "title": "Usunąć wpis w dzienniku?",
+        "description": "Tej akcji nie można cofnąć. Twój wpis w dzienniku zostanie trwale usunięty.",
+        "confirm": "Tak, usuń",
+        "cancel": "Anuluj"
+      },
+      "deleteAnswer": {
+        "title": "Usunąć odpowiedź?",
+        "description": "Tej akcji nie można cofnąć. Twoja odpowiedź zostanie trwale usunięta.",
+        "confirm": "Tak, usuń",
+        "cancel": "Anuluj"
+      },
+      "mediaFiles": "Pliki multimedialne",
+      "close": "Zamknij",
+      "sharedWithAll": "Udostępnione wszystkim"
+    },
+    "time": {
+      "justNow": "Przed chwilą",
+      "minutesAgo": "{{count}} minutę temu",
+      "minutesAgo_plural": "{{count}} minut temu",
+      "hoursAgo": "{{count}} godzinę temu",
+      "hoursAgo_plural": "{{count}} godzin temu",
+      "daysAgo": "{{count}} dzień temu",
+      "daysAgo_plural": "{{count}} dni temu",
+      "weeksAgo": "{{count}} tydzień temu",
+      "weeksAgo_plural": "{{count}} tygodni temu",
+      "monthsAgo": "{{count}} miesiąc temu",
+      "monthsAgo_plural": "{{count}} miesięcy temu",
+      "yearsAgo": "{{count}} rok temu",
+      "yearsAgo_plural": "{{count}} lat temu"
+    },
+    "audio": {
+      "play": "Odtwórz",
+      "pause": "Pauza"
+    },
+    "moods": {
+      "happy": "Szczęśliwy",
+      "thoughtful": "Zamyślony",
+      "excited": "Podekscytowany",
+      "peaceful": "Spokojny",
+      "grateful": "Wdzięczny",
+      "nostalgic": "Nostalgiczny"
+    },
+    "fontSize": {
+      "small": "Mały",
+      "normal": "Normalny",
+      "large": "Duży"
+    },
+    "success": {
+      "deleteEntry": "Wpis w dzienniku usunięty pomyślnie!",
+      "deleteAnswer": "Odpowiedź usunięta pomyślnie"
+    },
+    "errors": {
+      "deleteFailed": "Nie udało się usunąć wpisu w dzienniku",
+      "loadAnswerFailed": "Nie udało się wczytać odpowiedzi"
+    },
+    "modalForm": {
+      "entryTitle": "Tytuł wpisu",
+      "enterTitle": "Wpisz tytuł",
+      "deliverySchedule": "Harmonogram dostawy",
+      "selectDate": "Wybierz datę",
+      "deliveryTimeOptional": "Godzina dostawy (opcjonalnie)",
+      "whoCanSee": "Kto może zobaczyć ten wpis?",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby",
+      "selectedPeople": "Wybrane osoby:",
+      "searchExistingUser": "Szukaj istniejącego użytkownika",
+      "typeToSearch": "Szukaj po imieniu lub emailu...",
+      "noUsersFound": "Nie znaleziono użytkowników pasujących do \"{{query}}\"",
+      "noUsersAvailable": "Brak dostępnych użytkowników.",
+      "loadingUsers": "Ładowanie użytkowników...",
+      "noName": "Brak imienia",
+      "pleaseAddPerson": "Dodaj co najmniej jedną osobę do udostępnienia",
+      "futureDateLabel": "Data przyszła",
+      "openNowLabel": "Otwórz od teraz",
+      "step1Title": "Jak chcesz zacząć?",
+      "step1Subtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,",
+      "step2Title": "Wprowadź informacje",
+      "saveEntry": "Zapisz wpis"
+    }
+  },
+  "message": {
+    "pageTitle": "Wiadomości",
+    "pageSubtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "tabs": {
+      "all": "Wszystko",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby"
+    },
+    "search": {
+      "placeholder": "Szukaj wiadomości..."
+    },
+    "states": {
+      "loading": "Ładowanie...",
+      "noEntries": "Nie znaleziono wpisów",
+      "noEntriesAll": "Nie znaleziono wpisów dla Wszystkich",
+      "noEntriesChoose": "Nie znaleziono wpisów dla Wybranych osób",
+      "deleteConfirm": "Usunąć tę wiadomość?"
+    },
+    "empty": {
+      "title": "Nie znaleziono wiadomości",
+      "subtitle": "Utwórz wiadomość, aby rozpocząć."
+    },
+    "messageCard": {
+      "dateFormat": {
+        "month": "short",
+        "day": "numeric",
+        "year": "numeric",
+        "hour": "2-digit",
+        "minute": "2-digit"
+      },
+      "media": {
+        "audio": "Audio",
+        "video": " Wideo",
+        "message": "Wiadomość"
+      },
+      "actions": {
+        "noTitle": "Bez tytułu",
+        "preview": "Podgląd",
+        "edit": "Edytuj",
+        "delete": "Usuń",
+        "moreOptions": "Więcej opcji"
+      },
+      "alerts": {
+        "deleteSuccess": "Wiadomość usunięta pomyślnie",
+        "deleteFailed": "Usuwanie nie powiodło się"
+      }
+    },
+    "deleteModal": {
+      "title": "Usunąć wiadomość?",
+      "description": "Tej akcji nie można cofnąć. Twoja wiadomość zostanie trwale usunięta.",
+      "confirm": "Tak, usuń",
+      "cancel": "Anuluj"
+    },
+    "pagination": {
+      "first": "Pierwsza",
+      "previous": "Poprzednia",
+      "next": "Następna",
+      "last": "Ostatnia",
+      "page": "Strona",
+      "of": "z"
+    }
+  },
+  "messageCreationModal": {
+    "step1": {
+      "title": "Jak chcesz zacząć?",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit,"
+    },
+    "step2": {
+      "title": "Kto może zobaczyć tę wiadomość?",
+      "description": "Wybierz osoby, które mogą zobaczyć tę wiadomość",
+      "titleLabel": "Tytuł",
+      "titlePlaceholder": "Wpisz tytuł wiadomości...",
+      "recipientQuestion": "Kto może zobaczyć tę wiadomość?",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby",
+      "selectedPeople": "Wybrane osoby:",
+      "searchUsers": "Szukaj istniejących użytkowników",
+      "searchPlaceholder": "Szukaj po imieniu lub emailu...",
+      "addNewPerson": "Dodaj nową osobę",
+      "addNewPersonTitle": "➕ Dodaj nową osobę",
+      "nameLabel": "Imię",
+      "namePlaceholder": "np. Anna Kowalska",
+      "emailLabel": "Email",
+      "emailPlaceholder": "np. anna@example.com",
+      "dobLabel": "Data urodzenia",
+      "passwordLabel": "Hasło",
+      "passwordPlaceholder": "Wpisz hasło",
+      "createAndAdd": "Utwórz i dodaj",
+      "creating": "Tworzenie...",
+      "noName": "Brak imienia",
+      "noEmail": "Brak emaila",
+      "noResults": "Nie znaleziono użytkowników pasujących do \"{{query}}\"",
+      "noUsers": "Brak istniejących użytkowników. Dodaj nowe osoby poniżej.",
+      "loadingUsers": "Ładowanie użytkowników..."
+    },
+    "tabs": {
+      "audio": "Audio",
+      "text": "Tekst",
+      "video": "Wideo"
+    },
+    "buttons": {
+      "cancel": "Anuluj",
+      "back": "Wstecz",
+      "start": "START",
+      "resume": "WZNÓW",
+      "pause": "PAUZA",
+      "stop": "STOP",
+      "done": "GOTOWE",
+      "next": "Dalej",
+      "continue": "Kontynuuj",
+      "saveTimeCapsule": "Zapisz kapsułę czasu",
+      "creating": "Tworzenie wiadomości..."
+    },
+    "upload": {
+      "dragDrop": "Przeciągnij i upuść, aby przesłać plik",
+      "uploadFiles": "Prześlij pliki",
+      "uploading": "Przesyłanie...",
+      "cloudAlt": "Chmura",
+      "uploadAlt": "Prześlij"
+    },
+    "attached": {
+      "video": "Załączone wideo",
+      "videoThumb": "Miniatura wideo",
+      "text": "Załączony tekst",
+      "textPlaceholder": "Wpisz swoją wiadomość tutaj..."
+    },
+    "timeFormat": {
+      "default": "0:00"
+    },
+    "audioAlt": "Audio",
+    "micAlt": "Mikrofon",
+    "closeAlt": "Zamknij",
+    "success": {
+      "messageCreated": "Wiadomość utworzona pomyślnie!",
+      "messageUpdated": "Wiadomość zaktualizowana pomyślnie!"
+    },
+    "errors": {
+      "microphoneAccess": "Nie udało się uzyskać dostępu do mikrofonu. Sprawdź uprawnienia.",
+      "cameraAccess": "Nie udało się uzyskać dostępu do kamery/mikrofonu. Sprawdź uprawnienia.",
+      "audioLimitExceeded": "Przekroczono miesięczny limit wiadomości audio",
+      "videoLimitExceeded": "Przekroczono miesięczny limit wiadomości wideo",
+      "audioUploadFailed": "Nie udało się przesłać nagrania audio. Spróbuj ponownie.",
+      "videoUploadFailed": "Nie udało się przesłać nagrania wideo. Spróbuj ponownie.",
+      "fileUploadFailed": "Nie udało się przesłać pliku. Spróbuj ponownie.",
+      "fillAllFields": "Wypełnij wszystkie pola",
+      "userCreationFailed": "Nie udało się utworzyć użytkownika. Spróbuj ponownie.",
+      "limitExceeded": "Przekroczono miesięczny limit wiadomości {{type}}",
+      "messageCreationFailed": "Nie udało się utworzyć wiadomości. Spróbuj ponownie."
+    }
+  },
+  "emergencyContactModal": {
+    "title": {
+      "new": "Nowy kontakt awaryjny",
+      "edit": "Edytuj kontakt awaryjny"
+    },
+    "fields": {
+      "name": {
+        "label": "Imię",
+        "placeholder": "Wpisz imię"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "+48-123-456-789"
+      },
+      "relationship": {
+        "label": "Relacja (opcjonalnie)",
+        "placeholder": "Rodzina, znajomy itp."
+      }
+    },
+    "buttons": {
+      "cancel": "Anuluj",
+      "save": "Zapisz"
+    },
+    "errors": {
+      "createFailed": "Nie udało się utworzyć kontaktu awaryjnego",
+      "updateFailed": "Nie udało się zaktualizować kontaktu awaryjnego"
+    }
+  },
+  "timeCapsuleCreationModal": {
+    "back": "Wstecz",
+    "backAlt": "wstecz",
+    "closeAlt": "zamknij",
+    "continue": "Kontynuuj",
+    "userIconAlt": "użytkownik",
+    "titles": {
+      "new": {
+        "birthday": "Nowa kapsuła urodzinowa",
+        "futureSelf": "Nowa kapsuła przyszłego ja",
+        "milestone": "Nowa kapsuła kamienia milowego",
+        "custom": "Nowa kapsuła niestandardowa",
+        "default": "Nowa kapsuła czasu"
+      },
+      "edit": {
+        "birthday": "Edytuj kapsułę urodzinową",
+        "futureSelf": "Edytuj kapsułę przyszłego ja",
+        "milestone": "Edytuj kapsułę kamienia milowego",
+        "custom": "Edytuj kapsułę niestandardową",
+        "default": "Edytuj kapsułę czasu"
+      }
+    },
+    "fields": {
+      "entryTitle": {
+        "label": "Tytuł wpisu",
+        "placeholder": "Wpisz tytuł"
+      },
+      "description": {
+        "label": "Opis",
+        "placeholder": "Wpisz opis"
+      },
+      "deliverySchedule": {
+        "label": "Harmonogram dostawy",
+        "options": {
+          "futureDate": "Data przyszła",
+          "openNow": "Otwórz od teraz"
+        }
+      },
+      "selectDate": {
+        "label": "Wybierz datę",
+        "placeholder": "Wybierz datę"
+      },
+      "deliveryTime": {
+        "label": "Godzina dostawy (opcjonalnie)",
+        "placeholder": "Wybierz godzinę"
+      },
+      "visibility": {
+        "label": "Kto może zobaczyć ten wpis?",
+        "options": {
+          "allPeople": "Wszyscy",
+          "choosePeople": "Wybierz osoby"
+        }
+      },
+      "selectedPeople": {
+        "label": "Wybrane osoby:",
+        "noName": "Brak nazwy"
+      },
+      "searchUser": {
+        "label": "Szukaj istniejącego użytkownika",
+        "placeholder": "Szukaj po nazwie lub emailu",
+        "loading": "Ładowanie użytkowników...",
+        "noResults": "Nie znaleziono użytkowników",
+        "noUsers": "Brak dostępnych użytkowników",
+        "noEmail": "Brak emaila"
+      }
+    }
+  },
+  "generalSettings": {
+    "pageTitle": "Ustawienia użytkowników dziedzictwa",
+    "pageSubtitle": "Twórz i zarządzaj kontami użytkowników dla rodziny, przyjaciół i powierników, którzy będą mieć dostęp do Twojego cyfrowego dziedzictwa.",
+    "tabs": {
+      "personal": "Dane osobowe",
+      "contact": "Kontakt i adres",
+      "emergency": "Kontakt awaryjny",
+      "package": "Pakiet i płatności",
+      "account": "Zarządzanie kontem"
+    },
+    "time": {
+      "justNow": "Przed chwilą",
+      "minute": "minuta",
+      "minutes": "minut",
+      "hour": "godzina",
+      "hours": "godzin",
+      "day": "dzień",
+      "days": "dni",
+      "ago": "temu"
+    },
+    "personal": {
+      "title": "Informacje osobowe",
+      "description": "Zarządzaj swoimi podstawowymi informacjami profilowymi i zdjęciem.",
+      "editProfile": "Edytuj profil",
+      "basicInfo": {
+        "title": "Podstawowe informacje",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do.",
+        "firstName": {
+          "label": "Imię",
+          "placeholder": "Wpisz imię"
+        },
+        "lastName": {
+          "label": "Nazwisko",
+          "placeholder": "Wpisz nazwisko"
+        },
+        "dob": {
+          "label": "Data urodzenia",
+          "placeholder": "Wybierz datę"
+        }
+      },
+      "security": {
+        "title": "Ustawienia bezpieczeństwa",
+        "description": "Zarządzaj swoim hasłem i bezpieczeństwem konta.",
+        "currentPassword": {
+          "label": "Obecne hasło",
+          "placeholder": "Wpisz obecne hasło"
+        },
+        "newPassword": {
+          "label": "Nowe hasło",
+          "placeholder": "Wpisz nowe hasło"
+        },
+        "confirmPassword": {
+          "label": "Potwierdź hasło",
+          "placeholder": "Potwierdź nowe hasło"
+        },
+        "passwordRequirements": {
+          "title": "Hasło musi zawierać:",
+          "characters": "8+ znaków ({{current}}/8)",
+          "letter": "Jedną literę",
+          "number": "Jedną cyfrę",
+          "special": "Znak specjalny (!@#$%^&*)",
+          "uppercase": "Jedną wielką literę",
+          "strong": "Silne hasło — wszystkie wymagania spełnione",
+          "weak": "Hasło nie spełnia wszystkich wymagań"
+        }
+      },
+      "buttons": {
+        "edit": "Edytuj",
+        "cancel": "Anuluj",
+        "save": "Zapisz zmiany"
+      }
+    },
+    "contact": {
+      "title": "Informacje kontaktowe i adresowe",
+      "description": "Zaktualizuj swój numer telefonu i dane adresowe.",
+      "email": {
+        "label": "Email",
+        "placeholder": "Wpisz email"
+      },
+      "phone": {
+        "label": "Telefon",
+        "placeholder": "Wpisz numer telefonu"
+      },
+      "address": {
+        "label": "Adres",
+        "placeholder": "Wpisz adres"
+      },
+      "city": {
+        "label": "Miasto",
+        "placeholder": "Wybierz miasto",
+        "options": {
+          "newyork": "New York",
+          "losangeles": "Los Angeles",
+          "chicago": "Chicago",
+          "houston": "Houston",
+          "phoenix": "Phoenix",
+          "philadelphia": "Philadelphia",
+          "sanantonio": "San Antonio",
+          "sandiego": "San Diego",
+          "dallas": "Dallas",
+          "sanjose": "San Jose"
+        }
+      },
+      "postalCode": {
+        "label": "Kod pocztowy",
+        "placeholder": "Wpisz kod pocztowy"
+      },
+      "country": {
+        "label": "Kraj",
+        "placeholder": "Wybierz kraj"
+      },
+      "language": {
+        "label": "Preferowany język",
+        "placeholder": "Wybierz preferowany język",
+        "options": {
+          "en": "Angielski",
+          "es": "Hiszpański",
+          "fr": "Francuski",
+          "de": "Niemiecki",
+          "it": "Włoski",
+          "pt": "Portugalski",
+          "nl": "Holenderski",
+          "zh": "Chiński",
+          "ja": "Japoński",
+          "ko": "Koreański",
+          "pl": "Polski"
+        }
+      }
+    },
+    "emergency": {
+      "title": "Kontakty awaryjne",
+      "description": "Dodaj zaufanych przyjaciół i rodzinę, z którymi można się skontaktować w nagłych wypadkach lub w celu odzyskania konta.",
+      "addButton": "Dodaj nowy kontakt",
+      "table": {
+        "contactName": "Imię i nazwisko",
+        "contactNumber": "Numer telefonu",
+        "relationship": "Relacja",
+        "empty": "Nie dodano jeszcze kontaktów awaryjnych."
+      },
+      "actions": {
+        "edit": "Edytuj",
+        "delete": "Usuń"
+      }
+    },
+    "account": {
+      "title": "Zarządzanie kontem",
+      "description": "Zobacz podstawowe informacje o swoim koncie.",
+      "status": {
+        "title": "Status konta",
+        "mainUser": "GŁÓWNY UŻYTKOWNIK - AKTYWNY",
+        "verified": "Zweryfikowany"
+      },
+      "details": {
+        "created": "Konto utworzone",
+        "email": "Email",
+        "lastLogin": "Ostatnie logowanie",
+        "userId": "ID użytkownika",
+        "na": "Brak"
+      },
+      "dangerZone": {
+        "title": "Strefa niebezpieczna",
+        "description": "Po usunięciu konta nie ma odwrotu. Twój awatar AI, wszystkie rozmowy, przesłane treści i dostęp użytkowników dziedzictwa zostaną trwale zniszczone. Tej akcji nie można cofnąć.",
+        "whatWillBeDeleted": "Co zostanie usunięte:",
+        "items": [
+          "Wszystkie rozmowy i dane treningowe awatara AI",
+          "Wszystkie przesłane zdjęcia, filmy i dokumenty",
+          "Wszystkie konta użytkowników dziedzictwa i ich dostęp",
+          "Wszystkie wiadomości osobiste i wpisy w dzienniku",
+          "Ustawienia i preferencje konta",
+          "Informacje rozliczeniowe subskrypcji"
+        ],
+        "deleteButton": "Usuń moje konto",
+        "cannotUndo": "Tej akcji nie można cofnąć"
+      }
+    },
+    "package": {
+      "title": "Pakiet i płatności",
+      "description": "Zobacz szczegóły obecnej subskrypcji, wykorzystanie i informacje rozliczeniowe.",
+      "activePlan": "• AKTYWNY PLAN",
+      "canceled": "• ANULOWANY",
+      "monthly": "Miesięcznie",
+      "yearly": "Rocznie",
+      "renewsOn": "Odnawia się {{date}}",
+      "expiresOn": "Wygasa {{date}}",
+      "upgradeButton": "Ulepsz plan",
+      "benefit": "Korzyść",
+      "benefitDefault": "Standardowe funkcje w zestawie",
+      "unlimitedPlan": "Plan Unlimited",
+      "noSubscription": {
+        "title": "Brak aktywnej subskrypcji",
+        "description": "Nie masz aktywnej subskrypcji. Wybierz plan, aby rozpocząć.",
+        "button": "Wybierz plan"
+      },
+      "usage": {
+        "title": "Statystyki wykorzystania",
+        "description": "Zobacz szczegóły obecnej subskrypcji, wykorzystanie i informacje rozliczeniowe.",
+        "selectDate": "Wybierz datę",
+        "sections": {
+          "aiAvatar": "Wykorzystanie AI Awatara",
+          "diary": "Wykorzystanie dziennika",
+          "messages": "Wykorzystanie wiadomości",
+          "timeCapsule": "Wykorzystanie kapsuł czasu",
+          "others": "Inne"
+        },
+        "table": {
+          "feature": "Funkcja",
+          "limit": "Limit",
+          "uses": "Użycia",
+          "usesLabel": "Użycia",
+          "unlimited": "Bez limitu",
+          "noData": {
+            "aiAvatar": "Brak danych wykorzystania AI Awatara",
+            "diary": "Brak danych wykorzystania dziennika",
+            "others": "Brak innych danych wykorzystania"
+          }
+        },
+        "period": {
+          "monthly": "Miesięcznie",
+          "oneTime": "Jednorazowo"
+        },
+        "storage": "Przechowywanie",
+        "noData": "Brak dostępnych statystyk wykorzystania"
+      }
+    },
+    "modals": {
+      "editProfile": {
+        "title": "Edytuj profil",
+        "editProfileButton": "Edytuj profil",
+        "save": "Zapisz"
+      },
+      "deleteContact": {
+        "title": "Usunąć kontakt awaryjny?",
+        "description": "Czy na pewno chcesz usunąć \"{{name}}\"? Tej akcji nie można cofnąć.",
+        "descriptionGeneric": "Czy na pewno chcesz usunąć ten kontakt awaryjny? Tej akcji nie można cofnąć.",
+        "confirm": "Usuń",
+        "cancel": "Anuluj"
+      },
+      "deleteAccount": {
+        "title": "Usunąć na stałe?",
+        "description": "Tej akcji nie można cofnąć. Wszystkie Twoje dane zostaną trwale usunięte.",
+        "passwordLabel": "Wpisz hasło, aby potwierdzić",
+        "passwordPlaceholder": "Twoje hasło",
+        "cancel": "Anuluj",
+        "confirm": "Usuń na stałe",
+        "deleting": "Usuwanie..."
+      }
+    },
+    "common": {
+      "loading": "Ładowanie...",
+      "save": "Zapisz zmiany",
+      "cancel": "Anuluj",
+      "edit": "Edytuj",
+      "delete": "Usuń",
+      "close": "Zamknij"
+    },
+    "errors": {
+      "loadProfile": "Nie udało się wczytać danych profilu",
+      "updateProfile": "Nie udało się zaktualizować informacji",
+      "uploadPhoto": "Nie udało się zaktualizować zdjęcia profilowego. Spróbuj ponownie.",
+      "photoSize": "Rozmiar pliku musi być mniejszy niż 5MB",
+      "photoType": "Wybierz prawidłowy plik graficzny",
+      "currentPasswordRequired": "Obecne hasło jest wymagane do zmiany hasła",
+      "newPasswordRequired": "Nowe hasło jest wymagane",
+      "confirmPasswordRequired": "Potwierdź nowe hasło",
+      "passwordMismatch": "Nowe hasło i potwierdzenie nie są zgodne",
+      "passwordTooShort": "Hasło musi mieć co najmniej 8 znaków",
+      "passwordRequirements": "Hasło musi zawierać co najmniej jedną literę, jedną cyfrę i jeden znak specjalny",
+      "passwordMissingUppercase": "Hasło musi zawierać co najmniej jedną wielką literę",
+      "deletePasswordRequired": "Wpisz hasło, aby potwierdzić usunięcie",
+      "loadEmergencyContacts": "Nie udało się wczytać kontaktów awaryjnych",
+      "deleteEmergencyContact": "Nie udało się usunąć kontaktu awaryjnego",
+      "loadSubscription": "Nie udało się wczytać szczegółów subskrypcji",
+      "deleteAccount": "Nie udało się usunąć konta"
+    },
+    "success": {
+      "profilePhoto": "Zdjęcie profilowe zaktualizowane pomyślnie!",
+      "personalInfo": "Dane osobowe zaktualizowane pomyślnie",
+      "password": "Hasło zaktualizowane pomyślnie",
+      "personalAndPassword": "Dane osobowe i hasło zaktualizowane pomyślnie",
+      "contactInfo": "Informacje kontaktowe i adresowe zaktualizowane pomyślnie",
+      "emergencyContactAdded": "Kontakt awaryjny dodany pomyślnie",
+      "emergencyContactDeleted": "Kontakt awaryjny usunięty pomyślnie",
+      "accountDeleted": "Konto usunięte pomyślnie. Przekierowanie..."
+    }
+  },
+  "support": {
+    "pageTitle": "Pomoc i wsparcie",
+    "pageSubtitle": "Pomoc i wsparcie",
+    "tabs": {
+      "contact": "Skontaktuj się",
+      "history": "Historia zgłoszeń",
+      "faq": "FAQ"
+    },
+    "contact": {
+      "title": "Skontaktuj się z nami",
+      "toastSuccess": "Twoja wiadomość została wysłana pomyślnie!",
+      "sendFailed": "Nie udało się wysłać wiadomości. Spróbuj ponownie.",
+      "success": {
+        "title": "Dziękujemy za kontakt!",
+        "message": "Dziękujemy za kontakt! Twoja wiadomość została wysłana pomyślnie.",
+        "button": "Wyślij kolejną wiadomość"
+      },
+      "form": {
+        "name": {
+          "label": "Imię i nazwisko",
+          "placeholder": "Wpisz swoje imię"
+        },
+        "phone": {
+          "label": "Numer telefonu",
+          "placeholder": "Wpisz numer telefonu"
+        },
+        "email": {
+          "label": "Email",
+          "optional": "(Opcjonalnie)",
+          "placeholder": "Wpisz swój email"
+        },
+        "subject": {
+          "label": "Temat",
+          "placeholder": "Wpisz temat"
+        },
+        "message": {
+          "label": "Napisz wiadomość",
+          "placeholder": "Wpisz swoją wiadomość tutaj..."
+        },
+        "submit": {
+          "default": "Wyślij",
+          "sending": "Wysyłanie..."
+        }
+      }
+    },
+    "history": {
+      "title": "Historia zgłoszeń",
+      "description": "Przeglądaj swoje wcześniejsze zgłoszenia wsparcia i ich aktualny status.",
+      "table": {
+        "columns": {
+          "requestId": "ID zgłoszenia",
+          "subject": "Temat",
+          "messagePreview": "Podgląd wiadomości",
+          "submittedOn": "Data wysłania",
+          "status": "Status"
+        },
+        "empty": "Nie znaleziono historii kontaktu",
+        "emptySubtitle": "Twoje zgłoszenia kontaktowe pojawią się tutaj.",
+        "loading": "Ładowanie..."
+      },
+      "status": {
+        "opened": "Otwarty",
+        "in_progress": "W trakcie",
+        "resolved": "Rozwiązany",
+        "closed": "Zamknięty"
+      },
+      "dateFormat": {
+        "invalid": "Nieprawidłowa data"
+      },
+      "messagePreview": {
+        "tooltip": "Zobacz pełną wiadomość"
+      }
+    },
+    "faq": {
+      "title": "Najczęściej zadawane pytania",
+      "items": [
+        {
+          "question": "Jak działa proces zgłoszeń wiadomości?",
+          "answer": "Po wysłaniu wiadomości jest ona bezpiecznie przechowywana na Twoim koncie. Nasz zespół przegląda Twoje zgłoszenie i przetwarza je zgodnie z wybraną usługą. Możesz śledzić status w dowolnym momencie z panelu głównego."
+        },
+        {
+          "question": "Jak długo trwa otrzymanie odpowiedzi?",
+          "answer": "Zwykle odpowiadamy na wszystkie zapytania w ciągu 24-48 godzin w dni robocze. W pilnych sprawach zalecamy skorzystanie z kontaktu telefonicznego w celu natychmiastowej pomocy."
+        },
+        {
+          "question": "Czy mogę edytować lub usunąć wysłaną wiadomość?",
+          "answer": "Po wysłaniu wiadomości nie można jej edytować. Możesz jednak wysłać uzupełniającą wiadomość z poprawkami. Wiadomości mogą być usunięte tylko poprzez bezpośredni kontakt z naszym zespołem wsparcia."
+        },
+        {
+          "question": "Co oznaczają statusy zgłoszeń?",
+          "answer": "• Otwarty: Twoja wiadomość została odebrana\n• W trakcie: Nasz zespół przegląda Twoje zgłoszenie\n• Rozwiązany: Twoje zapytanie zostało obsłużone\n• Zamknięty: Rozmowa została zakończona"
+        },
+        {
+          "question": "Czy moje dane osobowe są bezpieczne?",
+          "answer": "Tak, stosujemy standardowe w branży szyfrowanie i protokoły bezpieczeństwa w celu ochrony Twoich danych. Wszystkie dane osobowe są przechowywane bezpiecznie i nigdy nie są udostępniane stronom trzecim bez Twojej zgody."
+        },
+        {
+          "question": "Z kim mogę się skontaktować w celu uzyskania dalszej pomocy?",
+          "answer": "Aby uzyskać dalszą pomoc, skontaktuj się z naszym zespołem wsparcia:\n• Email: support@example.com\n• Telefon: +1 (800) 123-4567\n• Czat na żywo: Dostępny w prawym dolnym rogu aplikacji"
+        }
+      ]
+    }
+  },
+  "mediaLibrary": {
+    "pageTitle": "Biblioteka mediów",
+    "pageSubtitle": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard",
+    "storageInfo": "Przechowywanie: {{used}}{{usedUnit}} / {{limit}}{{limitUnit}} ({{percentage}}%)",
+    "uploadButton": "Prześlij pliki",
+    "filters": {
+      "all": "Wszystko",
+      "video": "Wideo",
+      "audio": "Audio",
+      "image": "Zdjęcia"
+    },
+    "actions": {
+      "select": "Zaznacz",
+      "delete": "Usuń",
+      "cancel": "Anuluj",
+      "clearSelection": "Wyczyść zaznaczenie",
+      "sortDate": "Sortuj wg daty",
+      "searchPlaceholder": "Szukaj..."
+    },
+    "empty": {
+      "title": "Nie znaleziono plików multimedialnych",
+      "subtitle": "Prześlij pliki, aby je tu zobaczyć."
+    },
+    "deleteModal": {
+      "title": "Usunąć zaznaczone pliki?",
+      "description": "Czy na pewno chcesz usunąć {{count}} zaznaczonych plików? Tej akcji nie można cofnąć.",
+      "confirm": "Usuń",
+      "cancel": "Anuluj"
+    },
+    "toast": {
+      "deleteSuccess_one": "\"{{name}}\" usunięto pomyślnie",
+      "deleteSuccess_few": "Usunięto {{count}} pliki pomyślnie",
+      "deleteSuccess_many": "Usunięto {{count}} plików pomyślnie",
+      "deleteError": "Nie udało się usunąć plików"
+    }
+  },
+  "mediaModal": {
+    "mediaPreview": "Podgląd mediów",
+    "date": "Data",
+    "time": "Czas",
+    "mediaDetail": "Szczegóły mediów",
+    "resolution": "Rozdzielczość",
+    "uploadSource": "Przesłano z urządzenia",
+    "backupInfo": "Kopia zapasowa",
+    "originalQuality": "Oryginalna jakość",
+    "defaultVideoName": "Wideo",
+    "defaultImageName": "Zdjęcie",
+    "defaultVideoFilename": "Plik wideo",
+    "defaultImageFilename": "Plik zdjęcia",
+    "videoPreviewAlt": "Podgląd wideo",
+    "imagePreviewAlt": "Podgląd zdjęcia",
+    "calendarAlt": "Kalendarz",
+    "fileIconAlt": "Plik",
+    "uploadIconAlt": "Przesyłanie",
+    "backupIconAlt": "Kopia zapasowa",
+    "mediaIconAlt": "Media",
+    "close": "Zamknij"
+  },
+  "timeCapsules": {
+    "pageTitle": "Kapsuły czasu",
+    "pageSubtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "quickCreate": {
+      "title": "Szybkie tworzenie",
+      "options": {
+        "birthday": {
+          "title": "Urodziny",
+          "desc": "Otwieraj co roku."
+        },
+        "futureSelf": {
+          "title": "Przyszłe ja",
+          "desc": "Wybierz dowolną przyszłą datę."
+        },
+        "milestone": {
+          "title": "Kamień milowy",
+          "desc": "Odblokuj po osiągnięciu."
+        },
+        "custom": {
+          "title": "Niestandardowe",
+          "desc": "Na dowolną datę."
+        }
+      }
+    },
+    "filters": {
+      "all": "Wszystko",
+      "allPeople": "Wszyscy",
+      "choosePeople": "Wybierz osoby"
+    },
+    "errors": {
+      "loadSubUsersFailed": "Nie udało się wczytać listy odbiorców. Wybór może być ograniczony."
+    },
+    "search": {
+      "placeholder": "Szukaj kapsuł czasu..."
+    },
+    "sort": {
+      "button": "Sortuj wg daty",
+      "newest": "Od najnowszych",
+      "oldest": "Od najstarszych",
+      "peopleButton": "Sortuj wg osób",
+      "allPeople": "Wszyscy",
+      "searchPlaceholder": "Szukaj osób...",
+      "clear": "Wyczyść",
+      "apply": "Zastosuj"
+    },
+    "list": {
+      "title": "Twoje kapsuły czasu",
+      "empty": {
+        "title": "Nie znaleziono kapsuł czasu",
+        "withSearch": "Spróbuj zmienić wyszukiwanie lub filtry",
+        "withoutSearch": "Spróbuj zmienić filtr lub utwórz swoją pierwszą kapsułę czasu"
+      },
+      "badge": "Kapsuła czasu",
+      "daysLeft": "● {{count}} dzień pozostał",
+      "daysLeft_plural": "● {{count}} dni pozostało",
+      "photo": "Zdjęcie",
+      "photos": "Zdjęcia",
+      "video": "Wideo",
+      "videos": "Filmy",
+      "viewButton": "Zobacz"
+    },
+    "dropdown": {
+      "preview": "Podgląd",
+      "edit": "Edytuj",
+      "delete": "Usuń"
+    },
+    "pagination": {
+      "first": "Pierwsza",
+      "previous": "Poprzednia",
+      "next": "Następna",
+      "last": "Ostatnia"
+    },
+    "deleteModal": {
+      "title": "Usunąć kapsułę czasu?",
+      "description": "Tej akcji nie można cofnąć. Kapsuła czasu i cała jej zawartość zostaną trwale usunięte.",
+      "confirm": "Tak, usuń",
+      "cancel": "Anuluj"
+    },
+    "toast": {
+      "deleteSuccess": "Kapsuła czasu usunięta pomyślnie!",
+      "deleteError": "Nie udało się usunąć kapsuły czasu",
+      "deleteErrorRetry": "Nie udało się usunąć kapsuły czasu. Spróbuj ponownie."
+    }
+  },
+  "avatar": {
+    "pageTitle": "Konfiguracja AI AWATARA",
+    "pageSubtitle": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "photos": {
+      "title": "Zdjęcia treningowe",
+      "description": "Dodaj zdjęcia, aby spersonalizować wygląd swojego awatara",
+      "takePhoto": {
+        "title": "Zrób zdjęcie",
+        "subtitle": "Użyj kamery"
+      },
+      "dragDrop": "Przeciągnij i upuść, aby przesłać plik",
+      "uploadButton": "Prześlij pliki",
+      "uploading": "Przesyłanie...",
+      "uploadProgress": "Przesyłanie zdjęć...",
+      "uploadMenu": {
+        "takePhoto": "Zrób zdjęcie",
+        "importLocal": "Importuj z urządzenia"
+      },
+      "uploadedCount": "Przesłane zdjęcia ({{count}})",
+      "empty": {
+        "title": "Nie przesłano jeszcze zdjęć",
+        "message": "Prześlij zdjęcia, aby je tu zobaczyć."
+      },
+      "remove": "Usuń zdjęcie"
+    },
+    "voice": {
+      "title": "Próbki głosu",
+      "description": "Prześlij nagrania głosu, aby wytrenować mowę awatara.",
+      "uploadButton": "Prześlij audio",
+      "uploading": "Przesyłanie...",
+      "startRecording": "Rozpocznij nagrywanie",
+      "stopRecording": "Nagrywanie... Kliknij ponownie, aby zatrzymać",
+      "uploadedCount": "Przesłane próbki głosu ({{count}})",
+      "empty": {
+        "title": "Nie przesłano jeszcze próbek głosu",
+        "message": "Prześlij nagrania głosu, aby rozpocząć."
+      },
+      "loading": "Ładowanie...",
+      "addMore": "Dodaj więcej"
+    },
+    "profile": {
+      "photos": "Zdjęcia",
+      "voiceSamples": "Próbki głosu",
+      "readiness": "Gotowość"
+    },
+    "buttons": {
+      "generateAvatar": "Generuj AI Awatara",
+      "viewAvatar": "Zobacz awatara",
+      "resetAvatar": "Resetuj awatara"
+    },
+    "warning": {
+      "message": "⚠️Uwaga: Zresetowanie awatara trwale usunie wszystkie zdjęcia treningowe, próbki głosu i postęp."
+    },
+    "guidelines": {
+      "title": "Wytyczne dotyczące zdjęć",
+      "message": "Prześlij 10-20 wyraźnych zdjęć z różnych kątów. Unikaj zdjęć grupowych i mocnych filtrów."
+    },
+    "cameraModal": {
+      "title": "Zrób zdjęcie",
+      "description": "Ustaw się w centrum i kliknij przycisk przechwycenia",
+      "cancel": "Anuluj",
+      "capture": "Zrób zdjęcie",
+      "retake": "Powtórz",
+      "usePhoto": "Użyj tego zdjęcia"
+    },
+    "viewModal": {
+      "title": "Zobacz awatara",
+      "name": "Imię",
+      "edit": "Edytuj awatara"
+    },
+    "deleteModal": {
+      "photo": {
+        "title": "Usunąć z danych treningowych?",
+        "description": "To zdjęcie nie będzie już używane do trenowania awatara. Oryginalny plik pozostaje na Twoim urządzeniu.",
+        "confirm": "Usuń zdjęcie",
+        "cancel": "Anuluj"
+      },
+      "voice": {
+        "title": "Usunąć z danych treningowych?",
+        "description": "Ta próbka głosu nie będzie już używana do trenowania awatara. Oryginalny plik pozostaje na Twoim urządzeniu.",
+        "confirm": "Usuń próbkę głosu",
+        "cancel": "Anuluj"
+      }
+    },
+    "generateModal": {
+      "title": "Konfiguracja AI Awatara",
+      "completed": "Ukończono",
+      "viewAvatar": "Zobacz awatara"
+    },
+    "toast": {
+      "loadPhotos": "Nie udało się wczytać zdjęć",
+      "loadVoice": "Nie udało się wczytać próbek głosu",
+      "invalidFileType": "Nieprawidłowy typ pliku: {{name}}. Prześlij pliki JPG, PNG lub WEBP.",
+      "invalidVoiceType": "Nieprawidłowy typ pliku: {{name}}. Prześlij pliki MP3, WAV, M4A lub WEBM.",
+      "fileTooLarge": "Plik za duży: {{name}}. Maksymalny rozmiar to 200MB.",
+      "uploadSuccess": "Zdjęcia przesłane pomyślnie!",
+      "uploadFailed": "Nie udało się przesłać zdjęć",
+      "voiceUploadSuccess": "Próbki głosu przesłane pomyślnie!",
+      "voiceUploadFailed": "Nie udało się przesłać próbek głosu",
+      "deletePhotoSuccess": "Zdjęcie usunięte pomyślnie!",
+      "deletePhotoFailed": "Nie udało się usunąć zdjęcia",
+      "deleteVoiceSuccess": "Próbka głosu usunięta pomyślnie!",
+      "deleteVoiceFailed": "Nie udało się usunąć próbki głosu",
+      "cameraError": "Nie można uzyskać dostępu do kamery. Upewnij się, że przyznałeś uprawnienia.",
+      "cameraDenied": "Odmowa dostępu do kamery. Zezwól na dostęp do kamery w ustawieniach przeglądarki.",
+      "cameraNotFound": "Nie znaleziono kamery. Podłącz urządzenie z kamerą.",
+      "cameraElements": "Nie znaleziono elementów kamery.",
+      "captureFailed": "Nie udało się zrobić zdjęcia. Spróbuj ponownie.",
+      "saveFailed": "Nie udało się zapisać zdjęcia. Spróbuj ponownie.",
+      "microphoneError": "Nie można uzyskać dostępu do mikrofonu. Upewnij się, że przyznałeś uprawnienia.",
+      "generateStarted": "Generowanie AI Awatara rozpoczęte!"
+    }
+  },
+  "productSettings": {
+    "productSettings": {
+      "tabs": {
+        "addOns": "Dodatki",
+        "durations": "Okresy",
+        "subcategories": "Podkategorie",
+        "translations": "Tłumaczenia"
+      },
+      "translations": {
+        "heading": "Tłumaczenia",
+        "description": "Zarządzaj tłumaczeniami tutaj."
+      },
+      "table": {
+        "requestId": "ID",
+        "type": "Typ",
+        "basePrice": "Cena bazowa",
+        "packages": "Pakiety",
+        "status": "Status",
+        "durationValue": "Wartość okresu",
+        "unit": "Jednostka",
+        "description": "Opis",
+        "name": "Nazwa"
+      },
+      "buttons": {
+        "addDuration": "Dodaj okres",
+        "addSubcategories": "Dodaj podkategorie",
+        "addAddons": "Dodaj dodatki"
+      },
+      "empty": {
+        "noAddons": "Brak dodatków.",
+        "noDurations": "Brak okresów.",
+        "noSubcategories": "Brak podkategorii."
+      },
+      "status": {
+        "active": "Aktywny",
+        "inactive": "Nieaktywny"
+      }
+    }
+  },
+  "packages": {
+    "addPackage": "Dodaj pakiet",
+    "packages": {
+      "searchPlaceholder": "Szukaj pakietów...",
+      "deleteModal": {
+        "title": "Usunąć pakiet?",
+        "description": "Spowoduje to zarchiwizowanie pakietu \"{{name}}\". Możesz go przywrócić z zarchiwizowanych pakietów.",
+        "yesDelete": "Tak, usuń",
+        "cancel": "Anuluj"
+      },
+      "filters": {
+        "allCategories": "Wszystkie kategorie",
+        "current": "Obecne",
+        "future": "Przyszłe",
+        "legacy": "Dziedzictwo"
+      },
+      "tabs": {
+        "analytics": "Analityka",
+        "addons": "Dodatki"
+      },
+      "status": {
+        "active": "Aktywny",
+        "draft": "Szkic",
+        "archived": "Zarchiwizowany"
+      },
+      "toast": {
+        "packageDeleted": "Pakiet usunięty pomyślnie",
+        "deleteFailed": "Nie udało się usunąć pakietu"
+      },
+      "newPackageModal": {
+        "title": "Nowy pakiet",
+        "back": "Wstecz",
+        "close": "Zamknij",
+        "cancel": "Anuluj",
+        "next": "Dalej",
+        "savePackage": "Zapisz pakiet",
+        "step1": "Krok 1",
+        "step2": "Krok 2",
+        "step3": "Krok 3",
+        "step4": "Krok 4",
+        "step5": "Krok 5",
+        "step6": "Krok 6",
+        "general": "Ogólne",
+        "pricing": "Cennik",
+        "features": "Funkcje",
+        "step3FeaturesIntro": "Skonfiguruj funkcje w pakiecie wraz z limitami.",
+        "addons": "Dodatki",
+        "duration": "Okres",
+        "freeze": "Zamrożenie",
+        "featureGroupMessenger": "Wiadomości",
+        "featureGroupPersonalDiary": "Dziennik osobisty",
+        "featureGroupAiPersona": "AI Persona",
+        "featureGroupTimeCapsules": "Kapsuły czasu",
+        "featureGroupMediaStorage": "Media i przechowywanie",
+        "featureGroupAccountAccess": "Konto i dostęp",
+        "featureGroupSupportOnboarding": "Wsparcie i wdrożenie",
+        "featureGroupStorageGpu": "Przechowywanie i GPU",
+        "failedLoadPackage": "Nie udało się wczytać pakietu",
+        "packageUpdated": "Pakiet zaktualizowany pomyślnie",
+        "packageCreated": "Pakiet utworzony pomyślnie",
+        "namePriceRequired": "Nazwa pakietu i cena są wymagane.",
+        "failedSavePackage": "Nie udało się zapisać pakietu",
+        "step4Title": "Włącz dostępne add-ony i ustaw ceny dla pakietu",
+        "step4LoadingAddons": "Ładowanie add-onów...",
+        "step4ColumnOn": "Wł.",
+        "step4ColumnAddon": "Add-on",
+        "step4ColumnType": "Typ",
+        "step4ColumnPriceForPkg": "Cena",
+        "step4ColumnDiscount": "Rabat",
+        "step4AriaEnableAddon": "Włącz add-on",
+        "step4AriaDisableAddon": "Wyłącz add-on",
+        "step4Currency": "zł",
+        "step4DiscountPlaceholder": "-17%",
+        "step5Title": "Ustaw dostępne okresy subskrypcji",
+        "step5TitleLine2": "i procenty rabatów",
+        "step5SectionTitle": "Rabaty za okres",
+        "step5Description": "Dłuższe subskrypcje mają lepsze rabaty. Cena bazowa: {{basePrice}} zł/mies. Okresy są zarządzane w Ustawieniach produktu.",
+        "step5NoDurations": "Brak okresów. Dodaj okresy w Ustawieniach produktu → Okresy lub dodaj własny poniżej.",
+        "step5NoDurationsTitle": "Brak dostępnych okresów",
+        "step5NoDurationsSubtitle": "Dodaj okresy w Ustawienia produktu → Okresy, lub dodaj własny poniżej.",
+        "step5Custom": "Własny",
+        "step5Placeholder": "np. 2 lata",
+        "step5ValuePlaceholder": "3",
+        "step5None": "Brak",
+        "step5SaveAmount": "Oszczędź {{amount}} zł",
+        "step5SavePercent": "Oszczędź {{percent}}%",
+        "step5AriaDelete": "Usuń",
+        "step5AddCustomDuration": "Dodaj własny okres",
+        "descriptor": {
+          "standard": "Standardowy",
+          "quarterly": "Kwartalny",
+          "semiAnnual": "Półroczny",
+          "annual": "Roczny",
+          "oneTime": "Jednorazowy",
+          "custom": "Własny"
+        },
+        "step6Title": "Skonfiguruj, jak długo dane są przechowywane po wygaśnięciu subskrypcji.",
+        "step6FreezeTitle": "Zamrożenie",
+        "step6FreezeDescription": "Wybierz, jak długo dane użytkownika są przechowywane po zakończeniu subskrypcji.",
+        "step6Forever": "Na zawsze",
+        "periodOptionOneTime": "Jednorazowo",
+        "periodOptionMonthly": "Miesięcznie",
+        "periodOptionYearly": "Rocznie",
+        "periodOptionTotal": "Łącznie",
+        "periodOptionLifeTime": "Dożywotnio",
+        "freezeUnitMonth": "Mies.",
+        "freezeUnitYear": "Rok",
+        "step2IntroTitle": "Ustaw podstawową cenę miesięczną. Rabaty czasowe konfigurujesz w kroku 5",
+        "step2BasePrice": "Cena bazowa *",
+        "step2Currency": "Waluta",
+        "step2DisplayAs": "Wyświetlaj jako",
+        "step2DisplayMonth": "Miesiąc",
+        "step2DisplayDay": "Dzień",
+        "step6ExtensionDiscountTitle": "Rabat za przedłużenie",
+        "step6ExtensionDiscountDescription": "Rabat stosowany, gdy użytkownicy przedłużają okres zamrożenia",
+        "step6ApplicableAddonsTitle": "Dostępne add-ony do przedłużenia zamrożenia",
+        "step6ApplicableAddonsDescription": "Wybierz, które add-ony mogą przedłużyć okres zamrożenia",
+        "step6LoadingAddons": "Ładowanie add-onów...",
+        "step6NoAddons": "Brak dostępnych add-onów. Add-ony z API pojawią się tutaj.",
+        "step6AddonCategoryFallback": "Add-on"
+      }
+    }
+  },
+  "manualTransfers": {
+    "pageTitle": "Zatwierdzanie płatności ręcznych",
+    "pageDescription": "Przeglądaj i zatwierdzaj ręczne przelewy bankowe w celu aktywacji kont użytkowników.",
+    "searchPlaceholder": "Szukaj po ID zamówienia, nazwie, emailu, telefonie...",
+    "filters": {
+      "allPlans": "Wszystkie plany",
+      "basicPlan": "Plan Basic",
+      "proPlan": "Plan Pro",
+      "premiumPlan": "Plan Premium",
+      "enterprisePlan": "Plan Enterprise"
+    },
+    "empty": "Nie znaleziono transakcji",
+    "columns": {
+      "orderId": "ID ZAMÓWIENIA",
+      "customer": "KLIENT",
+      "phone": "TELEFON",
+      "plan": "PLAN",
+      "amount": "KWOTA",
+      "transferDate": "DATA PRZELEWU",
+      "photo": "ZDJĘCIE",
+      "status": "STATUS",
+      "actions": "AKCJE"
+    },
+    "buttons": {
+      "viewDetails": "Zobacz szczegóły",
+      "approve": "Zatwierdź",
+      "reject": "Odrzuć",
+      "viewReceipt": "Zobacz paragon",
+      "clearAll": "Wyczyść wszystko"
+    },
+    "stats": {
+      "pending": "Oczekujące",
+      "approved": "Zatwierdzone",
+      "rejected": "Odrzucone",
+      "totalPending": "Łącznie oczekujące"
+    },
+    "statusLabels": {
+      "approved": "Zatwierdzony",
+      "rejected": "Odrzucony",
+      "pending": "Oczekujący"
+    },
+    "fallbackUserName": "Użytkownik",
+    "toast": {
+      "approveSuccess": "Płatność zatwierdzona pomyślnie! Konto użytkownika zostało aktywowane.",
+      "approveFailed": "Nie udało się zatwierdzić płatności",
+      "rejectSuccess": "Płatność odrzucona pomyślnie",
+      "rejectFailed": "Nie udało się odrzucić płatności",
+      "selectReason": "Wybierz powód odrzucenia"
+    }
+  },
+  "presale": {
+    "presale": {
+      "enableTitle": "Włącz tryb przedsprzedaży",
+      "enableConfirm": "Czy na pewno chcesz włączyć tryb przedsprzedaży? Użytkownicy utworzeni w tym czasie będą oznaczeni jako użytkownicy przedsprzedażowi.",
+      "disableTitle": "Wyłącz tryb przedsprzedaży",
+      "disableConfirm": "Czy na pewno chcesz wyłączyć tryb przedsprzedaży? Spowoduje to aktywację wszystkich użytkowników przedsprzedażowych i wysłanie im powitalnych emaili z danymi logowania.",
+      "cancel": "Anuluj",
+      "na": "Brak",
+      "invalidDate": "Nieprawidłowa data",
+      "status": {
+        "activated": "Aktywowany",
+        "deactivated": "Dezaktywowany",
+        "column": "STATUS"
+      },
+      "columns": {
+        "user": "UŻYTKOWNIK",
+        "date": "Data"
+      },
+      "empty": {
+        "noActivity": "Brak zarejestrowanej aktywności",
+        "changesHint": "Zmiany statusu trybu przedsprzedaży pojawią się tutaj"
+      },
+      "toast": {
+        "enableSuccess": "Tryb przedsprzedaży włączony pomyślnie",
+        "enableFailed": "Nie udało się włączyć trybu przedsprzedaży",
+        "disableSuccess": "Tryb przedsprzedaży wyłączony pomyślnie",
+        "disableFailed": "Nie udało się wyłączyć trybu przedsprzedaży"
+      }
+    }
+  },
+  "landing": {
+    "home": {
+      "heroSection": {
+        "mainHeading": {
+          "part1": "Twoje ",
+          "part2": "Dziedzictwo",
+          "part3": " żyje wiecznie."
+        },
+        "subHeading": "Stwórz AI, które uchwycą Twoje serce, głos i mądrość. Bądź przy każdym kamieniu milowym, każdej chwili, każdym wspomnieniu bliskich — rodziny, przyjaciół i wszystkich, którzy są dla Ciebie ważni.",
+        "ctaButton1": "Zobacz jak to działa",
+        "ctaButton2": "Rozpocznij moje dziedzictwo",
+        "ctaButton2Discount": "-50%"
+      },
+      "revolutionarySection": {
+        "memorialBadge": "Pamięć",
+        "messageText": "Ta wiadomość pochodzi od kogoś, kto kochał Cię głęboko. Ich głos może milczeć, ale ich słowa zostaną na zawsze.",
+        "firstInWorldBadge": "Pierwsze na świecie",
+        "title": "Rewolucja w ludzkich relacjach",
+        "description": "Universe Dynamics to przełomowa technologia, która po raz pierwszy w historii umożliwia tworzenie autentycznych cyfrowych awatarów zachowujących Twoją unikalną osobowość. Połącz się ponad czasem ze wszystkimi, którzy są ważni — przyjaciółmi, rodziną, współpracownikami i bliskimi.",
+        "stats": {
+          "yearsOfConnection": "Lata połączenia",
+          "familiesJoined": "Rodziny już dołączyły",
+          "productUniqueness": "Unikalność produktu"
+        }
+      },
+      "loveSection": {
+        "badge": "Pierwsze na świecie",
+        "title": "Miłość, która nigdy nie kończy się",
+        "description": "Technologia sprawia, że niemożliwe staje się możliwe — Twoja obecność, wskazówki i mądrość mogą żyć dalej dzięki zaawansowanemu systemowi AI. Stwórz swoje przyszłe dziedzictwo lub uczcij czyjąś cenną pamięć.",
+        "features": {
+          "neverMissMoment": {
+            "title": "Nie przegap żadnej chwili",
+            "description": "Bądź przy każdym pierwszym dniu szkoły, urodzinach, triumfie i wyzwaniu. Twoje AI pamięta ważne daty i świętuje spersonalizowanymi wiadomościami wsparcia."
+          },
+          "voicePresence": {
+            "title": "Twój głos i obecność",
+            "description": "Ludzie mogą usłyszeć Twój głos i poczuć Twoją obecność, kiedy tylko tego potrzebują. Prowadź prawdziwe rozmowy, dziel się historiami i dawaj pocieszenie w ważnych chwilach."
+          },
+          "messagesAcrossTime": {
+            "title": "Wiadomości ponad czasem",
+            "description": "Wysyłaj życzenia urodzinowe, gratulacje z okazji ukończenia szkoły, błogosławieństwa ślubne i wskazówki na dziesięciolecia. Twoje słowa dotrą do nich dokładnie wtedy, gdy będą ich najbardziej potrzebować."
+          }
+        }
+      },
+      "connectionActionSection": {
+        "badge": "Innowacja",
+        "title": "Zobacz połączenie w akcji",
+        "freePlanButton": "Darmowy plan",
+        "features": {
+          "authenticVoice": "Posłuchaj autentycznego zachowania głosu.",
+          "conversationFlow": "Zobacz naturalny przebieg rozmowy.",
+          "emotionalConnections": "Doświadcz emocjonalnych połączeń."
+        }
+      },
+      "howItWorksSection": {
+        "badge": "Prosty proces",
+        "title": "Jak to działa",
+        "subtitle": "Tworzenie Twojej cyfrowej obecności w zaledwie 4 znaczących krokach.",
+        "steps": {
+          "step1": {
+            "number": "01",
+            "title": "Podziel się historiami",
+            "description": "Nagraj swój głos, doświadczenia i osobowość"
+          },
+          "step2": {
+            "number": "02",
+            "title": "AI uczy się Ciebie",
+            "description": "Technologia uchwytuje Twoją unikalną istotę."
+          },
+          "step3": {
+            "number": "03",
+            "title": "Połącz ludzi",
+            "description": "Zaproś innych do swojej cyfrowej obecności."
+          },
+          "step4": {
+            "number": "04",
+            "title": "Zawsze dostępny",
+            "description": "Bądź przy każdej ważnej chwili."
+          },
+          "step5": {
+            "number": "05",
+            "title": "Poznaj Abigelai",
+            "description": "Strażnik Twojej ostatniej wiadomości."
+          }
+        },
+        "ctaButton": "Zobacz jak to działa"
+      },
+      "stats": {
+        "peopleConnected": "Połączonych ludzi",
+        "memoriesProtected": "Chronionych wspomnień",
+        "smilesShared": "Uśmiechów dziennie"
+      },
+      "presaleSection": {
+        "title": "Ogłoszenie przedsprzedaży:",
+        "description": "Pomóż nam dotrzeć do pierwszych 1000 umówionych spotkań do lutego i skorzystaj ze 100% gwarancji zwrotu, jeśli nam się nie uda. Zarezerwuj swoje miejsce i bądź częścią tej ważnej podróży.",
+        "ctaButton": "Uzyskaj wczesny dostęp"
+      },
+      "legacyCardSection": {
+        "badge": "Cyfrowe dziedzictwo",
+        "title": "Twoje dziedzictwo, cyfrowo zachowane",
+        "description": "Twórz wiadomości, filmy i wspomnienia, które odblokują się automatycznie w przyszłości. Ustaw je tak, aby otwierały się w określone daty, urodziny, ukończenie szkoły lub kamienie milowe życia.",
+        "ctaButton": "Obejrzyj prawdziwe historie"
+      }
+    }
+  },
+  "lifeStory": {
+    "errors": {
+      "fetchTypes": "Nie udało się załadować typów historii życia",
+      "fetchCategories": "Nie udało się załadować kategorii historii życia",
+      "fetchQuestions": "Nie udało się załadować pytań historii życia",
+      "fetchAnswer": "Nie udało się załadować odpowiedzi",
+      "saveAnswer": "Nie udało się zapisać odpowiedzi",
+      "deleteAnswer": "Nie udało się usunąć odpowiedzi"
+    },
+    "pageTitle": "Twoja historia ma znaczenie",
+    "pageSubtitle": "Odpowiedz na kilka prostych pytań o swoim życiu, aby bliscy mogli poznać Twoje wspomnienia, doświadczenia i lekcje.",
+    "search": {
+      "placeholder": "Szukaj kategorii"
+    },
+    "table": {
+      "columns": {
+        "category": "Kategoria",
+        "totalQuestions": "Łączna liczba pytań",
+        "totalCompleted": "Ukończono",
+        "action": "Akcja"
+      },
+      "empty": "Brak kategorii",
+      "openCategory": "Otwórz kategorię"
+    },
+    "category": {
+      "back": "Wstecz",
+      "allQuestions": "Wszystkie pytania",
+      "sortBy": "Sortuj wg osób"
+    },
+    "questions": {
+      "columns": {
+        "srNo": "Lp.",
+        "question": "Pytania",
+        "answerType": "Typ odpowiedzi",
+        "status": "Status",
+        "updated": "Zaktualizowano",
+        "action": "Akcja"
+      },
+      "status": {
+        "unanswered": "Bez odpowiedzi",
+        "draft": "Szkic",
+        "published": "Opublikowane"
+      },
+      "answer": "Odpowiedz",
+      "edit": "Edytuj odpowiedź",
+      "empty": "Brak pytań"
+    },
+    "answerModal": {
+      "selectType": {
+        "title": "Odpowiedz na pytanie",
+        "text": "Odpowiedź tekstowa",
+        "textDescription": "Napisz swoją odpowiedź",
+        "audio": "Odpowiedź audio",
+        "audioDescription": "Nagraj swoją odpowiedź",
+        "continue": "Kontynuuj",
+        "cancel": "Anuluj"
+      },
+      "edit": {
+        "titleText": "Odpowiedź tekstowa",
+        "titleAudio": "Odpowiedź audio",
+        "placeholder": "Wpisz odpowiedź…",
+        "saveToDraft": "Zapisz szkic",
+        "publish": "Opublikuj",
+        "delete": "Usuń"
+      },
+      "backConfirm": {
+        "title": "Odrzucić zmiany?",
+        "message": "Powrót spowoduje usunięcie wprowadzonej treści.",
+        "confirm": "Odrzuć",
+        "cancel": "Wróć do edycji"
+      },
+      "deleteConfirm": {
+        "title": "Usunąć odpowiedź?",
+        "message": "Zapisana odpowiedź zostanie trwale usunięta.",
+        "confirm": "Usuń"
+      },
+      "toast": {
+        "savedDraft": "Szkic zapisany",
+        "published": "Odpowiedź opublikowana",
+        "deleted": "Odpowiedź usunięta"
+      }
+    }
+  },
+  "contact": {
+    "heroTitle": "Kontakt",
+    "title": "Połącz się z naszym zespołem",
+    "description": "W Abelai stoimy u boku rodzin w chwilach, które są delikatne, trudne i głęboko znaczące. Wierzymy, że każde pożegnanie zasługuje na łagodność, a każde wspomnienie na troskę.",
+    "rateLimited": "Zbyt wiele prób dzisiaj. Spróbuj ponownie jutro.",
+    "form": {
+      "namePlaceholder": "Imię i nazwisko *",
+      "phonePlaceholder": "Numer telefonu *",
+      "emailPlaceholder": "Email",
+      "subjectPlaceholder": "Temat",
+      "messagePlaceholder": "Napisz wiadomość",
+      "submit": "Wyślij teraz"
+    },
+    "info": {
+      "title": "Informacje kontaktowe",
+      "subtitle": "Powiedz coś, aby rozpocząć czat na żywo!",
+      "phone": "+1 (000) 123-4567",
+      "email": "Universedynamic@gmail.com",
+      "companyName": "Universe Dynamics",
+      "address": "123 Infinity Drive, California, USA"
+    },
+    "footer": {
+      "home": "Strona główna",
+      "howItWorks": "Jak to działa",
+      "aboutUs": "O nas",
+      "pricing": "Cennik",
+      "newsletterTitle": "Subskrybuj nasz newsletter",
+      "newsletterPlaceholder": "Wpisz swój email",
+      "newsletterButton": "Rozpocznij",
+      "newsletterSubmitting": "Zapisywanie...",
+      "newsletterSuccess": "Zostałeś subskrybentem! Dziękujemy za dołączenie.",
+      "newsletterError": "Nie udało się zapisać. Spróbuj ponownie.",
+      "copyright": "©2025 Universe Dynamics. Wszelkie prawa zastrzeżone. Pierwsza na świecie technologia cyfrowego zachowania."
+    }
+  },
+  "faq": {
+    "heroTitle": "FAQ",
+    "title": "Często zadawane pytania",
+    "description": "Universe Dynamics to platforma, która pomaga zachować Twoje historie, wspomnienia i szczere wiadomości dla osób, na których Ci zależy. Twoje dziedzictwo pozostaje bezpieczne i może zostać udostępnione teraz lub w przyszłości.",
+    "stillHaveQuestions": "Nadal masz pytania?",
+    "contactMe": "Skontaktuj się ze mną",
+    "items": [
+      {
+        "question": "Co to jest Universe Dynamics?",
+        "answer": "Universe Dynamics to platforma, która pomaga zachować Twoje historie, wspomnienia i szczere wiadomości dla osób, na których Ci zależy. Twoje dziedzictwo pozostaje bezpieczne i może zostać udostępnione teraz lub w przyszłości."
+      },
+      {
+        "question": "Jak działają cyfrowe kapsuły czasu?",
+        "answer": "Każda cyfrowa kapsuła jest bezpiecznie szyfrowana i ustawiana z określonymi parametrami dostarczania wybranymi przez Ciebie. Używamy najnowocześniejszych protokołów przechowywania i pobierania danych, aby zapewnić, że Twoje dane zostaną zachowane dokładnie tak, jak zamierzałeś."
+      },
+      {
+        "question": "Czy moje wiadomości i dane są bezpieczne?",
+        "answer": "Tak, stosujemy szyfrowanie klasy wojskowej i ściśle przestrzegamy międzynarodowych standardów prywatności danych. Twoje treści są odszyfrowywane tylko w momencie dostarczenia do wybranych odbiorców."
+      },
+      {
+        "question": "Czy mogę później zaktualizować lub edytować swoje wiadomości?",
+        "answer": "Oczywiście. Masz pełną kontrolę nad swoimi treściami i możesz je aktualizować, poprawiać, a nawet usuwać w dowolnym momencie przed ich zaplanowanym wydaniem."
+      },
+      {
+        "question": "Kto może otrzymywać moje wiadomości?",
+        "answer": "Możesz wyznaczyć dowolną osobę jako odbiorcę za pomocą jej adresu e-mail lub numeru telefonu komórkowego. Obsługujemy również wielu odbiorców i opcje dostarczania grupowego."
+      },
+      {
+        "question": "Co się stanie, jeśli przestanę korzystać z konta?",
+        "answer": "Oferujemy różne plany ochrony. W większości przypadków zaplanowane wiadomości pozostają aktywne, chyba że wyraźnie zdecydujesz się je dezaktywować lub okres ochrony wygaśnie."
+      },
+      {
+        "question": "Czy platforma korzysta z AI?",
+        "answer": "Tak, używamy zaawansowanych modeli AI, aby pomóc w porządkowaniu wspomnień, poprawie dostępności i dostarczaniu sugestii dotyczących uchwycenia najważniejszych historii."
+      }
+    ]
+  }
+}
